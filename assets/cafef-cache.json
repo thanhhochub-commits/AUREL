@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-03T02:34:02.039811+00:00",
+ "generated_at": "2026-12-04T04:29:44.373774+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:34:00.080351+00:00",
+   "retrieved_at": "2026-12-04T04:29:41.082331+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,14 +82,8 @@
    ],
    "disclosures": [
     {
-     "title": "ABB: Ngày đăng ký cuối cùng trả cổ phiếu thưởng cho cổ đông hiện hữu, phát hành cổ phiếu cho cổ đông hiện hữu",
-     "url": "https://cafef.vn/du-lieu/ABB-3032241/abb-ngay-dang-ky-cuoi-cung-tra-co-phieu-thuong-cho-co-dong-hien-huu-phat-hanh-co-phieu-cho-co-dong-hien-huu.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: 03.12.2026, ngày GDKHQ trả cổ phiếu thưởng (tỷ lệ 100:20), phát hành cổ phiếu ( tỷ lệ 100:50)",
-     "url": "https://cafef.vn/du-lieu/ABB-3031406/abb-03122026-ngay-gdkhq-tra-co-phieu-thuong-ty-le-10020-phat-hanh-co-phieu--ty-le-10050.chn?utm_source=du-lieu",
+     "title": "ABB: 03.12.2026, ngày GDKHQ trả cổ phiếu thưởng (tỷ lệ 100:12), bán ưu đãi ( tỷ lệ 100:50)",
+     "url": "https://cafef.vn/du-lieu/ABB-3031406/abb-03122026-ngay-gdkhq-tra-co-phieu-thuong-ty-le-10012-ban-uu-dai--ty-le-10050.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -140,55 +134,61 @@
      "url": "https://cafef.vn/du-lieu/ABB-3022363/abb-nghi-quyet-hoi-dong-quan-tri-trien-khai-trien-khai-phuong-an-phat-hanh-co-phieu-de-tang-von.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Nghị quyết Hội đồng quản trị Thành lập Chi nhánh, Phòng giao dịch của ABBank năm 2026 - 2027",
+     "url": "https://cafef.vn/du-lieu/ABB-3020333/abb-nghi-quyet-hoi-dong-quan-tri-thanh-lap-chi-nhanh-phong-giao-dich-cua-abbank-nam-2026-2027.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:39.871603+00:00",
+   "retrieved_at": "2026-12-04T04:29:10.235276+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,51 +330,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:34:01.400786+00:00",
+   "retrieved_at": "2026-12-04T04:29:44.373268+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +488,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:52.867920+00:00",
+   "retrieved_at": "2026-12-04T04:29:28.579103+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -710,51 +710,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:39.874742+00:00",
+   "retrieved_at": "2026-12-04T04:29:08.870208+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -834,6 +834,18 @@
    ],
    "disclosures": [
     {
+     "title": "BID: CBTT thay đổi địa điểm đặt trụ sở chi nhánh Đống Đa",
+     "url": "https://cafef.vn/du-lieu/BID-3034576/bid-cbtt-thay-doi-dia-diem-dat-tru-so-chi-nhanh-dong-da.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BID: 8.12.2026, ngày GDKHQ phát hành cổ phiếu để chi trả cổ tức (tỷ lệ 100:17,9636)",
+     "url": "https://cafef.vn/du-lieu/BID-3034250/bid-8122026-ngay-gdkhq-phat-hanh-co-phieu-de-chi-tra-co-tuc-ty-le-100179636.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BID: Quyết định về việc thay đổi địa điểm trụ sở Chi nhánh Trung Sơn Thanh Hóa",
      "url": "https://cafef.vn/du-lieu/BID-3030210/bid-quyet-dinh-ve-viec-thay-doi-dia-diem-tru-so-chi-nhanh-trung-son-thanh-hoa.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -880,67 +892,55 @@
      "url": "https://cafef.vn/du-lieu/BID-3020264/bid-thong-bao-nhan-duoc-quyet-dinh-cua-nhnnvn-ve-viec-bo-sung-noi-dung-hoat-dong-vao-giay-phep-thanh-lap-va-hoat-dong.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Thông báo giao dịch với bên có liên quan BIDV MetLife",
-     "url": "https://cafef.vn/du-lieu/BID-3020263/bid-thong-bao-giao-dich-voi-ben-co-lien-quan-bidv-metlife.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Thông báo giao dịch với bên có liên quan BIC",
-     "url": "https://cafef.vn/du-lieu/BID-3020261/bid-thong-bao-giao-dich-voi-ben-co-lien-quan-bic.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:34:02.039216+00:00",
+   "retrieved_at": "2026-12-04T04:29:44.371135+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -991,6 +991,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "BSI: Thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
+     "url": "https://cafef.vn/du-lieu/BSI-3035007/bsi-thong-bao-ngay-dkcc-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "BSI: Nghị quyết HĐQT về Kế hoạch tổ chức lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026 (kèm Thông báo ngày ĐKCC)",
      "url": "https://cafef.vn/du-lieu/BSI-3032618/bsi-nghi-quyet-hdqt-ve-ke-hoach-to-chuc-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026-kem-thong-bao-ngay-dkcc.chn?utm_source=du-lieu",
@@ -1044,61 +1050,55 @@
      "url": "https://cafef.vn/du-lieu/BSI-2973597/bsi-quyet-dinh-cua-hdqt-ve-viec-phe-duyet-han-muc-tin-dung-tai-vib.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BSI: Ủy quyền cho ông Xuân Quang Toàn công bố thông tin từ 8.9.2026",
-     "url": "https://cafef.vn/du-lieu/BSI-2971744/bsi-uy-quyen-cho-ong-xuan-quang-toan-cong-bo-thong-tin-tu-892026.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:55.392043+00:00",
+   "retrieved_at": "2026-12-04T04:29:32.899544+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1240,51 +1240,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:39.896285+00:00",
+   "retrieved_at": "2026-12-04T04:29:10.270254+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,51 +1426,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:53.452331+00:00",
+   "retrieved_at": "2026-12-04T04:29:28.590816+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,51 +1612,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:46.162088+00:00",
+   "retrieved_at": "2026-12-04T04:29:19.059343+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1678,6 +1678,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "HDB: Nghị quyết HĐQT về phương án chuyển nhượng cổ phần của Công ty Cổ phần Chứng khoán HD thuộc sở hữu của HDBank",
+     "url": "https://cafef.vn/du-lieu/HDB-3034241/hdb-nghi-quyet-hdqt-ve-phuong-an-chuyen-nhuong-co-phan-cua-cong-ty-co-phan-chung-khoan-hd-thuoc-so-huu-cua-hdbank.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "HDB: Thông báo về việc thay đổi địa điểm và tên gọi PGD Bình Điền",
      "url": "https://cafef.vn/du-lieu/HDB-3033811/hdb-thong-bao-ve-viec-thay-doi-dia-diem-va-ten-goi-pgd-binh-dien.chn?utm_source=du-lieu",
@@ -1731,61 +1737,55 @@
      "url": "https://cafef.vn/du-lieu/HDB-3025821/hdb-nghi-quyet-hdqt-ve-viec-lay-y-kien-co-dong-bang-van-ban-lan-3-nam-2026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "HDB: Thông báo Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/HDB-3025074/hdb-thong-bao-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:55.947736+00:00",
+   "retrieved_at": "2026-12-04T04:29:36.189148+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1867,6 +1867,12 @@
    ],
    "disclosures": [
     {
+     "title": "KLB: Thông báo công văn của NHNN về chấp thuận cho KLB chấm dứt hoạt động một số Phòng GD",
+     "url": "https://cafef.vn/du-lieu/KLB-3034542/klb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-klb-cham-dut-hoat-dong-mot-so-phong-gd.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "KLB: Nghị quyết HĐQT về việc ký kết hợp đồng ủy quyền giữa KLB và KBA",
      "url": "https://cafef.vn/du-lieu/KLB-3033824/klb-nghi-quyet-hdqt-ve-viec-ky-ket-hop-dong-uy-quyen-giua-klb-va-kba.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1919,61 +1925,55 @@
      "url": "https://cafef.vn/du-lieu/KLB-3018131/klb-thong-bao-ngay-dkcc-thuc-hien-quyen-thanh-toan-lai-trai-phieu-ky-02-va-quyen-mua-lai-truoc-han-klb124009.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: Tái bổ nhiệm bà Vũ Đặng Xuân Vinh giữ chức Kế toán trưởng",
-     "url": "https://cafef.vn/du-lieu/KLB-3009742/klb-tai-bo-nhiem-ba-vu-dang-xuan-vinh-giu-chuc-ke-toan-truong.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:47.580083+00:00",
+   "retrieved_at": "2026-12-04T04:29:21.234014+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2071,8 +2071,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "LPB: Thông báo thay đổi nhân sự",
-     "url": "https://cafef.vn/du-lieu/LPB-3027430/lpb-thong-bao-thay-doi-nhan-su.chn?utm_source=du-lieu",
+     "title": "LPB: Bổ nhiệm bà Vũ Nam Hương giữ chức Quyền Tổng giám đốc từ 23.11.2026",
+     "url": "https://cafef.vn/du-lieu/LPB-3027430/lpb-bo-nhiem-ba-vu-nam-huong-giu-chuc-quyen-tong-giam-doc-tu-23112026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2115,51 +2115,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:45.334534+00:00",
+   "retrieved_at": "2026-12-04T04:29:16.594486+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2239,6 +2239,12 @@
    ],
    "disclosures": [
     {
+     "title": "MBB: CBTT ký kết hợp đồng mua bán cổ phiếu MBB giữa MB và Viettel",
+     "url": "https://cafef.vn/du-lieu/MBB-3034550/mbb-cbtt-ky-ket-hop-dong-mua-ban-co-phieu-mbb-giua-mb-va-viettel.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MBB: CBTT hợp đồng mua bán cổ phiếu MBB giữa MB với SCIC",
      "url": "https://cafef.vn/du-lieu/MBB-3029339/mbb-cbtt-hop-dong-mua-ban-co-phieu-mbb-giua-mb-voi-scic.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2291,61 +2297,55 @@
      "url": "https://cafef.vn/du-lieu/MBB-3020506/mbb-nghi-quyet-hdqt-thong-qua-hop-dong-giao-dich-mua-ban-co-phieu-chao-ban-rieng-le-voi-nha-dau-tu-la-cdl-cua-mb.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Nghị quyết HĐQT thông qua hồ sơ đăng ký chào bán cổ phiếu riêng lẻ",
-     "url": "https://cafef.vn/du-lieu/MBB-3020507/mbb-nghi-quyet-hdqt-thong-qua-ho-so-dang-ky-chao-ban-co-phieu-rieng-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:51.270951+00:00",
+   "retrieved_at": "2026-12-04T04:29:26.200813+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2425,6 +2425,12 @@
    ],
    "disclosures": [
     {
+     "title": "MSB: 8.12.2026, ngày GDKHQ bán ưu đãi (tỷ lệ 100:25)",
+     "url": "https://cafef.vn/du-lieu/MSB-3034251/msb-8122026-ngay-gdkhq-ban-uu-dai-ty-le-10025.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MSB: Bản cáo bạch phát hành trái phiếu ra công chúng",
      "url": "https://cafef.vn/du-lieu/MSB-3033835/msb-ban-cao-bach-phat-hanh-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2477,61 +2483,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3029416/msb-thong-bao-ve-ngay-dkcc-thuc-hien-quyen-de-cu-ung-cu-nhan-su-du-kien-bau-thanh-vien-hdqt-bks-nhiem-ky-viii-20272031.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Nghị quyết HĐQT về việc phát hành trái phiếu riêng lẻ lần 2 năm 2026",
-     "url": "https://cafef.vn/du-lieu/MSB-3027088/msb-nghi-quyet-hdqt-ve-viec-phat-hanh-trai-phieu-rieng-le-lan-2-nam-2026.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:55.676684+00:00",
+   "retrieved_at": "2026-12-04T04:29:34.519417+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,51 +2673,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:57.740991+00:00",
+   "retrieved_at": "2026-12-04T04:29:37.409243+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2907,51 +2907,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2964,7 +2964,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:51.607134+00:00",
+   "retrieved_at": "2026-12-04T04:29:28.583026+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3093,51 +3093,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3150,7 +3150,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:56.688556+00:00",
+   "retrieved_at": "2026-12-04T04:29:37.395893+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3297,51 +3297,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3354,7 +3354,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:58.042360+00:00",
+   "retrieved_at": "2026-12-04T04:29:36.168323+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3469,8 +3469,8 @@
    ],
    "disclosures": [
     {
-     "title": "SGB: Thay đổi nhân sự",
-     "url": "https://cafef.vn/du-lieu/SGB-3033861/sgb-thay-doi-nhan-su.chn?utm_source=du-lieu",
+     "title": "SGB: Bổ nhiệm ông Nguyễn Ngọc Đăng Khoa giữ chức Trưởng BKS",
+     "url": "https://cafef.vn/du-lieu/SGB-3033861/sgb-bo-nhiem-ong-nguyen-ngoc-dang-khoa-giu-chuc-truong-bks.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -3531,51 +3531,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3588,7 +3588,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:50.606104+00:00",
+   "retrieved_at": "2026-12-04T04:29:25.681073+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3655,6 +3655,12 @@
    ],
    "disclosures": [
     {
+     "title": "SHB: Tiếp tục bổ nhiệm ông Đinh Ngọc Dũng giữ chức Phó Tổng giám đốc",
+     "url": "https://cafef.vn/du-lieu/SHB-3034574/shb-tiep-tuc-bo-nhiem-ong-dinh-ngoc-dung-giu-chuc-pho-tong-giam-doc.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "SHB: Nghị quyết HĐQT thông qua việc cấp hạn mức tín dụng đối với khách hàng doanh nghiệp",
      "url": "https://cafef.vn/du-lieu/SHB-3033838/shb-nghi-quyet-hdqt-thong-qua-viec-cap-han-muc-tin-dung-doi-voi-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -3707,61 +3713,55 @@
      "url": "https://cafef.vn/du-lieu/SHB-3015548/shb-nghi-quyet-hdqt-thong-qua-cap-han-muc-tin-dung-doi-voi-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "SHB: Giải trình biến động LNST trên BCTC quý 3/2026 so với cùng kỳ năm trước",
-     "url": "https://cafef.vn/du-lieu/SHB-3010802/shb-giai-trinh-bien-dong-lnst-tren-bctc-quy-32026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3774,7 +3774,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:50.969063+00:00",
+   "retrieved_at": "2026-12-04T04:29:28.585092+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3841,8 +3841,8 @@
    ],
    "disclosures": [
     {
-     "title": "SSB: Quyết định về việc thay đổi đăng ký niêm yết",
-     "url": "https://cafef.vn/du-lieu/SSB-3033614/ssb-quyet-dinh-ve-viec-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
+     "title": "SSB: 3.12.2026, niêm yết bổ sung 40.000.000 cp",
+     "url": "https://cafef.vn/du-lieu/SSB-3033614/ssb-3122026-niem-yet-bo-sung-40000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -3903,51 +3903,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3960,7 +3960,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:46.165329+00:00",
+   "retrieved_at": "2026-12-04T04:29:19.025389+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4089,51 +4089,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4146,7 +4146,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:40.901600+00:00",
+   "retrieved_at": "2026-12-04T04:29:12.506152+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4155,6 +4155,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "TCB: Thông báo quyết định của NHNN về việc sửa đổi nội dung vốn điều lệ tại Giấy phép thành lập và hoạt động của TCB",
+     "url": "https://cafef.vn/du-lieu/TCB-3034575/tcb-thong-bao-quyet-dinh-cua-nhnn-ve-viec-sua-doi-noi-dung-von-dieu-le-tai-giay-phep-thanh-lap-va-hoat-dong-cua-tcb.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "TCB: Tài liệu lấy ý kiến cổ đông bằng văn bản về việc thành lập Ngân hàng Thương mại TNHH MTV 100% vốn TCB",
      "url": "https://cafef.vn/du-lieu/TCB-3032634/tcb-tai-lieu-lay-y-kien-co-dong-bang-van-ban-ve-viec-thanh-lap-ngan-hang-thuong-mai-tnhh-mtv-100-von-tcb.chn?utm_source=du-lieu",
@@ -4208,61 +4214,55 @@
      "url": "https://cafef.vn/du-lieu/TCB-3029218/tcb-thong-bao-giao-dich-co-phieu-esop-cua-nguoi-noi-bo-nguyen-anh-tuan-nguyen-thu-lan-nguyen-tuan-minh.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Nghị quyết HĐQT phê duyệt TCBS cung cấp dịch vụ phát hành trái phiếu TCB lần 23",
-     "url": "https://cafef.vn/du-lieu/TCB-3028653/tcb-nghi-quyet-hdqt-phe-duyet-tcbs-cung-cap-dich-vu-phat-hanh-trai-phieu-tcb-lan-23.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4277,7 +4277,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:47.567897+00:00",
+   "retrieved_at": "2026-12-04T04:29:19.590116+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4406,51 +4406,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4463,7 +4463,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:34:01.183445+00:00",
+   "retrieved_at": "2026-12-04T04:29:44.359676+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4472,6 +4472,18 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "VBB: Thông báo điều chỉnh nội dung tại Thông báo số 2045/TB-SGDHCM ngày 13/10/2026",
+     "url": "https://cafef.vn/du-lieu/VBB-3034985/vbb-thong-bao-dieu-chinh-noi-dung-tai-thong-bao-so-2045tbsgdhcm-ngay-13102026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VBB: Thông báo bổ sung nội dung hoạt động vào Giấy phép thành lập và hoạt động",
+     "url": "https://cafef.vn/du-lieu/VBB-3034654/vbb-thong-bao-bo-sung-noi-dung-hoat-dong-vao-giay-phep-thanh-lap-va-hoat-dong.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "VBB: Quyết định của HĐQT về việc thôi phân công nhân sự - tuyển dụng và bổ nhiệm nhân sự tại Chi nhánh Đồng Tháp",
      "url": "https://cafef.vn/du-lieu/VBB-3033868/vbb-quyet-dinh-cua-hdqt-ve-viec-thoi-phan-cong-nhan-su-tuyen-dung-va-bo-nhiem-nhan-su-tai-chi-nhanh-dong-thap.chn?utm_source=du-lieu",
@@ -4519,67 +4531,55 @@
      "url": "https://cafef.vn/du-lieu/VBB-3013789/vbb-nghi-quyet-hdqt-ve-viec-thay-doi-dia-diem-hoat-dong-pgd-kham-thien-chi-nhanh-ha-noi.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VBB: Quyết định của HĐQT phân công ông Nguyễn Hưng Quốc giữ chức Phó giám đốc phụ trách Chi nhánh Đồng Tháp",
-     "url": "https://cafef.vn/du-lieu/VBB-3010862/vbb-quyet-dinh-cua-hdqt-phan-cong-ong-nguyen-hung-quoc-giu-chuc-pho-giam-doc-phu-trach-chi-nhanh-dong-thap.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VBB: Quyết định của HĐQT về việc tái bổ nhiệm chức danh Giám đốc Chi nhánh Sóc Trăng",
-     "url": "https://cafef.vn/du-lieu/VBB-3007170/vbb-quyet-dinh-cua-hdqt-ve-viec-tai-bo-nhiem-chuc-danh-giam-doc-chi-nhanh-soc-trang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4594,7 +4594,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:40.920586+00:00",
+   "retrieved_at": "2026-12-04T04:29:10.222100+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4723,51 +4723,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4780,7 +4780,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:45.946854+00:00",
+   "retrieved_at": "2026-12-04T04:29:19.063004+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4909,51 +4909,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4966,7 +4966,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-03T02:33:39.873303+00:00",
+   "retrieved_at": "2026-12-04T04:29:08.859967+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5033,8 +5033,8 @@
    ],
    "disclosures": [
     {
-     "title": "VPB: Thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
-     "url": "https://cafef.vn/du-lieu/VPB-3033444/vpb-thong-bao-ngay-dkcc-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu",
+     "title": "VPB: 10.12.2026, ngày GDKHQ lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
+     "url": "https://cafef.vn/du-lieu/VPB-3033444/vpb-10122026-ngay-gdkhq-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -5095,51 +5095,51 @@
    ],
    "market_news": [
     {
-     "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
-     "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
-     "date": "2026-12-02T17:06:00+00:00",
+     "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
+     "url": "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn",
+     "date": "2026-12-04T03:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một vật thể đặc biệt vượt hơn 3.700 km từ Việt Nam sang Trung Quốc, phục vụ siêu dự án 12 tỷ USD",
-     "url": "https://cafef.vn/mot-vat-the-dac-biet-vuot-hon-3700-km-tu-viet-nam-sang-trung-quoc-phuc-vu-sieu-du-an-12-ty-usd-188261202150830641.chn",
-     "date": "2026-12-02T17:05:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, DN công bố tài liệu quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-dn-cong-bo-tai-lieu-quan-trong-188261204102259129.chn",
+     "date": "2026-12-04T03:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Di sản Warren Buffett: Sức mạnh của sự kiên nhẫn, lòng tử tế và lời cam kết đằng sau gia tài 160 tỷ USD",
-     "url": "https://cafef.vn/di-san-warren-buffett-suc-manh-cua-su-kien-nhan-long-tu-te-va-loi-cam-ket-dang-sau-gia-tai-160-ty-usd-188261202212900927.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng bạc 4/12 tăng rất mạnh: Cập nhật mới nhất của SJC, Phú Quý, Bảo Tín Minh Châu, BTMH",
+     "url": "https://cafef.vn/gia-vang-bac-4-12-tang-rat-manh-cap-nhat-moi-nhat-cua-sjc-phu-quy-bao-tin-minh-chau-btmh-188261204092824227.chn",
+     "date": "2026-12-04T03:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
-     "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
-     "date": "2026-12-02T17:02:00+00:00",
+     "title": "Giá vàng hôm nay 4/12: Tăng trở lại mức cao nhất 2 tuần",
+     "url": "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn",
+     "date": "2026-12-04T03:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
-     "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
-     "date": "2026-12-02T15:24:00+00:00",
+     "title": "Shark Bình, Shark Thủy dính lao lý: Pháp luật nghiêm khắc, sao vẫn có nhiều vụ lừa đảo hàng nghìn tỷ đồng?",
+     "url": "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn",
+     "date": "2026-12-04T03:12:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một doanh nghiệp tại Hải Phòng sắp trả cổ tức tiền mặt, cổ phiếu \"bốc đầu\" trên sàn chứng khoán",
-     "url": "https://cafef.vn/mot-doanh-nghiep-tai-hai-phong-sap-tra-co-tuc-tien-mat-co-phieu-boc-dau-tren-san-chung-khoan-188261202165050666.chn",
-     "date": "2026-12-02T12:15:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 4/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-4-12-2026-bao-nhieu-1-chi-188261204080053543.chn",
+     "date": "2026-12-04T01:32:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO Phan Quốc Công: PNJ không còn đủ tiền để đáp ứng đồng loạt các yêu cầu mua lại, khả năng mất thanh toán là hiện hữu",
-     "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hien-huu-188261202170245671.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Tỷ phú Trần Đình Long đang triển khai dự án đặc biệt tại Dung Quất, dự kiến tạo ra 115 triệu kWh điện sạch mỗi năm",
+     "url": "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn",
+     "date": "2026-12-03T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CP Foods thu hơn 61.700 tỷ đồng ở Việt Nam, riêng chăn nuôi mang về 39.500 tỷ",
-     "url": "https://cafef.vn/cp-foods-thu-hon-61700-ty-dong-o-viet-nam-rieng-chan-nuoi-mang-ve-39500-ty-188261202170128079.chn",
-     "date": "2026-12-02T10:59:00+00:00",
+     "title": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới",
+     "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
+     "date": "2026-12-03T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
