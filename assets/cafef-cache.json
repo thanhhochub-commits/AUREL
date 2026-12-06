@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-06T00:12:46.071607+00:00",
+ "generated_at": "2026-12-06T07:44:58.793725+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:43.554411+00:00",
+   "retrieved_at": "2026-12-06T07:44:56.258939+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -144,6 +144,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -166,30 +190,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:21.512767+00:00",
+   "retrieved_at": "2026-12-06T07:44:36.641680+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,6 +330,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -352,30 +376,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:45.977757+00:00",
+   "retrieved_at": "2026-12-06T07:44:58.792842+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,6 +488,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -510,30 +534,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:35.264555+00:00",
+   "retrieved_at": "2026-12-06T07:44:49.941393+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -710,6 +710,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -732,30 +756,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:21.511121+00:00",
+   "retrieved_at": "2026-12-06T07:44:35.996123+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -896,6 +896,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -918,30 +942,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:46.070909+00:00",
+   "retrieved_at": "2026-12-06T07:44:58.095702+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,6 +1054,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -1076,30 +1100,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:38.477193+00:00",
+   "retrieved_at": "2026-12-06T07:44:51.707719+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1240,6 +1240,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -1262,30 +1286,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:22.634381+00:00",
+   "retrieved_at": "2026-12-06T07:44:36.022662+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,6 +1426,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -1448,30 +1472,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:36.360927+00:00",
+   "retrieved_at": "2026-12-06T07:44:48.231558+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,6 +1612,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -1634,30 +1658,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:30.642814+00:00",
+   "retrieved_at": "2026-12-06T07:44:43.019410+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1741,6 +1741,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -1763,30 +1787,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:40.650481+00:00",
+   "retrieved_at": "2026-12-06T07:44:52.084864+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1929,6 +1929,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -1951,30 +1975,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:30.639621+00:00",
+   "retrieved_at": "2026-12-06T07:44:41.708493+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2115,6 +2115,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -2137,30 +2161,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:27.412943+00:00",
+   "retrieved_at": "2026-12-06T07:44:42.106574+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2301,6 +2301,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -2323,30 +2347,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:35.851444+00:00",
+   "retrieved_at": "2026-12-06T07:44:47.750398+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2487,6 +2487,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -2509,30 +2533,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:38.484841+00:00",
+   "retrieved_at": "2026-12-06T07:44:51.690887+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,6 +2673,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -2695,30 +2719,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:43.121462+00:00",
+   "retrieved_at": "2026-12-06T07:44:53.564953+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2907,6 +2907,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -2929,30 +2953,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2964,7 +2964,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:36.369502+00:00",
+   "retrieved_at": "2026-12-06T07:44:47.142368+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3093,6 +3093,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -3115,30 +3139,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3150,7 +3150,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:40.574924+00:00",
+   "retrieved_at": "2026-12-06T07:44:52.550866+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3297,6 +3297,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -3319,30 +3343,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3354,7 +3354,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:41.959410+00:00",
+   "retrieved_at": "2026-12-06T07:44:54.662377+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3531,6 +3531,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -3553,30 +3577,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3588,7 +3588,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:33.071255+00:00",
+   "retrieved_at": "2026-12-06T07:44:47.425094+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3717,6 +3717,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -3739,30 +3763,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3774,7 +3774,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:33.072860+00:00",
+   "retrieved_at": "2026-12-06T07:44:46.564608+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3903,6 +3903,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -3925,30 +3949,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3960,7 +3960,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:30.634372+00:00",
+   "retrieved_at": "2026-12-06T07:44:41.952944+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4089,6 +4089,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -4111,30 +4135,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4146,7 +4146,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:24.544291+00:00",
+   "retrieved_at": "2026-12-06T07:44:36.691847+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4218,6 +4218,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -4240,30 +4264,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [
@@ -4277,7 +4277,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:29.203287+00:00",
+   "retrieved_at": "2026-12-06T07:44:41.810892+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4406,6 +4406,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -4428,30 +4452,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4463,7 +4463,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:43.854928+00:00",
+   "retrieved_at": "2026-12-06T07:44:56.846528+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4535,6 +4535,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -4557,30 +4581,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [
@@ -4594,7 +4594,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:22.626430+00:00",
+   "retrieved_at": "2026-12-06T07:44:36.706454+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4723,6 +4723,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -4745,30 +4769,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4780,7 +4780,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:27.414334+00:00",
+   "retrieved_at": "2026-12-06T07:44:41.486303+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4909,6 +4909,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -4931,30 +4955,6 @@
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4966,7 +4966,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-06T00:12:21.507905+00:00",
+   "retrieved_at": "2026-12-06T07:44:35.301485+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5095,6 +5095,30 @@
    ],
    "market_news": [
     {
+     "title": "Bà chủ công ty Nhật Nam săp hầu tòa vụ lừa đảo hơn 9.100 tỷ đồng",
+     "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-sap-hau-toa-vu-lua-dao-hon-9100-ty-dong-188261206093408642.chn",
+     "date": "2026-12-06T04:45:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VNDirect muốn thành lập công ty con tại VIFC",
+     "url": "https://cafef.vn/vndirect-muon-thanh-lap-cong-ty-con-tai-vifc-188261206094050119.chn",
+     "date": "2026-12-06T02:44:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+     "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
+     "date": "2026-12-06T02:36:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Chứng khoán Bảo Minh có biến động nhân sự cấp cao",
+     "url": "https://cafef.vn/chung-khoan-bao-minh-co-bien-dong-nhan-su-cap-cao-188261206092132935.chn",
+     "date": "2026-12-06T02:21:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
      "date": "2026-12-05T17:06:00+00:00",
@@ -5116,30 +5140,6 @@
      "title": "Chứng khoán Bảo Minh bổ nhiệm Quyền Tổng Giám đốc",
      "url": "https://cafef.vn/chung-khoan-bao-minh-bo-nhiem-quyen-tong-giam-doc-188261205173757822.chn",
      "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "GS người Anh thắng Giải Đặc biệt của tỷ phú Phạm Nhật Vượng đang làm chủ công ty có định giá 1 tỷ USD",
-     "url": "https://cafef.vn/gs-nguoi-anh-thang-giai-dac-biet-cua-ty-phu-pham-nhat-vuong-dang-lam-chu-cong-ty-co-dinh-gia-1-ty-usd-188261205173639316.chn",
-     "date": "2026-12-05T11:30:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "date": "2026-12-05T10:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Liên tục có biến động, DIC Corp làm ăn ra sao?",
-     "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-     "date": "2026-12-05T07:54:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ",
-     "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-     "date": "2026-12-05T05:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
