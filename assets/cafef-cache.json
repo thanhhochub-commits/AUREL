@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-09T11:37:47.186391+00:00",
+ "generated_at": "2026-12-10T03:16:40.748245+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:43.094494+00:00",
+   "retrieved_at": "2026-12-10T03:16:37.716970+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,6 +82,12 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Nghị quyết Hội đồng quản trị",
+     "url": "https://cafef.vn/du-lieu/ABB-3039073/abb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: 03.12.2026, ngày GDKHQ trả cổ phiếu thưởng (tỷ lệ 100:12), bán ưu đãi ( tỷ lệ 100:50)",
      "url": "https://cafef.vn/du-lieu/ABB-3031406/abb-03122026-ngay-gdkhq-tra-co-phieu-thuong-ty-le-10012-ban-uu-dai--ty-le-10050.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -134,61 +140,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3022363/abb-nghi-quyet-hoi-dong-quan-tri-trien-khai-trien-khai-phuong-an-phat-hanh-co-phieu-de-tang-von.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Nghị quyết Hội đồng quản trị Thành lập Chi nhánh, Phòng giao dịch của ABBank năm 2026 - 2027",
-     "url": "https://cafef.vn/du-lieu/ABB-3020333/abb-nghi-quyet-hoi-dong-quan-tri-thanh-lap-chi-nhanh-phong-giao-dich-cua-abbank-nam-2026-2027.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:16.806565+00:00",
+   "retrieved_at": "2026-12-10T03:16:13.888950+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,51 +330,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:45.051604+00:00",
+   "retrieved_at": "2026-12-10T03:16:38.013491+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +488,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:35.334016+00:00",
+   "retrieved_at": "2026-12-10T03:16:31.674445+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -710,51 +710,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:16.786702+00:00",
+   "retrieved_at": "2026-12-10T03:16:20.014561+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -834,6 +834,12 @@
    ],
    "disclosures": [
     {
+     "title": "BID: Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
+     "url": "https://cafef.vn/du-lieu/BID-3039032/bid-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BID: Thông báo giao dịch với bên có liên quan BIC",
      "url": "https://cafef.vn/du-lieu/BID-3038032/bid-thong-bao-giao-dich-voi-ben-co-lien-quan-bic.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -886,61 +892,55 @@
      "url": "https://cafef.vn/du-lieu/BID-3021124/bid-nhan-duoc-cac-thong-bao-ngay-giao-dich-dau-tien-trai-phieu-niem-yet-cua-hnx.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Quyết định về việc thành lập Chi nhánh Hồ Gươm",
-     "url": "https://cafef.vn/du-lieu/BID-3020265/bid-quyet-dinh-ve-viec-thanh-lap-chi-nhanh-ho-guom.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:45.064347+00:00",
+   "retrieved_at": "2026-12-10T03:16:40.747435+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,51 +1054,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:35.347406+00:00",
+   "retrieved_at": "2026-12-10T03:16:32.501181+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1240,51 +1240,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:16.788060+00:00",
+   "retrieved_at": "2026-12-10T03:16:20.548740+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,51 +1426,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:35.392136+00:00",
+   "retrieved_at": "2026-12-10T03:16:31.578014+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,51 +1612,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:26.782240+00:00",
+   "retrieved_at": "2026-12-10T03:16:21.499421+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1741,51 +1741,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:37.725122+00:00",
+   "retrieved_at": "2026-12-10T03:16:32.486330+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1929,51 +1929,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:29.146678+00:00",
+   "retrieved_at": "2026-12-10T03:16:26.545559+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2115,51 +2115,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:24.286913+00:00",
+   "retrieved_at": "2026-12-10T03:16:20.550345+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2301,51 +2301,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:31.266133+00:00",
+   "retrieved_at": "2026-12-10T03:16:26.654548+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2487,51 +2487,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:37.749442+00:00",
+   "retrieved_at": "2026-12-10T03:16:32.467080+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,51 +2673,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:43.128167+00:00",
+   "retrieved_at": "2026-12-10T03:16:37.780842+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2907,51 +2907,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2964,7 +2964,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:31.179949+00:00",
+   "retrieved_at": "2026-12-10T03:16:30.176252+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3093,51 +3093,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3150,7 +3150,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:37.723526+00:00",
+   "retrieved_at": "2026-12-10T03:16:35.218527+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3297,51 +3297,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3354,7 +3354,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:43.132491+00:00",
+   "retrieved_at": "2026-12-10T03:16:36.815515+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3531,51 +3531,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3588,7 +3588,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:31.217781+00:00",
+   "retrieved_at": "2026-12-10T03:16:27.106873+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3717,51 +3717,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3774,7 +3774,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:29.787570+00:00",
+   "retrieved_at": "2026-12-10T03:16:26.297551+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3903,51 +3903,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3960,7 +3960,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:24.335661+00:00",
+   "retrieved_at": "2026-12-10T03:16:24.061053+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4089,51 +4089,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4146,7 +4146,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:20.720164+00:00",
+   "retrieved_at": "2026-12-10T03:16:15.270115+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4218,51 +4218,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4277,7 +4277,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:23.597950+00:00",
+   "retrieved_at": "2026-12-10T03:16:25.713928+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4406,51 +4406,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4463,7 +4463,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:47.185388+00:00",
+   "retrieved_at": "2026-12-10T03:16:39.554468+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4535,51 +4535,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4594,7 +4594,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:16.819436+00:00",
+   "retrieved_at": "2026-12-10T03:16:13.871310+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4723,51 +4723,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4780,7 +4780,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:23.666227+00:00",
+   "retrieved_at": "2026-12-10T03:16:19.760348+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4909,51 +4909,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4966,7 +4966,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-09T11:37:16.785057+00:00",
+   "retrieved_at": "2026-12-10T03:16:13.878168+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5095,51 +5095,51 @@
    ],
    "market_news": [
     {
-     "title": "Một thế lực vừa tung trăm tỷ mua cổ phiếu Việt Nam trong phiên tăng mạnh",
-     "url": "https://cafef.vn/mot-the-luc-vua-tung-tram-ty-mua-co-phieu-viet-nam-trong-phien-tang-manh-188261209180810468.chn",
-     "date": "2026-12-09T11:08:00+00:00",
+     "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+     "url": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+     "date": "2026-12-10T03:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Phát hành trái phiếu doanh nghiệp bật tăng 69%",
-     "url": "https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn",
-     "date": "2026-12-09T09:00:00+00:00",
+     "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+     "url": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+     "date": "2026-12-10T03:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tin vui kép: Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index bật tăng gần 30 điểm",
-     "url": "https://cafef.vn/tin-vui-kep-khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-bat-tang-gan-30-diem-188261209153602883.chn",
-     "date": "2026-12-09T08:45:00+00:00",
+     "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhựa Tiền Phong sắp nhận cổ tức tiền mặt tỷ lệ 50%",
-     "url": "https://cafef.vn/co-dong-nhua-tien-phong-sap-nhan-co-tuc-tien-mat-ty-le-50-188261209145005229.chn",
-     "date": "2026-12-09T08:43:00+00:00",
+     "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+     "url": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+     "date": "2026-12-10T02:59:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Trung Nam rót hơn 4.100 tỷ đồng vào hai dự án điện gió, điện mặt trời tại Vĩnh Long",
-     "url": "https://cafef.vn/trung-nam-rot-hon-4100-ty-dong-vao-hai-du-an-dien-gio-dien-mat-troi-tai-vinh-long-188261209152329137.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+     "url": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+     "date": "2026-12-10T01:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "3 người Canada, Pháp thắng giải 3 triệu USD ở VN gợi ý cách giải cứu nơi tạo ra doanh thu 2.500 tỷ USD cho TG",
-     "url": "https://cafef.vn/3-nguoi-canada-phap-thang-giai-3-trieu-usd-o-vn-goi-y-cach-giai-cuu-noi-tao-ra-doanh-thu-2500-ty-usd-cho-tg-188261209152225913.chn",
-     "date": "2026-12-09T08:40:00+00:00",
+     "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+     "url": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+     "date": "2026-12-09T23:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-     "url": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-     "date": "2026-12-09T08:38:00+00:00",
+     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
+     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
+     "date": "2026-12-09T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-     "url": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-     "date": "2026-12-09T08:36:11+00:00",
+     "title": "CEO ACBS dự báo M&A tăng tốc trong năm 2027, hé lộ nhóm doanh nghiệp Việt Nam đang lọt \"tầm ngắm\" của các nhà đầu tư quốc tế",
+     "url": "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn",
+     "date": "2026-12-09T17:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
