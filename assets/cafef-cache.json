@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-14T05:43:12.714792+00:00",
+ "generated_at": "2026-12-15T02:02:05.690308+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:10.505721+00:00",
+   "retrieved_at": "2026-12-15T02:02:03.710061+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,6 +82,18 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Thông báo Thay đổi số lượng cổ phiếu có quyền biểu quyết",
+     "url": "https://cafef.vn/du-lieu/ABB-3041530/abb-thong-bao-thay-doi-so-luong-co-phieu-co-quyen-bieu-quyet.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Thông báo thay đổi địa điểm PGD Tây Sài Gòn",
+     "url": "https://cafef.vn/du-lieu/ABB-3041526/abb-thong-bao-thay-doi-dia-diem-pgd-tay-sai-gon.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Đã phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu",
      "url": "https://cafef.vn/du-lieu/ABB-3040145/abb-da-phat-hanh-co-phieu-de-tang-von-co-phan-tu-nguon-von-chu-so-huu.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -128,67 +140,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3028380/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-viec-ky-hop-tac-bao-tri-147-may-atmcdm-hang-diebold.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Quy chế công bố thông tin",
-     "url": "https://cafef.vn/du-lieu/ABB-3025794/abb-quy-che-cong-bo-thong-tin.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Tài liệu báo cáo phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu",
-     "url": "https://cafef.vn/du-lieu/ABB-3025792/abb-tai-lieu-bao-cao-phat-hanh-co-phieu-de-tang-von-co-phan-tu-nguon-von-chu-so-huu.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:46.074864+00:00",
+   "retrieved_at": "2026-12-15T02:01:45.269997+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,51 +330,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:11.831709+00:00",
+   "retrieved_at": "2026-12-15T02:02:05.689690+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +488,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:00.183309+00:00",
+   "retrieved_at": "2026-12-15T02:01:55.598875+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -710,51 +710,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:46.076522+00:00",
+   "retrieved_at": "2026-12-15T02:01:45.430017+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -896,51 +896,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:11.991584+00:00",
+   "retrieved_at": "2026-12-15T02:02:04.986707+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,51 +1054,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:05.287078+00:00",
+   "retrieved_at": "2026-12-15T02:01:59.263275+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1240,51 +1240,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:46.701801+00:00",
+   "retrieved_at": "2026-12-15T02:01:45.603461+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1370,8 +1370,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "CTG: Thông báo thay đổi nhân sự",
-     "url": "https://cafef.vn/du-lieu/CTG-3040255/ctg-thong-bao-thay-doi-nhan-su.chn?utm_source=du-lieu",
+     "title": "CTG: Bổ nhiệm ông Lê Việt Đức giữ chức Phó Tổng giám đốc từ 12.12.2026",
+     "url": "https://cafef.vn/du-lieu/CTG-3040255/ctg-bo-nhiem-ong-le-viet-duc-giu-chuc-pho-tong-giam-doc-tu-12122026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -1426,51 +1426,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:00.985335+00:00",
+   "retrieved_at": "2026-12-15T02:01:57.098013+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,51 +1612,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:54.504096+00:00",
+   "retrieved_at": "2026-12-15T02:01:50.204841+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1741,51 +1741,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:05.679147+00:00",
+   "retrieved_at": "2026-12-15T02:01:59.620574+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1867,6 +1867,12 @@
    ],
    "disclosures": [
     {
+     "title": "KLB: Nghị quyết HĐQT số 40, 41 ngày 14/12/2026",
+     "url": "https://cafef.vn/du-lieu/KLB-3041806/klb-nghi-quyet-hdqt-so-40-41-ngay-14122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "KLB: Giải trình nguyên nhân cổ phiếu tăng trần 5 phiên liên tiếp (từ 03/12/2026 đến 09/12/2026)",
      "url": "https://cafef.vn/du-lieu/KLB-3039471/klb-giai-trinh-nguyen-nhan-co-phieu-tang-tran-5-phien-lien-tiep-tu-03122026-den-09122026.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1919,61 +1925,55 @@
      "url": "https://cafef.vn/du-lieu/KLB-3019500/klb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-klb-cham-dut-hoat-dong-mot-so-phong-gd.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: Thông báo công văn của NHNN về chấp thuận cho KLB chấm dứt hoạt động Phòng GD Phước Long",
-     "url": "https://cafef.vn/du-lieu/KLB-3018428/klb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-klb-cham-dut-hoat-dong-phong-gd-phuoc-long.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:53.726975+00:00",
+   "retrieved_at": "2026-12-15T02:01:50.777997+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2115,51 +2115,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:52.591779+00:00",
+   "retrieved_at": "2026-12-15T02:01:50.293078+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2239,6 +2239,18 @@
    ],
    "disclosures": [
     {
+     "title": "MBB: Quyết định thay đổi địa diểm PGD Mộc Châu",
+     "url": "https://cafef.vn/du-lieu/MBB-3041623/mbb-quyet-dinh-thay-doi-dia-diem-pgd-moc-chau.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MBB: Quyết định ban hành Điều lệ MB (sửa đổi lần 02 năm 2026)",
+     "url": "https://cafef.vn/du-lieu/MBB-3041615/mbb-quyet-dinh-ban-hanh-dieu-le-mb-sua-doi-lan-02-nam-2026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MBB: Thông báo thay đổi Giấy phép thành lập và hoạt động (kèm Quyết định của NHNN)",
      "url": "https://cafef.vn/du-lieu/MBB-3041448/mbb-thong-bao-thay-doi-giay-phep-thanh-lap-va-hoat-dong-kem-quyet-dinh-cua-nhnn.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2285,67 +2297,55 @@
      "url": "https://cafef.vn/du-lieu/MBB-3038006/mbb-tap-doan-cong-nghiep-vien-thong-quan-doi-da-mua-27000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Quyết định về việc kết thúc đợt chào bán cổ phiếu riêng lẻ để tăng vốn điều lệ",
-     "url": "https://cafef.vn/du-lieu/MBB-3038011/mbb-quyet-dinh-ve-viec-ket-thuc-dot-chao-ban-co-phieu-rieng-le-de-tang-von-dieu-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Quyết định về việc thành lập Văn phòng Đại diện Singapore",
-     "url": "https://cafef.vn/du-lieu/MBB-3037607/mbb-quyet-dinh-ve-viec-thanh-lap-van-phong-dai-dien-singapore.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:00.073135+00:00",
+   "retrieved_at": "2026-12-15T02:01:54.945393+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2487,51 +2487,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:06.217037+00:00",
+   "retrieved_at": "2026-12-15T02:01:59.367470+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2611,6 +2611,12 @@
    ],
    "disclosures": [
     {
+     "title": "NAB: Nhận được công văn của UBCKNN về báo cáo kết quả chào bán CP riêng lẻ",
+     "url": "https://cafef.vn/du-lieu/NAB-3041801/nab-nhan-duoc-cong-van-cua-ubcknn-ve-bao-cao-ket-qua-chao-ban-cp-rieng-le.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "NAB: CBTT kết quả chào bán cổ phiếu riêng lẻ 2026",
      "url": "https://cafef.vn/du-lieu/NAB-3038641/nab-cbtt-ket-qua-chao-ban-co-phieu-rieng-le-2026.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2663,61 +2669,55 @@
      "url": "https://cafef.vn/du-lieu/NAB-3024374/nab-19112026-niem-yet-bo-sung-100000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NAB: Thông báo ngày ĐKCC để thực hiện trả lãi trái phiếu doanh nghiệp mã NAB125004",
-     "url": "https://cafef.vn/du-lieu/NAB-3023356/nab-thong-bao-ngay-dkcc-de-thuc-hien-tra-lai-trai-phieu-doanh-nghiep-ma-nab125004.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:06.231840+00:00",
+   "retrieved_at": "2026-12-15T02:02:00.559927+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2777,12 +2777,6 @@
     {
      "title": "NVB: Báo cáo tài chính quý 3/2026",
      "url": "https://cafef.vn/NVB-3010806/nvb-bao-cao-tai-chinh-quy-32026.chn",
-     "type": "bctc",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: Báo cáo tài chính quý 3/2026 (công ty mẹ)",
-     "url": "https://cafef.vn/NVB-3010805/nvb-bao-cao-tai-chinh-quy-32026-cong-ty-me.chn",
      "type": "bctc",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2845,6 +2839,12 @@
    ],
    "disclosures": [
     {
+     "title": "NVB: Nghị quyết Hội đồng quản trị",
+     "url": "https://cafef.vn/du-lieu/NVB-3041680/nvb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "NVB: Vợ ông Lê Văn Quý Thành viên BKS đã bán 65.000 CP",
      "url": "https://cafef.vn/du-lieu/NVB-3002416/nvb-vo-ong-le-van-quy-thanh-vien-bks-da-ban-65000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2897,61 +2897,55 @@
      "url": "https://cafef.vn/du-lieu/NVB-2958812/nvb-nhnn-thong-qua-dia-diem-moi-cua-pgd-lang-thuong.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: Tài liệu lấy ý kiến CĐ bằng văn bản v/v phát hành riêng lẻ cổ phiếu năm 2027",
-     "url": "https://cafef.vn/du-lieu/NVB-2957828/nvb-tai-lieu-lay-y-kien-cd-bang-van-ban-vv-phat-hanh-rieng-le-co-phieu-nam-2027.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2964,7 +2958,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:00.032458+00:00",
+   "retrieved_at": "2026-12-15T02:01:55.243505+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3093,51 +3087,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3150,7 +3144,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:06.185591+00:00",
+   "retrieved_at": "2026-12-15T02:01:59.859946+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3297,51 +3291,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3354,7 +3348,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:06.556348+00:00",
+   "retrieved_at": "2026-12-15T02:02:01.338699+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3531,51 +3525,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3588,7 +3582,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:59.255836+00:00",
+   "retrieved_at": "2026-12-15T02:01:54.778150+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3661,8 +3655,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "SHB: Nghị quyết HĐQT số 58 ngày 10/12/2026 và số 59 ngày 11/12/2026",
-     "url": "https://cafef.vn/du-lieu/SHB-3041441/shb-nghi-quyet-hdqt-so-58-ngay-10122026-va-so-59-ngay-11122026.chn?utm_source=du-lieu",
+     "title": "SHB: Nghị quyết HĐQT về kết quả phát hành cp ESOP, thông qua việc tái cấp hạn mức phát hành L/C đối với Khách hàng doanh nghiệp",
+     "url": "https://cafef.vn/du-lieu/SHB-3041441/shb-nghi-quyet-hdqt-ve-ket-qua-phat-hanh-cp-esop-thong-qua-viec-tai-cap-han-muc-phat-hanh-lc-doi-voi-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -3717,51 +3711,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3774,7 +3768,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:00.024627+00:00",
+   "retrieved_at": "2026-12-15T02:01:54.853817+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3903,51 +3897,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3960,7 +3954,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:53.724643+00:00",
+   "retrieved_at": "2026-12-15T02:01:50.584128+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4089,51 +4083,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4146,7 +4140,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:47.418147+00:00",
+   "retrieved_at": "2026-12-15T02:01:45.095844+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4156,8 +4150,20 @@
    "reports": [],
    "disclosures": [
     {
-     "title": "TCB: Quyết định về việc thay đổi đăng ký niêm yết",
-     "url": "https://cafef.vn/du-lieu/TCB-3040298/tcb-quyet-dinh-ve-viec-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
+     "title": "TCB: Quyết định về việc sửa đổi lần 2 năm 2026 và ban hành Điều lệ",
+     "url": "https://cafef.vn/du-lieu/TCB-3041832/tcb-quyet-dinh-ve-viec-sua-doi-lan-2-nam-2026-va-ban-hanh-dieu-le.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: Nghị quyết HĐQT số 0706 ngày 14/12/2026",
+     "url": "https://cafef.vn/du-lieu/TCB-3041819/tcb-nghi-quyet-hdqt-so-0706-ngay-14122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: 15.12.2026, niêm yết bổ sung 3.543.115.125 cp",
+     "url": "https://cafef.vn/du-lieu/TCB-3040298/tcb-15122026-niem-yet-bo-sung-3543115125-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4202,67 +4208,55 @@
      "url": "https://cafef.vn/du-lieu/TCB-3037209/tcb-nghi-quyet-hdqt-ve-phe-duyet-han-muc-tin-dung-cho-ctcp-thanh-toan-so-mobifone.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Nghị quyết HĐQT về phê duyệt hạn mức tín dụng cho CTCP Eurowindow",
-     "url": "https://cafef.vn/du-lieu/TCB-3037631/tcb-nghi-quyet-hdqt-ve-phe-duyet-han-muc-tin-dung-cho-ctcp-eurowindow.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Nghị quyết HĐQT thông qua thỏa thuận hợp tác giữa TCB và CTCP Hạ tầng hàng không Masterise",
-     "url": "https://cafef.vn/du-lieu/TCB-3037641/tcb-nghi-quyet-hdqt-thong-qua-thoa-thuan-hop-tac-giua-tcb-va-ctcp-ha-tang-hang-khong-masterise.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4277,7 +4271,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:53.750215+00:00",
+   "retrieved_at": "2026-12-15T02:01:51.159674+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4344,6 +4338,12 @@
    ],
    "disclosures": [
     {
+     "title": "TPB: Nghị quyết HĐQT về việc phê duyệt phương án phát hành trái phiếu riêng lẻ tăng vốn cấp 2 lần 2 năm 2026",
+     "url": "https://cafef.vn/du-lieu/TPB-3041818/tpb-nghi-quyet-hdqt-ve-viec-phe-duyet-phuong-an-phat-hanh-trai-phieu-rieng-le-tang-von-cap-2-lan-2-nam-2026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "TPB: Thông báo về việc đề cử, ứng cử nhân sự dự kiến bầu bổ sung Thành viên HĐQT nhiệm kỳ 2023-2028",
      "url": "https://cafef.vn/du-lieu/TPB-3038751/tpb-thong-bao-ve-viec-de-cu-ung-cu-nhan-su-du-kien-bau-bo-sung-thanh-vien-hdqt-nhiem-ky-20232028.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4396,61 +4396,55 @@
      "url": "https://cafef.vn/du-lieu/TPB-3018045/tpb-thong-bao-quyet-dinh-cua-nhnn-ve-viec-bo-sung-noi-dung-hoat-dong-vao-giay-phep-thanh-lap-va-hoat-dong-cua-tpb.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TPB: Quyết định của NHNNVN về việc bổ sung nội dung hoạt động vào Giấy phép thành lập và hoạt động",
-     "url": "https://cafef.vn/du-lieu/TPB-3018040/tpb-quyet-dinh-cua-nhnnvn-ve-viec-bo-sung-noi-dung-hoat-dong-vao-giay-phep-thanh-lap-va-hoat-dong.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4463,7 +4457,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:43:12.714001+00:00",
+   "retrieved_at": "2026-12-15T02:02:04.440949+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4535,51 +4529,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4594,7 +4588,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:46.704507+00:00",
+   "retrieved_at": "2026-12-15T02:01:45.559661+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4723,51 +4717,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4780,7 +4774,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:53.731625+00:00",
+   "retrieved_at": "2026-12-15T02:01:49.969047+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4847,6 +4841,12 @@
    ],
    "disclosures": [
     {
+     "title": "VIB: Nghị quyết và Biên bản kiểm phiếu bằng hình thức lấy ý kiến cổ đông bằng văn bản",
+     "url": "https://cafef.vn/du-lieu/VIB-3041740/vib-nghi-quyet-va-bien-ban-kiem-phieu-bang-hinh-thuc-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VIB: Phiếu lấy ý kiến cổ đông",
      "url": "https://cafef.vn/du-lieu/VIB-3025092/vib-phieu-lay-y-kien-co-dong.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4899,61 +4899,55 @@
      "url": "https://cafef.vn/du-lieu/VIB-3009654/vib-giai-trinh-bien-dong-lnst-quy-32026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VIB: 30.10.2026, niêm yết bổ sung 331.380.542 cp",
-     "url": "https://cafef.vn/du-lieu/VIB-3009437/vib-30102026-niem-yet-bo-sung-331380542-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4966,7 +4960,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-14T05:42:46.974230+00:00",
+   "retrieved_at": "2026-12-15T02:01:45.314102+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5095,51 +5089,51 @@
    ],
    "market_news": [
     {
-     "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-     "url": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-     "date": "2026-12-14T04:47:00+00:00",
+     "title": "Chứng khoán An Bình (ABS) và bước ngoặt ở tuổi 20: Khi nội lực tạo nên tăng trưởng đột phá",
+     "url": "https://cafef.vn/chung-khoan-an-binh-abs-va-buoc-ngoat-o-tuoi-20-khi-noi-luc-tao-nen-tang-truong-dot-pha-188261214221707498.chn",
+     "date": "2026-12-15T01:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-     "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-     "date": "2026-12-14T04:34:00+00:00",
+     "title": "Định giá cổ phiếu ngân hàng về vùng thấp, SGI Capital lưu ý một vấn đề lớn",
+     "url": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-sgi-capital-luu-y-mot-van-de-lon-188261214220506648.chn",
+     "date": "2026-12-14T17:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-     "url": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-     "date": "2026-12-14T04:23:00+00:00",
+     "title": "Một \"mỏ vàng\" mới đang mở ra cho các công ty chứng khoán",
+     "url": "https://cafef.vn/mot-mo-vang-moi-dang-mo-ra-cho-cac-cong-ty-chung-khoan-188261214220634885.chn",
+     "date": "2026-12-14T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-     "date": "2026-12-14T03:56:00+00:00",
+     "title": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
+     "url": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
+     "date": "2026-12-14T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-     "url": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-     "date": "2026-12-14T03:33:00+00:00",
+     "title": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
+     "url": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
+     "date": "2026-12-14T14:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-     "url": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-     "date": "2026-12-14T03:23:00+00:00",
+     "title": "Traphaco (TRA) chốt chi gần 100 tỷ đồng trả cổ tức ngay sau kết luận sai phạm của Thanh tra Chính phủ",
+     "url": "https://cafef.vn/traphaco-tra-chot-chi-gan-100-ty-dong-tra-co-tuc-ngay-sau-ket-luan-sai-pham-cua-thanh-tra-chinh-phu-188261214212831823.chn",
+     "date": "2026-12-14T14:29:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lịch chốt quyền cổ tức tuần từ 14-18/12: Tỷ lệ cao nhất 27,5%",
-     "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Chủ tịch doanh nghiệp chi tiền mua cổ phiếu đắt hơn 4 lần thị giá",
+     "url": "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn",
+     "date": "2026-12-14T14:18:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Vàng nhẫn PNJ gây bất ngờ",
-     "url": "https://cafef.vn/gia-vang-hom-nay-14-12-vang-nhan-pnj-gay-bat-ngo-188261214095244188.chn",
-     "date": "2026-12-14T03:09:00+00:00",
+     "title": "Cổ phiếu KLB, PNJ đồng loạt “cháy hàng” trong phiên đầu tuần",
+     "url": "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn",
+     "date": "2026-12-14T14:17:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
