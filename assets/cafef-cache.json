@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-15T23:22:22.183402+00:00",
+ "generated_at": "2026-12-16T11:47:32.777912+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:19.886942+00:00",
+   "retrieved_at": "2026-12-16T11:47:30.824463+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -22,6 +22,13 @@
      "url": "https://cafef.vn/du-lieu/ABB-3003887/abb-bao-cao-tai-chinh-quy-32026.chn?utm_source=du-lieu",
      "type": "bctc",
      "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
     },
     {
      "title": "ABB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
@@ -48,13 +55,6 @@
      "title": "ABB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "ABB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -144,51 +144,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:21:53.291996+00:00",
+   "retrieved_at": "2026-12-16T11:47:05.369063+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,51 +330,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:21.169405+00:00",
+   "retrieved_at": "2026-12-16T11:47:30.777930+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +488,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:09.562104+00:00",
+   "retrieved_at": "2026-12-16T11:47:19.786005+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -590,6 +590,13 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
+     "title": "BAB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
+    {
      "title": "BAB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
      "period_end": "2026-06-30",
@@ -614,13 +621,6 @@
      "title": "BAB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "BAB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -710,51 +710,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:21:53.283539+00:00",
+   "retrieved_at": "2026-12-16T11:47:05.361296+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -775,6 +775,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "BID: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "BID: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -800,13 +807,6 @@
      "title": "BID: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "BID: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -840,8 +840,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "BID: Báo cáo kết quả đợt phát hành cổ phiếu để trả cổ tức và Thông báo thay đổi số lượng cổ phiếu có quyền biểu quyết đang lưu hành",
-     "url": "https://cafef.vn/du-lieu/BID-3042480/bid-bao-cao-ket-qua-dot-phat-hanh-co-phieu-de-tra-co-tuc-va-thong-bao-thay-doi-so-luong-co-phieu-co-quyen-bieu-quyet-dang-luu-hanh.chn?utm_source=du-lieu",
+     "title": "BID: Số lượng cổ phiếu có quyền biểu quyết đang lưu hành là 9.175.440.719 cp",
+     "url": "https://cafef.vn/du-lieu/BID-3042480/bid-so-luong-co-phieu-co-quyen-bieu-quyet-dang-luu-hanh-la-9175440719-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -896,51 +896,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:21.711961+00:00",
+   "retrieved_at": "2026-12-16T11:47:30.812005+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,51 +1054,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:14.424744+00:00",
+   "retrieved_at": "2026-12-16T11:47:24.127681+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1119,6 +1119,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "BVB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "BVB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1144,13 +1151,6 @@
      "title": "BVB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "BVB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -1240,51 +1240,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:21:55.350136+00:00",
+   "retrieved_at": "2026-12-16T11:47:05.395868+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1305,6 +1305,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "CTG: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "CTG: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1334,13 +1341,6 @@
      "type": "bctc_data"
     },
     {
-     "title": "CTG: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
      "title": "CTG: Dữ liệu BCTC năm 2024 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
      "period_end": "2024-12-31",
@@ -1363,6 +1363,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "CTG: Nghị quyết HĐQT về việc thông qua phương án phân phối lợi nhuận năm 2024, 2025",
+     "url": "https://cafef.vn/du-lieu/CTG-3043412/ctg-nghi-quyet-hdqt-ve-viec-thong-qua-phuong-an-phan-phoi-loi-nhuan-nam-2024-2025.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "CTG: Thông báo ký hợp đồng kiểm toán BCTC 2027",
      "url": "https://cafef.vn/du-lieu/CTG-3040258/ctg-thong-bao-ky-hop-dong-kiem-toan-bctc-2027.chn?utm_source=du-lieu",
@@ -1416,61 +1422,55 @@
      "url": "https://cafef.vn/du-lieu/CTG-3015547/ctg-cac-van-ban-cua-hnx-ve-viec-huy-niem-yet-trai-phieu-ctg121031.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "CTG: Quyết định của HĐQT về việc chấm dứt hoạt động Văn phòng đại diện tại Đà Nẵng",
-     "url": "https://cafef.vn/du-lieu/CTG-3014598/ctg-quyet-dinh-cua-hdqt-ve-viec-cham-dut-hoat-dong-van-phong-dai-dien-tai-da-nang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:09.565900+00:00",
+   "retrieved_at": "2026-12-16T11:47:19.767376+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1491,6 +1491,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "EIB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "EIB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1516,13 +1523,6 @@
      "title": "EIB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "EIB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -1612,51 +1612,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:03.218294+00:00",
+   "retrieved_at": "2026-12-16T11:47:13.207896+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1741,51 +1741,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:14.708562+00:00",
+   "retrieved_at": "2026-12-16T11:47:24.088105+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1808,6 +1808,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "KLB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "KLB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1837,13 +1844,6 @@
      "type": "bctc_data"
     },
     {
-     "title": "KLB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
      "title": "KLB: Dữ liệu BCTC năm 2024 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
      "period_end": "2024-12-31",
@@ -1866,6 +1866,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "KLB: Nhận được Quyết định của HNX về việc chấp thuận niêm yết trái phiếu mã KLBC12602",
+     "url": "https://cafef.vn/du-lieu/KLB-3043105/klb-nhan-duoc-quyet-dinh-cua-hnx-ve-viec-chap-thuan-niem-yet-trai-phieu-ma-klbc12602.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "KLB: Nghị quyết HĐQT thay đổi địa điểm, đổi tên Chi nhánh Quảng Nam, Chi nhánh Đà Nẵng",
      "url": "https://cafef.vn/du-lieu/KLB-3041806/klb-nghi-quyet-hdqt-thay-doi-dia-diem-doi-ten-chi-nhanh-quang-nam-chi-nhanh-da-nang.chn?utm_source=du-lieu",
@@ -1919,61 +1925,55 @@
      "url": "https://cafef.vn/du-lieu/KLB-3019501/klb-thong-bao-nhan-duoc-cac-van-ban-cua-nhnnvn-chi-nhanh-khu-vuc-14-ve-viec-cham-dut-hoat-dong-mot-so-pgd.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: Thông báo công văn của NHNN về chấp thuận cho KLB chấm dứt hoạt động một số Phòng GD",
-     "url": "https://cafef.vn/du-lieu/KLB-3019500/klb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-klb-cham-dut-hoat-dong-mot-so-phong-gd.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:01.949239+00:00",
+   "retrieved_at": "2026-12-16T11:47:14.323888+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -1994,6 +1994,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "LPB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "LPB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2019,13 +2026,6 @@
      "title": "LPB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "LPB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -2115,51 +2115,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:01.921229+00:00",
+   "retrieved_at": "2026-12-16T11:47:13.165194+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2180,6 +2180,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "MBB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "MBB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2209,13 +2216,6 @@
      "type": "bctc_data"
     },
     {
-     "title": "MBB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
      "title": "MBB: Dữ liệu BCTC năm 2024 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
      "period_end": "2024-12-31",
@@ -2238,6 +2238,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "MBB: Thông báo thay đổi nhân sự",
+     "url": "https://cafef.vn/du-lieu/MBB-3043322/mbb-thong-bao-thay-doi-nhan-su.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "MBB: Quyết định thay đổi địa diểm PGD Mộc Châu",
      "url": "https://cafef.vn/du-lieu/MBB-3041623/mbb-quyet-dinh-thay-doi-dia-diem-pgd-moc-chau.chn?utm_source=du-lieu",
@@ -2291,61 +2297,55 @@
      "url": "https://cafef.vn/du-lieu/MBB-3038003/mbb-da-phat-hanh-199880715-co-phieu-rieng-le.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Tập đoàn Công nghiệp - Viễn thông Quân đội đã mua 27.000.000 cp",
-     "url": "https://cafef.vn/du-lieu/MBB-3038006/mbb-tap-doan-cong-nghiep-vien-thong-quan-doi-da-mua-27000000-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:08.336103+00:00",
+   "retrieved_at": "2026-12-16T11:47:18.505999+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2366,6 +2366,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "MSB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "MSB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2391,13 +2398,6 @@
      "title": "MSB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "MSB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -2487,51 +2487,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:14.434926+00:00",
+   "retrieved_at": "2026-12-16T11:47:24.117394+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2552,6 +2552,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "NAB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "NAB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2577,13 +2584,6 @@
      "title": "NAB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "NAB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -2673,51 +2673,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:15.918484+00:00",
+   "retrieved_at": "2026-12-16T11:47:26.528771+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2775,10 +2775,11 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "NVB: Báo cáo tài chính quý 3/2026",
-     "url": "https://cafef.vn/NVB-3010806/nvb-bao-cao-tai-chinh-quy-32026.chn",
-     "type": "bctc",
-     "source": "CafeF - công bố doanh nghiệp"
+     "title": "NVB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
     },
     {
      "title": "NVB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
@@ -2805,13 +2806,6 @@
      "title": "NVB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "NVB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -2901,51 +2895,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2958,7 +2952,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:07.776627+00:00",
+   "retrieved_at": "2026-12-16T11:47:18.513836+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -2966,6 +2960,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "OCB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "OCB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -2991,13 +2992,6 @@
      "title": "OCB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "OCB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -3087,51 +3081,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3144,7 +3138,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:14.713245+00:00",
+   "retrieved_at": "2026-12-16T11:47:24.096033+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3171,6 +3165,13 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
+     "title": "PGB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
+    {
      "title": "PGB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
      "period_end": "2026-06-30",
@@ -3195,13 +3196,6 @@
      "title": "PGB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "PGB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -3291,51 +3285,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3348,7 +3342,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:15.397550+00:00",
+   "retrieved_at": "2026-12-16T11:47:26.523778+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3405,6 +3399,13 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
+     "title": "SGB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
+    {
      "title": "SGB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
      "period_end": "2026-06-30",
@@ -3429,13 +3430,6 @@
      "title": "SGB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "SGB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -3525,51 +3519,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3582,7 +3576,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:07.125323+00:00",
+   "retrieved_at": "2026-12-16T11:47:17.991898+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3590,6 +3584,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "SHB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "SHB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3619,13 +3620,6 @@
      "type": "bctc_data"
     },
     {
-     "title": "SHB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
      "title": "SHB: Dữ liệu BCTC năm 2024 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
      "period_end": "2024-12-31",
@@ -3648,6 +3642,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "SHB: Thông báo công văn của UBCKNN về tài liệu báo cáo điều chỉnh kết quả phát hành cổ phiếu ESOP của SHB",
+     "url": "https://cafef.vn/du-lieu/SHB-3043403/shb-thong-bao-cong-van-cua-ubcknn-ve-tai-lieu-bao-cao-dieu-chinh-ket-qua-phat-hanh-co-phieu-esop-cua-shb.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "SHB: Nghị quyết HĐQT về kết quả phát hành cp ESOP, thông qua việc tái cấp hạn mức phát hành L/C đối với Khách hàng doanh nghiệp",
      "url": "https://cafef.vn/du-lieu/SHB-3041441/shb-nghi-quyet-hdqt-ve-ket-qua-phat-hanh-cp-esop-thong-qua-viec-tai-cap-han-muc-phat-hanh-lc-doi-voi-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
@@ -3701,61 +3701,55 @@
      "url": "https://cafef.vn/du-lieu/SHB-3027410/shb-25112026-niem-yet-bo-sung-200000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "SHB: Thông báo quyết định của NHNN về việc sửa đổi nội dung vốn điều lệ tại Giấy phép thành lập và hoạt động của SHB",
-     "url": "https://cafef.vn/du-lieu/SHB-3022905/shb-thong-bao-quyet-dinh-cua-nhnn-ve-viec-sua-doi-noi-dung-von-dieu-le-tai-giay-phep-thanh-lap-va-hoat-dong-cua-shb.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3768,7 +3762,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:08.349437+00:00",
+   "retrieved_at": "2026-12-16T11:47:17.955224+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3776,6 +3770,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "SSB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "SSB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3801,13 +3802,6 @@
      "title": "SSB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "SSB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -3897,51 +3891,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3954,7 +3948,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:01.931604+00:00",
+   "retrieved_at": "2026-12-16T11:47:13.197783+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -3962,6 +3956,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "STB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "STB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -3987,13 +3988,6 @@
      "title": "STB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "STB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -4083,51 +4077,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4140,7 +4134,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:21:55.346865+00:00",
+   "retrieved_at": "2026-12-16T11:47:06.993981+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4150,14 +4144,14 @@
    "reports": [],
    "disclosures": [
     {
-     "title": "TCB: Nghị quyết HĐQT về việc phê duyệt TCBS cung cấp dịch vụ phát hành trái phiếu TCB lần 26,27,28,29",
-     "url": "https://cafef.vn/du-lieu/TCB-3042642/tcb-nghi-quyet-hdqt-ve-viec-phe-duyet-tcbs-cung-cap-dich-vu-phat-hanh-trai-phieu-tcb-lan-26272829.chn?utm_source=du-lieu",
+     "title": "TCB: Nghị quyết HĐQT thông qua kết quả phân phối cổ phiếu ESOP 2026 và phương án xử lý cp không phân phối hết",
+     "url": "https://cafef.vn/du-lieu/TCB-3042640/tcb-nghi-quyet-hdqt-thong-qua-ket-qua-phan-phoi-co-phieu-esop-2026-va-phuong-an-xu-ly-cp-khong-phan-phoi-het.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "TCB: Nghị quyết HĐQT về việc thông qua kết quả phân phối cổ phiếu ESOP 2026 và phương án xử lý CP không phân phối hết",
-     "url": "https://cafef.vn/du-lieu/TCB-3042640/tcb-nghi-quyet-hdqt-ve-viec-thong-qua-ket-qua-phan-phoi-co-phieu-esop-2026-va-phuong-an-xu-ly-cp-khong-phan-phoi-het.chn?utm_source=du-lieu",
+     "title": "TCB: Nghị quyết HĐQT phê duyệt TCBS cung cấp dịch vụ phát hành trái phiếu TCB lần 26,27,28,29",
+     "url": "https://cafef.vn/du-lieu/TCB-3042642/tcb-nghi-quyet-hdqt-phe-duyet-tcbs-cung-cap-dich-vu-phat-hanh-trai-phieu-tcb-lan-26272829.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4212,51 +4206,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4271,7 +4265,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:02.172053+00:00",
+   "retrieved_at": "2026-12-16T11:47:12.504293+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4279,6 +4273,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "TPB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "TPB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4304,13 +4305,6 @@
      "title": "TPB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "TPB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -4400,51 +4394,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4457,7 +4451,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:22.182447+00:00",
+   "retrieved_at": "2026-12-16T11:47:32.777173+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4529,51 +4523,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4588,7 +4582,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:21:53.296625+00:00",
+   "retrieved_at": "2026-12-16T11:47:07.049922+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4596,6 +4590,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "VCB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "VCB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4625,13 +4626,6 @@
      "type": "bctc_data"
     },
     {
-     "title": "VCB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
      "title": "VCB: Dữ liệu BCTC năm 2024 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
      "period_end": "2024-12-31",
@@ -4655,8 +4649,8 @@
    ],
    "disclosures": [
     {
-     "title": "VCB: Nghị quyết HĐQT về việc phê duyệt chủ trương thay đổi địa điểm trụ sở Chi nhánh Phú Nhuận",
-     "url": "https://cafef.vn/du-lieu/VCB-3042509/vcb-nghi-quyet-hdqt-ve-viec-phe-duyet-chu-truong-thay-doi-dia-diem-tru-so-chi-nhanh-phu-nhuan.chn?utm_source=du-lieu",
+     "title": "VCB: Nghị quyết HĐQT phê duyệt chủ trương thay đổi địa điểm trụ sở Chi nhánh Phú Nhuận",
+     "url": "https://cafef.vn/du-lieu/VCB-3042509/vcb-nghi-quyet-hdqt-phe-duyet-chu-truong-thay-doi-dia-diem-tru-so-chi-nhanh-phu-nhuan.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4717,51 +4711,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4774,7 +4768,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:22:00.960834+00:00",
+   "retrieved_at": "2026-12-16T11:47:11.519553+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4782,6 +4776,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "VIB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "VIB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4811,13 +4812,6 @@
      "type": "bctc_data"
     },
     {
-     "title": "VIB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
      "title": "VIB: Dữ liệu BCTC năm 2024 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
      "period_end": "2024-12-31",
@@ -4840,6 +4834,30 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "VIB: Báo cáo thay đổi sở hữu cổ đông lớn CTCP Unicap",
+     "url": "https://cafef.vn/du-lieu/VIB-3043455/vib-bao-cao-thay-doi-so-huu-co-dong-lon-ctcp-unicap.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VIB: Báo cáo thay đổi sở hữu cổ đông lớn CTCP Beston",
+     "url": "https://cafef.vn/du-lieu/VIB-3043451/vib-bao-cao-thay-doi-so-huu-co-dong-lon-ctcp-beston.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VIB: Báo cáo thay đổi sở hữu cổ đông lớn CTCP Bellmont",
+     "url": "https://cafef.vn/du-lieu/VIB-3043450/vib-bao-cao-thay-doi-so-huu-co-dong-lon-ctcp-bellmont.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VIB: Báo cáo thay đổi sở hữu của cổ đông lớn Nguyễn Thùy Nga",
+     "url": "https://cafef.vn/du-lieu/VIB-3043325/vib-bao-cao-thay-doi-so-huu-cua-co-dong-lon-nguyen-thuy-nga.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "VIB: Nghị quyết và Biên bản kiểm phiếu bằng hình thức lấy ý kiến cổ đông bằng văn bản",
      "url": "https://cafef.vn/du-lieu/VIB-3041740/vib-nghi-quyet-va-bien-ban-kiem-phieu-bang-hinh-thuc-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
@@ -4875,79 +4893,55 @@
      "url": "https://cafef.vn/du-lieu/VIB-3016189/vib-dieu-le-cong-ty.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VIB: Bổ nhiệm bà Đặng Thị Phương Diễm, ông Trần Chí Thanh giữ chức Phó Tổng giám đốc từ 2.11.2026 (kèm Trích Nghị quyết HĐQT)",
-     "url": "https://cafef.vn/du-lieu/VIB-3014101/vib-bo-nhiem-ba-dang-thi-phuong-diem-ong-tran-chi-thanh-giu-chuc-pho-tong-giam-doc-tu-2112026-kem-trich-nghi-quyet-hdqt.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VIB: Nghị quyết HĐQT đề cử nhân sự dự kiến bầu thành viên HĐQT, lấy ý kiến cổ đông bằng văn bản",
-     "url": "https://cafef.vn/du-lieu/VIB-3012447/vib-nghi-quyet-hdqt-de-cu-nhan-su-du-kien-bau-thanh-vien-hdqt-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VIB: Thông báo về việc niêm yết và giao dịch chứng khoán thay đổi niêm yết",
-     "url": "https://cafef.vn/du-lieu/VIB-3012737/vib-thong-bao-ve-viec-niem-yet-va-giao-dich-chung-khoan-thay-doi-niem-yet.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VIB: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
-     "url": "https://cafef.vn/du-lieu/VIB-3009654/vib-giai-trinh-bien-dong-lnst-quy-32026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4960,7 +4954,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-15T23:21:53.287379+00:00",
+   "retrieved_at": "2026-12-16T11:47:05.436542+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -4968,6 +4962,13 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
+    {
+     "title": "VPB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
+     "url": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
+     "period_end": "2026-09-30",
+     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
+     "type": "bctc_data"
+    },
     {
      "title": "VPB: Dữ liệu BCTC Quý 2/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -4993,13 +4994,6 @@
      "title": "VPB: Dữ liệu BCTC năm 2025 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
      "period_end": "2025-12-31",
-     "source": "CAFEF - bảng số liệu, không phải PDF gốc",
-     "type": "bctc_data"
-    },
-    {
-     "title": "VPB: Dữ liệu BCTC Quý 3/2025 (CAFEF)",
-     "url": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
-     "period_end": "2025-09-30",
      "source": "CAFEF - bảng số liệu, không phải PDF gốc",
      "type": "bctc_data"
     },
@@ -5089,51 +5083,51 @@
    ],
    "market_news": [
     {
-     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
-     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
-     "date": "2026-12-15T23:03:00+00:00",
+     "title": "Chuyện gì xảy ra với cổ phiếu giảm sàn 20 phiên liên tiếp?",
+     "url": "https://cafef.vn/chuyen-gi-xay-ra-voi-co-phieu-giam-san-20-phien-lien-tiep-188261216165223111.chn",
+     "date": "2026-12-16T10:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
-     "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Tự doanh CTCK bán ròng gần 200 tỷ, một mã bị \"xả\" gần 10 triệu cổ phiếu",
+     "url": "https://cafef.vn/tu-doanh-ctck-ban-rong-gan-200-ty-mot-ma-bi-xa-gan-10-trieu-co-phieu-188261216163626547.chn",
+     "date": "2026-12-16T09:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
-     "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-     "date": "2026-12-15T17:05:00+00:00",
+     "title": "Bất ngờ Chủ tịch, Tổng Giám đốc BIDV, Vietcombank, Agribank, VietinBank... và CEO các công ty chứng khoán, tài chính cùng học tại một Đại học top đầu",
+     "url": "https://cafef.vn/bat-ngo-chu-tich-tong-giam-doc-bidv-vietcombank-agribank-vietinbank-va-ceo-cac-cong-ty-chung-khoan-tai-chinh-cung-hoc-tai-mot-dai-hoc-top-dau-188261216133856912.chn",
+     "date": "2026-12-16T09:06:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
-     "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
-     "date": "2026-12-15T17:04:00+00:00",
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "date": "2026-12-16T09:00:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK đưa ra dự báo bất ngờ về PNJ",
-     "url": "https://cafef.vn/ctck-dua-ra-du-bao-bat-ngo-ve-pnj-188261215222728703.chn",
-     "date": "2026-12-15T17:03:00+00:00",
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "date": "2026-12-16T08:58:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-     "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn",
-     "date": "2026-12-15T17:02:00+00:00",
+     "title": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
+     "url": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+     "date": "2026-12-16T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Soi định giá 20 công ty chứng khoán trước thềm năm mới, cổ phiếu nào có dư địa tăng trưởng?",
-     "url": "https://cafef.vn/soi-dinh-gia-20-cong-ty-chung-khoan-truoc-them-nam-moi-co-phieu-nao-co-du-dia-tang-truong-188261215220712589.chn",
-     "date": "2026-12-15T17:01:00+00:00",
+     "title": "Lộ diện 2 cổ phiếu ngân hàng hiếm hoi hút tiền khối ngoại trong năm bán ròng kỷ lục",
+     "url": "https://cafef.vn/lo-dien-2-co-phieu-ngan-hang-hiem-hoi-hut-tien-khoi-ngoai-trong-nam-ban-rong-ky-luc-188261216152433064.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Saigontel (SGT) giải thể 4 công ty con và 1 công ty liên kết",
-     "url": "https://cafef.vn/saigontel-sgt-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215203606707.chn",
-     "date": "2026-12-15T13:49:00+00:00",
+     "title": "SSI thu xếp thành công khoản vay quốc tế 15 triệu USD giữa Camimex Group và Proparco",
+     "url": "https://cafef.vn/ssi-thu-xep-thanh-cong-khoan-vay-quoc-te-15-trieu-usd-giua-camimex-group-va-proparco-188261216123856992.chn",
+     "date": "2026-12-16T08:30:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
