@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-17T10:00:11.565697+00:00",
+ "generated_at": "2026-12-17T17:57:23.707882+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:09.298806+00:00",
+   "retrieved_at": "2026-12-17T17:57:19.851894+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,6 +82,12 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Thông báo chuyển nhượng quyền mua",
+     "url": "https://cafef.vn/du-lieu/ABB-3044251/abb-thong-bao-chuyen-nhuong-quyen-mua.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Số lượng cổ phiếu có quyền biểu quyết 1.799.591.238 cp",
      "url": "https://cafef.vn/du-lieu/ABB-3041530/abb-so-luong-co-phieu-co-quyen-bieu-quyet-1799591238-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -134,15 +140,45 @@
      "url": "https://cafef.vn/du-lieu/ABB-3029353/abb-giay-chung-nhan-chao-ban-them-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Nghị quyết Hội đồng quản trị Phê duyệt việc ký hợp tác bảo trì 147 máy ATM/CDM hãng Diebold",
-     "url": "https://cafef.vn/du-lieu/ABB-3028380/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-viec-ky-hop-tac-bao-tri-147-may-atmcdm-hang-diebold.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
@@ -153,42 +189,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:47.600333+00:00",
+   "retrieved_at": "2026-12-17T17:56:57.154789+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,6 +330,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -339,42 +375,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:10.576212+00:00",
+   "retrieved_at": "2026-12-17T17:57:21.596537+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -425,6 +425,24 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "AGR: Điều lệ Công ty sửa đổi lần thứ 11",
+     "url": "https://cafef.vn/du-lieu/AGR-3044309/agr-dieu-le-cong-ty-sua-doi-lan-thu-11.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "AGR: Nghị quyết HĐQT phê duyệt tăng hạn mức tín dụng tại VietBank",
+     "url": "https://cafef.vn/du-lieu/AGR-3044307/agr-nghi-quyet-hdqt-phe-duyet-tang-han-muc-tin-dung-tai-vietbank.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "AGR: Nghị quyết HĐQT thông qua cập nhật Điều lệ Công ty theo mức vốn điều lệ mới",
+     "url": "https://cafef.vn/du-lieu/AGR-3044306/agr-nghi-quyet-hdqt-thong-qua-cap-nhat-dieu-le-cong-ty-theo-muc-von-dieu-le-moi.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "AGR: Thông báo nhận được Quyết định của SGDCKVN về việc chấp thuận tham gia hệ thống giao dịch các-bon đối với AGR",
      "url": "https://cafef.vn/du-lieu/AGR-3039384/agr-thong-bao-nhan-duoc-quyet-dinh-cua-sgdckvn-ve-viec-chap-thuan-tham-gia-he-thong-giao-dich-cacbon-doi-voi-agr.chn?utm_source=du-lieu",
@@ -466,27 +484,45 @@
      "url": "https://cafef.vn/du-lieu/AGR-3003332/agr-da-phat-hanh-13694970-co-phieu-de-tra-co-tuc-nam-2025.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "AGR: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
-     "url": "https://cafef.vn/du-lieu/AGR-3002162/agr-giai-trinh-bien-dong-lnst-quy-32026-so-voi-cung-ky-nam-truoc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "AGR: 9.10.2026, ngày GDKHQ thực hiện quyền nhận cổ tức bằng cổ phiếu năm 2025 (tỷ lệ 100:6)",
-     "url": "https://cafef.vn/du-lieu/AGR-2988558/agr-9102026-ngay-gdkhq-thuc-hien-quyen-nhan-co-tuc-bang-co-phieu-nam-2025-ty-le-1006.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "AGR: Quyết định về việc ký hợp đồng cho vay theo hạn mức tại Vietcombank - Chi nhánh Thanh Xuân",
-     "url": "https://cafef.vn/du-lieu/AGR-2987522/agr-quyet-dinh-ve-viec-ky-hop-dong-cho-vay-theo-han-muc-tai-vietcombank-chi-nhanh-thanh-xuan.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
@@ -497,42 +533,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:00.395223+00:00",
+   "retrieved_at": "2026-12-17T17:57:10.163490+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -648,6 +648,12 @@
    ],
    "disclosures": [
     {
+     "title": "BAB: Thông báo chào bán Trái Phiếu BAC A BANK phát hành ra công chúng lần 2 (Đợt 6)",
+     "url": "https://cafef.vn/du-lieu/BAB-3044218/bab-thong-bao-chao-ban-trai-phieu-bac-a-bank-phat-hanh-ra-cong-chung-lan-2-dot-6.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BAB: Em rể bà Thái Hương Phó Chủ tịch HĐQT; Tổng Giám đốc đăng ký bán 4.440.000 CP",
      "url": "https://cafef.vn/du-lieu/BAB-3039831/bab-em-re-ba-thai-huong-pho-chu-tich-hdqt-tong-giam-doc-dang-ky-ban-4440000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -700,15 +706,45 @@
      "url": "https://cafef.vn/du-lieu/BAB-3002319/bab-bao-cao-ket-qua-chao-ban-trai-phieu-ngan-hang-tmcp-bac-a-phat-hanh-ra-cong-chung-lan-2-dot-5.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BAB: Niêm yết trái phiếu BAB126029 phát hành lần 2 ddợt 4 (BAB204-07L)",
-     "url": "https://cafef.vn/du-lieu/BAB-2996170/bab-niem-yet-trai-phieu-bab126029-phat-hanh-lan-2-ddot-4-bab20407l.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
@@ -719,42 +755,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:47.571524+00:00",
+   "retrieved_at": "2026-12-17T17:56:57.120028+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -896,6 +896,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -905,42 +941,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:11.565128+00:00",
+   "retrieved_at": "2026-12-17T17:57:22.911247+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -991,6 +991,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "BSI: Quyết định HĐQT phê duyệt bộ tài liệu lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
+     "url": "https://cafef.vn/du-lieu/BSI-3044311/bsi-quyet-dinh-hdqt-phe-duyet-bo-tai-lieu-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "BSI: Thông báo Giấy chứng nhận đủ điều kiện cung cấp dịch vụ bù trừ, thanh toán giao dịch chứng khoán",
      "url": "https://cafef.vn/du-lieu/BSI-3038411/bsi-thong-bao-giay-chung-nhan-du-dieu-kien-cung-cap-dich-vu-bu-tru-thanh-toan-giao-dich-chung-khoan.chn?utm_source=du-lieu",
@@ -1044,15 +1050,45 @@
      "url": "https://cafef.vn/du-lieu/BSI-2991057/bsi-8102026-ngay-gdkhq-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BSI: Nghị quyết HĐQT thông qua kế hoạch tổ chức lấy ý kiến cổ đông bằng văn bản",
-     "url": "https://cafef.vn/du-lieu/BSI-2987798/bsi-nghi-quyet-hdqt-thong-qua-ke-hoach-to-chuc-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
@@ -1063,42 +1099,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:03.945958+00:00",
+   "retrieved_at": "2026-12-17T17:57:14.982820+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1178,6 +1178,18 @@
    ],
    "disclosures": [
     {
+     "title": "BVB: Nhận được Quyết định của NHNN về việc sửa đổi nội dung vốn điều lệ tại Giấy phép hoạt động",
+     "url": "https://cafef.vn/du-lieu/BVB-3044318/bvb-nhan-duoc-quyet-dinh-cua-nhnn-ve-viec-sua-doi-noi-dung-von-dieu-le-tai-giay-phep-hoat-dong.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BVB: Quyết định HĐQT thông qua kết quả chào bán trái phiếu ra công chúng năm 2026 (kèm Báo cáo kết quả)",
+     "url": "https://cafef.vn/du-lieu/BVB-3044314/bvb-quyet-dinh-hdqt-thong-qua-ket-qua-chao-ban-trai-phieu-ra-cong-chung-nam-2026-kem-bao-cao-ket-qua.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BVB: Quyết dịnh số 1402 và Thông báo số 5289 ngày 15/12/2026 của HNX về việc hủy niêm yết trái phiếu BVB125003",
      "url": "https://cafef.vn/du-lieu/BVB-3043633/bvb-quyet-dinh-so-1402-va-thong-bao-so-5289-ngay-15122026-cua-hnx-ve-viec-huy-niem-yet-trai-phieu-bvb125003.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1224,21 +1236,45 @@
      "url": "https://cafef.vn/du-lieu/BVB-3021286/bvb-nhan-duoc-cong-van-cua-ubcknn-ve-tai-lieu-bao-cao-ket-qua-dot-chao-ban-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BVB: Thông báo chào bán trái phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/BVB-3020413/bvb-thong-bao-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BVB: Giấy chứng nhận chào bán trái phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/BVB-3020412/bvb-giay-chung-nhan-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
@@ -1249,42 +1285,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:48.307303+00:00",
+   "retrieved_at": "2026-12-17T17:56:57.089354+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,6 +1426,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -1435,42 +1471,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:00.504737+00:00",
+   "retrieved_at": "2026-12-17T17:57:12.258272+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,6 +1612,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -1621,42 +1657,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:54.128527+00:00",
+   "retrieved_at": "2026-12-17T17:57:03.933139+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1678,6 +1678,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "HDB: CBTT Thông báo TGĐ thay đổi địa điểm PGD Nam Hà Nội",
+     "url": "https://cafef.vn/du-lieu/HDB-3044247/hdb-cbtt-thong-bao-tgd-thay-doi-dia-diem-pgd-nam-ha-noi.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "HDB: Tài liệu lấy ý kiến cổ đông bằng văn bản lần 3/2026",
      "url": "https://cafef.vn/du-lieu/HDB-3039993/hdb-tai-lieu-lay-y-kien-co-dong-bang-van-ban-lan-32026.chn?utm_source=du-lieu",
@@ -1731,15 +1737,45 @@
      "url": "https://cafef.vn/du-lieu/HDB-3029476/hdb-ho-so-dang-ky-chao-ban-trai-phieu-ra-cong-chung-dot-1.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "HDB: 3.12.2026, ngày GDKHQ lấy ý kiến cổ đông bằng văn bản lần 3 năm 2026",
-     "url": "https://cafef.vn/du-lieu/HDB-3029096/hdb-3122026-ngay-gdkhq-lay-y-kien-co-dong-bang-van-ban-lan-3-nam-2026.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
@@ -1750,42 +1786,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:04.392347+00:00",
+   "retrieved_at": "2026-12-17T17:57:15.118514+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1929,6 +1929,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -1938,42 +1974,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:53.796009+00:00",
+   "retrieved_at": "2026-12-17T17:57:03.961452+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2115,6 +2115,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -2124,42 +2160,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:53.346780+00:00",
+   "retrieved_at": "2026-12-17T17:57:04.348722+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2301,6 +2301,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -2310,42 +2346,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:59.156776+00:00",
+   "retrieved_at": "2026-12-17T17:57:11.531439+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2487,6 +2487,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -2496,42 +2532,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:04.059957+00:00",
+   "retrieved_at": "2026-12-17T17:57:14.799971+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,6 +2673,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -2682,42 +2718,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:06.142615+00:00",
+   "retrieved_at": "2026-12-17T17:57:17.502102+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2895,6 +2895,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -2904,42 +2940,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2952,7 +2952,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:59.488472+00:00",
+   "retrieved_at": "2026-12-17T17:57:12.244772+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3081,6 +3081,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -3090,42 +3126,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3138,7 +3138,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:05.253475+00:00",
+   "retrieved_at": "2026-12-17T17:57:16.485731+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3279,6 +3279,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -3288,42 +3324,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3336,7 +3336,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:05.739426+00:00",
+   "retrieved_at": "2026-12-17T17:57:17.218755+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3513,6 +3513,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -3522,42 +3558,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3570,7 +3570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:58.737213+00:00",
+   "retrieved_at": "2026-12-17T17:57:09.145760+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3699,6 +3699,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -3708,42 +3744,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3756,7 +3756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:58.600983+00:00",
+   "retrieved_at": "2026-12-17T17:57:09.112249+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3885,6 +3885,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -3894,42 +3930,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3942,7 +3942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:54.080946+00:00",
+   "retrieved_at": "2026-12-17T17:57:03.989878+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4071,6 +4071,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -4080,42 +4116,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4128,7 +4128,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:48.413585+00:00",
+   "retrieved_at": "2026-12-17T17:56:57.172787+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4200,6 +4200,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -4209,42 +4245,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4259,7 +4259,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:54.049765+00:00",
+   "retrieved_at": "2026-12-17T17:57:03.955417+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4388,6 +4388,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -4397,42 +4433,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4445,7 +4445,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T10:00:10.227116+00:00",
+   "retrieved_at": "2026-12-17T17:57:23.707254+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4517,6 +4517,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -4526,42 +4562,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4576,7 +4576,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:47.604603+00:00",
+   "retrieved_at": "2026-12-17T17:56:57.118332+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4705,6 +4705,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -4714,42 +4750,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4762,7 +4762,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:53.208729+00:00",
+   "retrieved_at": "2026-12-17T17:57:02.830506+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4891,6 +4891,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -4900,42 +4936,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4948,7 +4948,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-17T09:59:47.590674+00:00",
+   "retrieved_at": "2026-12-17T17:56:57.512905+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5077,6 +5077,42 @@
    ],
    "market_news": [
     {
+     "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+     "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+     "date": "2026-12-17T17:05:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "date": "2026-12-17T17:03:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+     "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+     "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+     "date": "2026-12-17T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+     "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+     "date": "2026-12-17T12:13:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
      "date": "2026-12-17T09:34:00+00:00",
@@ -5086,42 +5122,6 @@
      "title": "Nóng: Nhân viên VIAGS bị tạm đình chỉ sau bài đăng thông tin khách hàng lên mạng xã hội",
      "url": "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn",
      "date": "2026-12-17T08:57:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sinh viên 1 Đại học top đầu sắp được chuyên gia Sở Giao dịch Chứng khoán Việt Nam trực tiếp giảng dạy",
-     "url": "https://cafef.vn/sinh-vien-1-dai-hoc-top-dau-sap-duoc-chuyen-gia-so-giao-dich-chung-khoan-viet-nam-truc-tiep-giang-day-188261217154630256.chn",
-     "date": "2026-12-17T08:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "\"Đại gia\" ngành điện thu hơn 63.000 tỷ đồng sau 11 tháng",
-     "url": "https://cafef.vn/dai-gia-nganh-dien-thu-hon-63000-ty-dong-sau-11-thang-188261217145000405.chn",
-     "date": "2026-12-17T07:51:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
-     "url": "https://cafef.vn/ong-trinh-van-tue-bi-bat-doanh-nghiep-phat-thong-bao-nong-188261217141530495.chn",
-     "date": "2026-12-17T07:15:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "date": "2026-12-17T03:46:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Quỹ vàng lớn nhất thế giới tiếp tục \"án binh bất động\"",
-     "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-tiep-tuc-an-binh-bat-dong-188261217102855088.chn",
-     "date": "2026-12-17T03:29:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
-     "url": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
-     "date": "2026-12-17T02:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
