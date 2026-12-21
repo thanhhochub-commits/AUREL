@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-21T00:28:00.053555+00:00",
+ "generated_at": "2026-12-21T10:47:55.844367+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:58.347811+00:00",
+   "retrieved_at": "2026-12-21T10:47:52.884856+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,6 +82,12 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Ông Bùi Quốc Việt Kế toán trưởng đăng ký chuyển nhượng quyền mua 576.507 cổ phiếu",
+     "url": "https://cafef.vn/du-lieu/ABB-3046736/abb-ong-bui-quoc-viet-ke-toan-truong-dang-ky-chuyen-nhuong-quyen-mua-576507-co-phieu.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Ông Trịnh Thanh Hải Thành viên HĐQT đăng ký chuyển nhượng quyền mua 420.004 cp",
      "url": "https://cafef.vn/du-lieu/ABB-3044251/abb-ong-trinh-thanh-hai-thanh-vien-hdqt-dang-ky-chuyen-nhuong-quyen-mua-420004-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -134,61 +140,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3029354/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-cap-tin-dung-cho-khach-hang.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Giấy chứng nhận chào bán thêm cổ phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/ABB-3029353/abb-giay-chung-nhan-chao-ban-them-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:32.467596+00:00",
+   "retrieved_at": "2026-12-21T10:47:28.366912+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,51 +330,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:58.877116+00:00",
+   "retrieved_at": "2026-12-21T10:47:55.843652+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +488,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:46.872984+00:00",
+   "retrieved_at": "2026-12-21T10:47:44.048447+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -648,6 +648,12 @@
    ],
    "disclosures": [
     {
+     "title": "BAB: Nguyễn Trọng Trung Phó Tổng Giám đốc đã bán 8.000.000 CP",
+     "url": "https://cafef.vn/du-lieu/BAB-3046338/bab-nguyen-trong-trung-pho-tong-giam-doc-da-ban-8000000-cp.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BAB: Thông báo chào bán Trái Phiếu BAC A BANK phát hành ra công chúng lần 2 (Đợt 6)",
      "url": "https://cafef.vn/du-lieu/BAB-3044218/bab-thong-bao-chao-ban-trai-phieu-bac-a-bank-phat-hanh-ra-cong-chung-lan-2-dot-6.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -700,61 +706,55 @@
      "url": "https://cafef.vn/du-lieu/BAB-3024762/bab-bac-a-bank-cong-bo-thong-tin-ve-viec-nhan-duoc-quyet-dinh-cua-cuc-thue.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BAB: Báo cáo kết quả chào bán trái phiếu Ngân hàng TMCP Bắc Á phát hành ra công chúng lần 2 (Đợt 5)",
-     "url": "https://cafef.vn/du-lieu/BAB-3002319/bab-bao-cao-ket-qua-chao-ban-trai-phieu-ngan-hang-tmcp-bac-a-phat-hanh-ra-cong-chung-lan-2-dot-5.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:32.465384+00:00",
+   "retrieved_at": "2026-12-21T10:47:28.372898+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -896,51 +896,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:28:00.052964+00:00",
+   "retrieved_at": "2026-12-21T10:47:55.762015+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,51 +1054,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:52.146086+00:00",
+   "retrieved_at": "2026-12-21T10:47:48.146046+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1178,6 +1178,12 @@
    ],
    "disclosures": [
     {
+     "title": "BVB: Nghị quyết HĐQT về việc điều chỉnh kết quả đợt phát hành cổ phiếu ESOP 2026",
+     "url": "https://cafef.vn/du-lieu/BVB-3046366/bvb-nghi-quyet-hdqt-ve-viec-dieu-chinh-ket-qua-dot-phat-hanh-co-phieu-esop-2026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BVB: Nhận được Quyết định của NHNN về việc sửa đổi nội dung vốn điều lệ tại Giấy phép hoạt động",
      "url": "https://cafef.vn/du-lieu/BVB-3044318/bvb-nhan-duoc-quyet-dinh-cua-nhnn-ve-viec-sua-doi-noi-dung-von-dieu-le-tai-giay-phep-hoat-dong.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1230,61 +1236,55 @@
      "url": "https://cafef.vn/du-lieu/BVB-3021283/bvb-dieu-chinh-bao-cao-ket-qua-phcp-esop-so-7083-ngay-05112026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BVB: Nhận được công văn của UBCKNN về tài liệu báo cáo kết quả đợt chào bán cổ phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/BVB-3021286/bvb-nhan-duoc-cong-van-cua-ubcknn-ve-tai-lieu-bao-cao-ket-qua-dot-chao-ban-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:33.115712+00:00",
+   "retrieved_at": "2026-12-21T10:47:29.609501+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,51 +1426,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:48.315033+00:00",
+   "retrieved_at": "2026-12-21T10:47:44.043723+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,51 +1612,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:40.178154+00:00",
+   "retrieved_at": "2026-12-21T10:47:37.751281+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1741,51 +1741,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:52.133268+00:00",
+   "retrieved_at": "2026-12-21T10:47:48.075794+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1929,51 +1929,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:40.168149+00:00",
+   "retrieved_at": "2026-12-21T10:47:37.754388+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2115,51 +2115,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:39.155702+00:00",
+   "retrieved_at": "2026-12-21T10:47:34.651528+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2301,51 +2301,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:46.040850+00:00",
+   "retrieved_at": "2026-12-21T10:47:41.847099+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2425,6 +2425,18 @@
    ],
    "disclosures": [
     {
+     "title": "MSB: Thông báo thực hiện giao dịch quyền mua cổ phiếu của người nội bộ Phạm Thị Thành, Nguyễn Hương Loan, Nguyễn Hoàng An",
+     "url": "https://cafef.vn/du-lieu/MSB-3046600/msb-thong-bao-thuc-hien-giao-dich-quyen-mua-co-phieu-cua-nguoi-noi-bo-pham-thi-thanh-nguyen-huong-loan-nguyen-hoang-an.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Thông báo thực hiện giao dịch quyền mua cổ phiếu của người nội bộ Lê Thị Liên",
+     "url": "https://cafef.vn/du-lieu/MSB-3046377/msb-thong-bao-thuc-hien-giao-dich-quyen-mua-co-phieu-cua-nguoi-noi-bo-le-thi-lien.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MSB: Quyết định về việc chuyển địa điểm đặt trụ sở PGD Lục Nam (bao gồm ATM)",
      "url": "https://cafef.vn/du-lieu/MSB-3043985/msb-quyet-dinh-ve-viec-chuyen-dia-diem-dat-tru-so-pgd-luc-nam-bao-gom-atm.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2471,67 +2483,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3031480/msb-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Bản cáo bạch chào bán thêm CP ra công chúng",
-     "url": "https://cafef.vn/du-lieu/MSB-3030137/msb-ban-cao-bach-chao-ban-them-cp-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Thông báo chào bán cổ phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/MSB-3030118/msb-thong-bao-chao-ban-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:52.129112+00:00",
+   "retrieved_at": "2026-12-21T10:47:47.894684+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,51 +2673,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:54.529043+00:00",
+   "retrieved_at": "2026-12-21T10:47:50.970262+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2833,6 +2833,12 @@
    ],
    "disclosures": [
     {
+     "title": "NVB: Bà Bùi Thị Thanh Hương Chủ tịch HĐQT đăng ký mua 50.000.000 cp",
+     "url": "https://cafef.vn/du-lieu/NVB-3046337/nvb-ba-bui-thi-thanh-huong-chu-tich-hdqt-dang-ky-mua-50000000-cp.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "NVB: Nghị quyết Hội đồng quản trị thông qua hồ sơ đăng ký chào bán cổ phiếu riêng lë",
      "url": "https://cafef.vn/du-lieu/NVB-3043742/nvb-nghi-quyet-hoi-dong-quan-tri-thong-qua-ho-so-dang-ky-chao-ban-co-phieu-rieng-le.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2885,61 +2891,55 @@
      "url": "https://cafef.vn/du-lieu/NVB-2979202/nvb-nghi-quyet-hdqt-trien-khai-phat-hanh-co-phieu-rieng-le.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: Niêm yết 1 tỷ cổ phiếu phát hành riêng lẻ",
-     "url": "https://cafef.vn/du-lieu/NVB-2979084/nvb-niem-yet-1-ty-co-phieu-phat-hanh-rieng-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2952,7 +2952,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:47.588302+00:00",
+   "retrieved_at": "2026-12-21T10:47:41.913150+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3081,51 +3081,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3138,7 +3138,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:53.115716+00:00",
+   "retrieved_at": "2026-12-21T10:47:48.065266+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3279,51 +3279,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3336,7 +3336,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:54.530440+00:00",
+   "retrieved_at": "2026-12-21T10:47:50.258745+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3513,51 +3513,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3570,7 +3570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:46.038734+00:00",
+   "retrieved_at": "2026-12-21T10:47:41.845383+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3699,51 +3699,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3756,7 +3756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:46.029241+00:00",
+   "retrieved_at": "2026-12-21T10:47:41.859744+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3885,51 +3885,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3942,7 +3942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:40.180484+00:00",
+   "retrieved_at": "2026-12-21T10:47:34.579280+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4071,51 +4071,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4128,7 +4128,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:33.666866+00:00",
+   "retrieved_at": "2026-12-21T10:47:30.795709+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4200,51 +4200,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4259,7 +4259,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:39.406216+00:00",
+   "retrieved_at": "2026-12-21T10:47:36.393180+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4388,51 +4388,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4445,7 +4445,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:28:00.035598+00:00",
+   "retrieved_at": "2026-12-21T10:47:55.779668+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4517,51 +4517,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4576,7 +4576,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:32.463921+00:00",
+   "retrieved_at": "2026-12-21T10:47:28.365283+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4705,51 +4705,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4762,7 +4762,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:39.167026+00:00",
+   "retrieved_at": "2026-12-21T10:47:34.583951+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4891,51 +4891,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4948,7 +4948,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-21T00:27:32.472268+00:00",
+   "retrieved_at": "2026-12-21T10:47:28.359907+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5077,51 +5077,51 @@
    ],
    "market_news": [
     {
-     "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-     "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-     "date": "2026-12-20T17:05:00+00:00",
+     "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+     "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+     "date": "2026-12-21T09:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-     "url": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-     "date": "2026-12-20T17:04:00+00:00",
+     "title": "Chứng khoán VPS muốn đầu tư ra nước ngoài",
+     "url": "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn",
+     "date": "2026-12-21T09:24:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-     "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-     "date": "2026-12-20T17:03:00+00:00",
+     "title": "Giá vàng 9999 PNJ hôm nay 21/12/2026 bao nhiêu 1 chỉ?",
+     "url": "https://cafef.vn/gia-vang-9999-pnj-hom-nay-21-12-2026-bao-nhieu-1-chi-188261221155607468.chn",
+     "date": "2026-12-21T08:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
-     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
-     "date": "2026-12-20T17:02:00+00:00",
+     "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+     "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+     "date": "2026-12-21T08:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
-     "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
-     "date": "2026-12-20T17:01:00+00:00",
+     "title": "PNJ lại gặp “biến”",
+     "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+     "date": "2026-12-21T08:23:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Hợp nhất thị trường cổ phiếu niêm yết: Bước chuyển quan trọng nâng chất lượng thị trường chứng khoán",
-     "url": "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn",
-     "date": "2026-12-20T07:30:00+00:00",
+     "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
+     "url": "https://cafef.vn/chung-khoan-dai-viet-bien-dong-vi-tri-tong-giam-doc-va-ke-toan-truong-188261221142628417.chn",
+     "date": "2026-12-21T07:56:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Bà Đặng Tuyết Dung đảm nhiệm vị trí Tổng Giám đốc Công ty Cổ phần Thanh toán số MobiFone (MDP)",
-     "url": "https://cafef.vn/ba-dang-tuyet-dung-dam-nhiem-vi-tri-tong-giam-doc-cong-ty-co-phan-thanh-toan-so-mobifone-mdp-188261220135728364.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "3 ngày nữa, cổ phiếu sàn HNX chuyển sang HoSE: Nhà đầu tư cần lưu ý gì?",
+     "url": "https://cafef.vn/3-ngay-nua-co-phieu-san-hnx-chuyen-sang-hose-nha-dau-tu-can-luu-y-gi-1882612211444408.chn",
+     "date": "2026-12-21T07:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Viconship chốt ngày phát hành thềm gần 206 triệu cổ phiếu",
-     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn",
-     "date": "2026-12-20T07:29:00+00:00",
+     "title": "HAGL gom thêm cổ phần công ty con từ người liên quan",
+     "url": "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn",
+     "date": "2026-12-21T07:27:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
