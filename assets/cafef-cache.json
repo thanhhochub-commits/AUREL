@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-22T02:43:28.626163+00:00",
+ "generated_at": "2026-12-22T10:25:16.763511+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:23.956404+00:00",
+   "retrieved_at": "2026-12-22T10:25:13.436498+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,6 +82,12 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Quyết định về việc chấp thuận thay đổi đăng ký giao dịch",
+     "url": "https://cafef.vn/du-lieu/ABB-3047616/abb-quyet-dinh-ve-viec-chap-thuan-thay-doi-dang-ky-giao-dich.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Ông Bùi Quốc Việt Kế toán trưởng đăng ký chuyển nhượng quyền mua 576.507 cổ phiếu",
      "url": "https://cafef.vn/du-lieu/ABB-3046736/abb-ong-bui-quoc-viet-ke-toan-truong-dang-ky-chuyen-nhuong-quyen-mua-576507-co-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -134,61 +140,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3030221/abb-thong-bao-chao-ban-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Nghị quyết Hội đồng quản trị Phê duyệt Cấp tín dụng cho khách hàng",
-     "url": "https://cafef.vn/du-lieu/ABB-3029354/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-cap-tin-dung-cho-khach-hang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +201,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:42:56.978539+00:00",
+   "retrieved_at": "2026-12-22T10:24:48.501741+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -268,8 +268,8 @@
    ],
    "disclosures": [
     {
-     "title": "ACB: Thông báo thay đổi nhân sự - Tái bổ nhiệm Phó Tổng Giám đốc (kèm Nghị quyết HĐQT)",
-     "url": "https://cafef.vn/du-lieu/ACB-3044990/acb-thong-bao-thay-doi-nhan-su-tai-bo-nhiem-pho-tong-giam-doc-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
+     "title": "ACB: Tái bổ nhiệm ông Ngô Tấn Long, ông Bùi Tấn Tài, ông Nguyễn Đức Thái Hân giữ chức Phó Tổng Giám đốc (kèm Nghị quyết HĐQT)",
+     "url": "https://cafef.vn/du-lieu/ACB-3044990/acb-tai-bo-nhiem-ong-ngo-tan-long-ong-bui-tan-tai-ong-nguyen-duc-thai-han-giu-chuc-pho-tong-giam-doc-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -330,51 +330,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +387,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:25.856046+00:00",
+   "retrieved_at": "2026-12-22T10:25:16.763103+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +488,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +545,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:13.358317+00:00",
+   "retrieved_at": "2026-12-22T10:25:03.815963+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -648,6 +648,12 @@
    ],
    "disclosures": [
     {
+     "title": "BAB: Hoàng Ngọc Hòa - người có liên quan đến Phó Chủ tịch HĐQT; Tổng Giám đốc - đã bán 4.440.000 CP",
+     "url": "https://cafef.vn/du-lieu/BAB-3047459/bab-hoang-ngoc-hoa-nguoi-co-lien-quan-den-pho-chu-tich-hdqt-tong-giam-doc-da-ban-4440000-cp.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BAB: Nguyễn Trọng Trung Phó Tổng Giám đốc đã bán 8.000.000 CP",
      "url": "https://cafef.vn/du-lieu/BAB-3046338/bab-nguyen-trong-trung-pho-tong-giam-doc-da-ban-8000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -700,61 +706,55 @@
      "url": "https://cafef.vn/du-lieu/BAB-3029450/bab-em-re-ba-thai-huong-pho-chu-tich-hdqt-tong-giam-doc-dang-ky-ban-5180000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BAB: BAC A BANK công bố thông tin về việc nhận được Quyết định của Cục Thuế",
-     "url": "https://cafef.vn/du-lieu/BAB-3024762/bab-bac-a-bank-cong-bo-thong-tin-ve-viec-nhan-duoc-quyet-dinh-cua-cuc-thue.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +767,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:42:56.979910+00:00",
+   "retrieved_at": "2026-12-22T10:24:49.531982+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -896,51 +896,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +953,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:28.625399+00:00",
+   "retrieved_at": "2026-12-22T10:25:16.545936+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,51 +1054,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1111,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:16.652308+00:00",
+   "retrieved_at": "2026-12-22T10:25:07.469689+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1184,14 +1184,14 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "BVB: Thông báo giao dịch cổ phiếu của người nội bộ Phan Thanh Hải",
-     "url": "https://cafef.vn/du-lieu/BVB-3047063/bvb-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-phan-thanh-hai.chn?utm_source=du-lieu",
+     "title": "BVB: Ông Phan Thanh Hải - Phụ trách quản trị đăng ký giao dịch 750.000 cp",
+     "url": "https://cafef.vn/du-lieu/BVB-3047063/bvb-ong-phan-thanh-hai-phu-trach-quan-tri-dang-ky-giao-dich-750000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "BVB: Thông báo thay đổi số lượng CP có quyền biểu quyết",
-     "url": "https://cafef.vn/du-lieu/BVB-3047062/bvb-thong-bao-thay-doi-so-luong-cp-co-quyen-bieu-quyet.chn?utm_source=du-lieu",
+     "title": "BVB: Số lượng cổ phiếu có quyền biểu quyết đang lưu hành là 963.247.571 cp",
+     "url": "https://cafef.vn/du-lieu/BVB-3047062/bvb-so-luong-co-phieu-co-quyen-bieu-quyet-dang-luu-hanh-la-963247571-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -1240,51 +1240,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1297,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:42:58.377627+00:00",
+   "retrieved_at": "2026-12-22T10:24:50.690542+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,51 +1426,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1483,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:12.075002+00:00",
+   "retrieved_at": "2026-12-22T10:25:05.280548+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1612,51 +1612,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1669,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:05.015247+00:00",
+   "retrieved_at": "2026-12-22T10:24:57.661318+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1741,51 +1741,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1800,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:19.221089+00:00",
+   "retrieved_at": "2026-12-22T10:25:10.079507+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1867,14 +1867,14 @@
    ],
    "disclosures": [
     {
-     "title": "KLB: Nghị quyết HĐQT thông qua chủ trương phát hành trái phiếu tăng vốn cấp 2",
-     "url": "https://cafef.vn/du-lieu/KLB-3047094/klb-nghi-quyet-hdqt-thong-qua-chu-truong-phat-hanh-trai-phieu-tang-von-cap-2.chn?utm_source=du-lieu",
+     "title": "KLB: Thông báo của HNX về ngày giao dịch đầu tiên trái phiếu niêm yết (KLB7Y202503)",
+     "url": "https://cafef.vn/du-lieu/KLB-3047078/klb-thong-bao-cua-hnx-ve-ngay-giao-dich-dau-tien-trai-phieu-niem-yet-klb7y202503.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "KLB: Thông báo của HNX về ngày giao dịch đầu tiên trái phiếu niêm yết (KLB7Y202503)",
-     "url": "https://cafef.vn/du-lieu/KLB-3047078/klb-thong-bao-cua-hnx-ve-ngay-giao-dich-dau-tien-trai-phieu-niem-yet-klb7y202503.chn?utm_source=du-lieu",
+     "title": "KLB: Nghị quyết HĐQT thông qua chủ trương phát hành trái phiếu tăng vốn cấp 2",
+     "url": "https://cafef.vn/du-lieu/KLB-3047094/klb-nghi-quyet-hdqt-thong-qua-chu-truong-phat-hanh-trai-phieu-tang-von-cap-2.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -1929,51 +1929,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1986,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:04.982608+00:00",
+   "retrieved_at": "2026-12-22T10:24:57.657643+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2115,51 +2115,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2172,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:03.998823+00:00",
+   "retrieved_at": "2026-12-22T10:24:56.197945+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2301,51 +2301,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2358,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:11.322502+00:00",
+   "retrieved_at": "2026-12-22T10:25:03.153125+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2425,14 +2425,26 @@
    ],
    "disclosures": [
     {
+     "title": "MSB: Thông báo giao dịch quyền mua CP của người có liên quan đến người nội bộ Lê Thị Thanh Huyền, Phạm Thị Hà Thủy",
+     "url": "https://cafef.vn/du-lieu/MSB-3047493/msb-thong-bao-giao-dich-quyen-mua-cp-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-le-thi-thanh-huyen-pham-thi-ha-thuy.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Thông báo giao dịch quyền mua CP của người có liên quan đến người nội bộ Phạm Lê Việt Anh, Đỗ Ngọc Cương, Phạm Kim Chung",
+     "url": "https://cafef.vn/du-lieu/MSB-3047481/msb-thong-bao-giao-dich-quyen-mua-cp-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-pham-le-viet-anh-do-ngoc-cuong-pham-kim-chung.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MSB: Thông báo thực hiện quyền mua cổ phiếu của người nội bộ Chu Thị Đàm, Lê Thanh Hà",
      "url": "https://cafef.vn/du-lieu/MSB-3047104/msb-thong-bao-thuc-hien-quyen-mua-co-phieu-cua-nguoi-noi-bo-chu-thi-dam-le-thanh-ha.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "MSB: Thông báo giao dịch cổ phiếu của người có liên quan đến người nội bộ Lê Cẩm Thúy",
-     "url": "https://cafef.vn/du-lieu/MSB-3047043/msb-thong-bao-giao-dich-co-phieu-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-le-cam-thuy.chn?utm_source=du-lieu",
+     "title": "MSB: Cháu bà Lê Thị Liên - Thành viên HĐQT đăng ký bán 1.255.680 cp",
+     "url": "https://cafef.vn/du-lieu/MSB-3047043/msb-chau-ba-le-thi-lien-thanh-vien-hdqt-dang-ky-ban-1255680-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2449,8 +2461,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "MSB: Thông báo thực hiện giao dịch quyền mua cổ phiếu của người nội bộ Lê Thị Liên",
-     "url": "https://cafef.vn/du-lieu/MSB-3046377/msb-thong-bao-thuc-hien-giao-dich-quyen-mua-co-phieu-cua-nguoi-noi-bo-le-thi-lien.chn?utm_source=du-lieu",
+     "title": "MSB: Bà Lê Thị Liên - Thành viên HĐQT đăng ký chuyển nhượng 1.192.389 quyền mua cp",
+     "url": "https://cafef.vn/du-lieu/MSB-3046377/msb-ba-le-thi-lien-thanh-vien-hdqt-dang-ky-chuyen-nhuong-1192389-quyen-mua-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2471,67 +2483,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3043986/msb-nghi-quyet-hdqt-ve-viec-phe-duyet-han-muc-tin-dung-cho-khcn.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: 8.12.2026, ngày GDKHQ bán ưu đãi (tỷ lệ 100:25)",
-     "url": "https://cafef.vn/du-lieu/MSB-3034251/msb-8122026-ngay-gdkhq-ban-uu-dai-ty-le-10025.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Bản cáo bạch phát hành trái phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/MSB-3033835/msb-ban-cao-bach-phat-hanh-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2544,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:16.653670+00:00",
+   "retrieved_at": "2026-12-22T10:25:11.120838+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,51 +2673,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2730,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:19.973632+00:00",
+   "retrieved_at": "2026-12-22T10:25:11.157217+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2895,51 +2895,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2952,7 +2952,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:11.305605+00:00",
+   "retrieved_at": "2026-12-22T10:25:03.499333+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3081,51 +3081,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3138,7 +3138,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:19.188974+00:00",
+   "retrieved_at": "2026-12-22T10:25:11.135525+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3279,51 +3279,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3336,7 +3336,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:20.568175+00:00",
+   "retrieved_at": "2026-12-22T10:25:11.374293+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3513,51 +3513,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3570,7 +3570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:10.753077+00:00",
+   "retrieved_at": "2026-12-22T10:25:01.883780+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3637,6 +3637,18 @@
    ],
    "disclosures": [
     {
+     "title": "SHB: Quyết định về việc thay đổi đăng ký niêm yết",
+     "url": "https://cafef.vn/du-lieu/SHB-3047221/shb-quyet-dinh-ve-viec-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "SHB: Nghị quyết HĐQT phê duyệt ngày đăng ký cuối cùng thực hiện quyền nhận cổ tức năm 2025 bằng tiền",
+     "url": "https://cafef.vn/du-lieu/SHB-3047095/shb-nghi-quyet-hdqt-phe-duyet-ngay-dang-ky-cuoi-cung-thuc-hien-quyen-nhan-co-tuc-nam-2025-bang-tien.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "SHB: Hiệu chỉnh một số nội dung Báo cáo kết quả đợt chào bán thêm cổ phiếu ra công chúng",
      "url": "https://cafef.vn/du-lieu/SHB-3045096/shb-hieu-chinh-mot-so-noi-dung-bao-cao-ket-qua-dot-chao-ban-them-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -3683,67 +3695,55 @@
      "url": "https://cafef.vn/du-lieu/SHB-3033838/shb-nghi-quyet-hdqt-thong-qua-viec-cap-han-muc-tin-dung-doi-voi-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "SHB: Thông báo về việc niêm yết và giao dịch chứng khoán thay đổi niêm yết",
-     "url": "https://cafef.vn/du-lieu/SHB-3032156/shb-thong-bao-ve-viec-niem-yet-va-giao-dich-chung-khoan-thay-doi-niem-yet.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "SHB: 26.04.2027, giao dịch 200.000.000 cp niêm yết bổ sung",
-     "url": "https://cafef.vn/du-lieu/SHB-3031608/shb-26042027-giao-dich-200000000-cp-niem-yet-bo-sung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3756,7 +3756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:10.703987+00:00",
+   "retrieved_at": "2026-12-22T10:25:03.041478+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3885,51 +3885,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3942,7 +3942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:06.093447+00:00",
+   "retrieved_at": "2026-12-22T10:24:57.327743+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4071,51 +4071,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4128,7 +4128,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:42:57.873414+00:00",
+   "retrieved_at": "2026-12-22T10:24:50.669917+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4138,8 +4138,14 @@
    "reports": [],
    "disclosures": [
     {
-     "title": "TCB: Thông báo về việc giao dịch chứng khoán thay đổi đăng ký niêm yết",
-     "url": "https://cafef.vn/du-lieu/TCB-3045134/tcb-thong-bao-ve-viec-giao-dich-chung-khoan-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
+     "title": "TCB: Quyết định của HĐQT về việc thay đổi địa điểm PGD Hiệp Phú, An Đông, Hiệp Bình Phước",
+     "url": "https://cafef.vn/du-lieu/TCB-3047220/tcb-quyet-dinh-cua-hdqt-ve-viec-thay-doi-dia-diem-pgd-hiep-phu-an-dong-hiep-binh-phuoc.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: 25.12.2026, giao dịch 3.543.115.125 cp niêm yết bổ sung",
+     "url": "https://cafef.vn/du-lieu/TCB-3045134/tcb-25122026-giao-dich-3543115125-cp-niem-yet-bo-sung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4190,61 +4196,55 @@
      "url": "https://cafef.vn/du-lieu/TCB-3039482/tcb-bao-cao-ket-qua-giao-dich-co-phieu-esop-cua-nguoi-noi-bo-nguyen-anh-tuan-nguyen-thi-tra-my-nguyen-thi-van-hoai.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Nghị quyết HĐQT phê duyệt giao dịch/ hợp đồng cung cấp dịch vụ đại lý lưu ký cho trái phiếu Techcombank phát hành riêng lẻ 2026",
-     "url": "https://cafef.vn/du-lieu/TCB-3039476/tcb-nghi-quyet-hdqt-phe-duyet-giao-dich-hop-dong-cung-cap-dich-vu-dai-ly-luu-ky-cho-trai-phieu-techcombank-phat-hanh-rieng-le-2026.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4259,7 +4259,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:04.995621+00:00",
+   "retrieved_at": "2026-12-22T10:24:58.787047+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4388,51 +4388,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4445,7 +4445,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:26.155889+00:00",
+   "retrieved_at": "2026-12-22T10:25:16.207981+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4517,51 +4517,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4576,7 +4576,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:42:57.871958+00:00",
+   "retrieved_at": "2026-12-22T10:24:49.571327+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4643,6 +4643,12 @@
    ],
    "disclosures": [
     {
+     "title": "VCB: Ông Lê Quang Vinh - Tổng giám đốc đăng ký mua 19.000 cp",
+     "url": "https://cafef.vn/du-lieu/VCB-3047081/vcb-ong-le-quang-vinh-tong-giam-doc-dang-ky-mua-19000-cp.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VCB: Thông báo nhận được Công văn của UBCKNN về hồ sơ đăng ký chào bán cổ phiếu riêng lẻ",
      "url": "https://cafef.vn/du-lieu/VCB-3045056/vcb-thong-bao-nhan-duoc-cong-van-cua-ubcknn-ve-ho-so-dang-ky-chao-ban-co-phieu-rieng-le.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4695,61 +4701,55 @@
      "url": "https://cafef.vn/du-lieu/VCB-2998160/vcb-mien-nhiem-ong-nguyen-van-tuan-pho-tong-giam-doc-tu-1112026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: CBTT thông qua ký kết thỏa thuận LC UPAS và LC Discounting với VFC",
-     "url": "https://cafef.vn/du-lieu/VCB-2993959/vcb-cbtt-thong-qua-ky-ket-thoa-thuan-lc-upas-va-lc-discounting-voi-vfc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4762,7 +4762,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:43:03.997489+00:00",
+   "retrieved_at": "2026-12-22T10:24:56.637567+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4829,8 +4829,8 @@
    ],
    "disclosures": [
     {
-     "title": "VIB: Nghị quyết HĐQT số 067.26.BOD.1 ngày 18/12/2026",
-     "url": "https://cafef.vn/du-lieu/VIB-3047055/vib-nghi-quyet-hdqt-so-06726bod1-ngay-18122026.chn?utm_source=du-lieu",
+     "title": "VIB: Nghị quyết HĐQT thông qua các hợp đồng, giao dịch với Công ty TNHH MTV Quản lý nợ và Khai thác tài sản Ngân hàng Quốc tế Việt Nam",
+     "url": "https://cafef.vn/du-lieu/VIB-3047055/vib-nghi-quyet-hdqt-thong-qua-cac-hop-dong-giao-dich-voi-cong-ty-tnhh-mtv-quan-ly-no-va-khai-thac-tai-san-ngan-hang-quoc-te-viet-nam.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4891,51 +4891,51 @@
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4948,7 +4948,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-22T02:42:56.969374+00:00",
+   "retrieved_at": "2026-12-22T10:24:48.476405+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5015,6 +5015,12 @@
    ],
    "disclosures": [
     {
+     "title": "VPB: Nghị quyết HĐQT số 355 ngày 21/12/2026",
+     "url": "https://cafef.vn/du-lieu/VPB-3047502/vpb-nghi-quyet-hdqt-so-355-ngay-21122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VPB: Nghị quyết HĐQT thông qua hợp đồng, giao dịch cho vay hợp vốn giữa VPBank và VPB SMBC FC",
      "url": "https://cafef.vn/du-lieu/VPB-3044597/vpb-nghi-quyet-hdqt-thong-qua-hop-dong-giao-dich-cho-vay-hop-von-giua-vpbank-va-vpb-smbc-fc.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -5067,61 +5073,55 @@
      "url": "https://cafef.vn/du-lieu/VPB-3008511/vpb-3112026-giao-dich-2066076399-cp-niem-yet-bo-sung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VPB: Nghị quyết HĐQT thông qua ký kết thỏa thuận với VPlife",
-     "url": "https://cafef.vn/du-lieu/VPB-3007761/vpb-nghi-quyet-hdqt-thong-qua-ky-ket-thoa-thuan-voi-vplife.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
-     "url": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
-     "date": "2026-12-22T01:15:00+00:00",
+     "title": "Kinh hoàng cổ phiếu dược phẩm: Sáng tăng trần, chiều sàn, nhà đầu tư mua đỉnh mất hơn 12% chỉ sau vài tiếng",
+     "url": "https://cafef.vn/kinh-hoang-co-phieu-duoc-pham-sang-tang-tran-chieu-san-nha-dau-tu-mua-dinh-mat-hon-12-chi-sau-vai-tieng-188261222155252882.chn",
+     "date": "2026-12-22T09:15:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
-     "url": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
-     "date": "2026-12-22T00:57:00+00:00",
+     "title": "Phiên 22/12: Khối ngoại đảo chiều mua ròng gần 400 tỷ đồng, gom mạnh một cổ phiếu \"hot\"",
+     "url": "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "date": "2026-12-22T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
-     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-     "date": "2026-12-21T17:10:00+00:00",
+     "title": "Tăng trưởng doanh thu chưa đủ, doanh nghiệp phải làm chủ dòng tiền",
+     "url": "https://cafef.vn/tang-truong-doanh-thu-chua-du-doanh-nghiep-phai-lam-chu-dong-tien-188261222144756473.chn",
+     "date": "2026-12-22T08:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
-     "url": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
-     "date": "2026-12-21T17:04:00+00:00",
+     "title": "Một \"đại gia\" Việt Nam thu hơn 480 tỷ mỗi ngày",
+     "url": "https://cafef.vn/mot-dai-gia-viet-nam-thu-hon-480-ty-moi-ngay-188261222153528856.chn",
+     "date": "2026-12-22T08:35:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
-     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-     "date": "2026-12-21T17:03:00+00:00",
+     "title": "Gặp Bộ trưởng Ngô Văn Tuấn, Chủ tịch SBI Holdings cùng ông Trương Gia Bình hé lộ kế hoạch làm bán dẫn, xây sàn tài sản mã hóa",
+     "url": "https://cafef.vn/gap-bo-truong-ngo-van-tuan-chu-tich-sbi-holdings-cung-ong-truong-gia-binh-he-lo-ke-hoach-lam-ban-dan-xay-san-tai-san-ma-hoa-188261222151421637.chn",
+     "date": "2026-12-22T08:26:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
-     "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
-     "date": "2026-12-21T17:01:00+00:00",
+     "title": "Người nhà một thành viên HĐQT Hải Phát mua thành công 2 triệu cổ phiếu HPX",
+     "url": "https://cafef.vn/nguoi-nha-mot-thanh-vien-hdqt-hai-phat-mua-thanh-cong-2-trieu-co-phieu-hpx-188261222144048781.chn",
+     "date": "2026-12-22T07:43:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
-     "url": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
-     "date": "2026-12-21T15:48:00+00:00",
+     "title": "Cổ phiếu BacABank (BAB) tăng “bốc đầu” gần 50% giữa lúc lãnh đạo và người thân liên tiếp bán ra",
+     "url": "https://cafef.vn/co-phieu-bacabank-bab-tang-boc-dau-gan-50-giua-luc-lanh-dao-va-nguoi-than-lien-tiep-ban-ra-18826122214420967.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
-     "url": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
-     "date": "2026-12-21T11:53:00+00:00",
+     "title": "DN lọc dầu hàng đầu Việt Nam vừa ra mắt một sản phẩm có thể uống",
+     "url": "https://cafef.vn/dn-loc-dau-hang-dau-viet-nam-vua-ra-mat-mot-san-pham-co-the-uong-188261222144208391.chn",
+     "date": "2026-12-22T07:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
