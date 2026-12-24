@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-24T01:32:05.979172+00:00",
+ "generated_at": "2026-12-24T10:36:01.150980+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:04.231845+00:00",
+   "retrieved_at": "2026-12-24T10:35:59.861346+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -17,12 +17,6 @@
     "documents": "https://cafef.vn/du-lieu/cong-bo-thong-tin.chn"
    },
    "reports": [
-    {
-     "title": "ABB: Báo cáo tài chính quý 3/2026",
-     "url": "https://cafef.vn/du-lieu/ABB-3003887/abb-bao-cao-tai-chinh-quy-32026.chn?utm_source=du-lieu",
-     "type": "bctc",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
     {
      "title": "ABB: Dữ liệu BCTC Quý 3/2026 (CAFEF)",
      "url": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -82,8 +76,8 @@
    ],
    "disclosures": [
     {
-     "title": "ABB: Quyết định về việc sửa đổi nội dung về vốn điều lệ tại Giấy phép thành lập và hoạt động",
-     "url": "https://cafef.vn/du-lieu/ABB-3048088/abb-quyet-dinh-ve-viec-sua-doi-noi-dung-ve-von-dieu-le-tai-giay-phep-thanh-lap-va-hoat-dong.chn?utm_source=du-lieu",
+     "title": "ABB: Nghị quyết Hội đồng quản trị",
+     "url": "https://cafef.vn/du-lieu/ABB-3049333/abb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -102,6 +96,12 @@
     {
      "title": "ABB: Ông Trịnh Thanh Hải Thành viên HĐQT đã chuyển nhượng 420.004 quyền mua",
      "url": "https://cafef.vn/du-lieu/ABB-3048089/abb-ong-trinh-thanh-hai-thanh-vien-hdqt-da-chuyen-nhuong-420004-quyen-mua.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Quyết định về việc sửa đổi nội dung về vốn điều lệ tại Giấy phép thành lập và hoạt động",
+     "url": "https://cafef.vn/du-lieu/ABB-3048088/abb-quyet-dinh-ve-viec-sua-doi-noi-dung-ve-von-dieu-le-tai-giay-phep-thanh-lap-va-hoat-dong.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -134,61 +134,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3046736/abb-ong-bui-quoc-viet-ke-toan-truong-dang-ky-chuyen-nhuong-quyen-mua-576507-co-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Ông Trịnh Thanh Hải Thành viên HĐQT đăng ký chuyển nhượng quyền mua 420.004 cp",
-     "url": "https://cafef.vn/du-lieu/ABB-3044251/abb-ong-trinh-thanh-hai-thanh-vien-hdqt-dang-ky-chuyen-nhuong-quyen-mua-420004-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -201,7 +195,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:43.048942+00:00",
+   "retrieved_at": "2026-12-24T10:35:34.191735+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -330,51 +324,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -387,7 +381,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:05.978641+00:00",
+   "retrieved_at": "2026-12-24T10:36:00.853260+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -488,51 +482,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -545,7 +539,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:54.863137+00:00",
+   "retrieved_at": "2026-12-24T10:35:50.417538+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -648,6 +642,12 @@
    ],
    "disclosures": [
     {
+     "title": "BAB: BAC A BANK giải trình nguyên nhân cổ phiếu tăng trần 05 phiên liên tiếp",
+     "url": "https://cafef.vn/du-lieu/BAB-3049279/bab-bac-a-bank-giai-trinh-nguyen-nhan-co-phieu-tang-tran-05-phien-lien-tiep.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BAB: Em rể bà Thái Hương Phó Chủ tịch HĐQT; Tổng Giám đốc đã bán 4.440.000 CP",
      "url": "https://cafef.vn/du-lieu/BAB-3047459/bab-em-re-ba-thai-huong-pho-chu-tich-hdqt-tong-giam-doc-da-ban-4440000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -700,61 +700,55 @@
      "url": "https://cafef.vn/du-lieu/BAB-3029451/bab-hoang-thi-ngoc-huyen-nlq-den-pho-chu-tich-hdqt-tong-giam-doc-dang-ky-ban-1730000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BAB: Em rể bà Thái Hương Phó Chủ tịch HĐQT; Tổng Giám đốc đăng ký bán 5.180.000 CP",
-     "url": "https://cafef.vn/du-lieu/BAB-3029450/bab-em-re-ba-thai-huong-pho-chu-tich-hdqt-tong-giam-doc-dang-ky-ban-5180000-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -767,7 +761,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:43.029153+00:00",
+   "retrieved_at": "2026-12-24T10:35:35.055731+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -896,51 +890,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -953,7 +947,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:05.835516+00:00",
+   "retrieved_at": "2026-12-24T10:36:00.850863+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1054,51 +1048,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1111,7 +1105,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:59.072549+00:00",
+   "retrieved_at": "2026-12-24T10:35:53.079999+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1240,51 +1234,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1297,7 +1291,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:43.074120+00:00",
+   "retrieved_at": "2026-12-24T10:35:35.625482+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1426,51 +1420,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1483,7 +1477,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:55.264765+00:00",
+   "retrieved_at": "2026-12-24T10:35:52.138091+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1550,6 +1544,12 @@
    ],
    "disclosures": [
     {
+     "title": "EIB: Bổ nhiệm bà Nguyễn Mai Trang giữ chức Kế toán trưởng từ 10.1.2027 (kèm Nghị quyết HĐQT)",
+     "url": "https://cafef.vn/du-lieu/EIB-3048774/eib-bo-nhiem-ba-nguyen-mai-trang-giu-chuc-ke-toan-truong-tu-1012027-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "EIB: Đơn xin từ nhiệm của ông Lã Quang Trung - Kế toán trưởng",
      "url": "https://cafef.vn/du-lieu/EIB-3040254/eib-don-xin-tu-nhiem-cua-ong-la-quang-trung-ke-toan-truong.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1602,61 +1602,55 @@
      "url": "https://cafef.vn/du-lieu/EIB-2998768/eib-bo-nhiem-ba-pham-thi-huyen-trang-lam-thanh-vien-hdqt-tu-14102026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "EIB: Biên bản họp và Nghị quyết ĐHĐCĐ bất thường ngày 14/10/2026",
-     "url": "https://cafef.vn/du-lieu/EIB-2998764/eib-bien-ban-hop-va-nghi-quyet-dhdcd-bat-thuong-ngay-14102026.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1669,7 +1663,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:49.544384+00:00",
+   "retrieved_at": "2026-12-24T10:35:43.334806+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1678,6 +1672,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "HDB: Biên bản kiểm phiếu, Nghị quyết ĐHĐCĐ lấy ý kiến cổ đông bằng văn bản",
+     "url": "https://cafef.vn/du-lieu/HDB-3049307/hdb-bien-ban-kiem-phieu-nghi-quyet-dhdcd-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "HDB: Nghị quyết HĐQT về việc nội dung thay đổi liên quan đến khoản trái phiếu chuyển đổi đã phát hành",
      "url": "https://cafef.vn/du-lieu/HDB-3048103/hdb-nghi-quyet-hdqt-ve-viec-noi-dung-thay-doi-lien-quan-den-khoan-trai-phieu-chuyen-doi-da-phat-hanh.chn?utm_source=du-lieu",
@@ -1731,61 +1731,55 @@
      "url": "https://cafef.vn/du-lieu/HDB-3032602/hdb-thong-bao-ve-viec-thay-doi-chi-nhanh-quan-ly-cac-pgd.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "HDB: Điều lệ Công ty",
-     "url": "https://cafef.vn/du-lieu/HDB-3032601/hdb-dieu-le-cong-ty.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1800,7 +1794,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:59.782287+00:00",
+   "retrieved_at": "2026-12-24T10:35:54.246380+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1929,51 +1923,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1986,7 +1980,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:49.801271+00:00",
+   "retrieved_at": "2026-12-24T10:35:42.070013+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2053,14 +2047,20 @@
    ],
    "disclosures": [
     {
-     "title": "LPB: Thông báo ngày ĐKCC để thực hiện quyền lấy ý kiến cổ đông",
-     "url": "https://cafef.vn/du-lieu/LPB-3048413/lpb-thong-bao-ngay-dkcc-de-thuc-hien-quyen-lay-y-kien-co-dong.chn?utm_source=du-lieu",
+     "title": "LPB: Thông báo thay đổi nhân sự (kèm Nghị quyết HĐQT)",
+     "url": "https://cafef.vn/du-lieu/LPB-3049348/lpb-thong-bao-thay-doi-nhan-su-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
      "title": "LPB: Thông báo công văn của NHNN về chấp thuận cho LPB thay đổi địa điểm Phòng GD Tủa Chùa",
      "url": "https://cafef.vn/du-lieu/LPB-3048050/lpb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-lpb-thay-doi-dia-diem-phong-gd-tua-chua.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "LPB: Thông báo ngày ĐKCC để thực hiện quyền lấy ý kiến cổ đông",
+     "url": "https://cafef.vn/du-lieu/LPB-3048413/lpb-thong-bao-ngay-dkcc-de-thuc-hien-quyen-lay-y-kien-co-dong.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2105,61 +2105,55 @@
      "url": "https://cafef.vn/du-lieu/LPB-3029872/lpb-nghi-quyet-hdqt-ve-viec-thay-doi-dia-diem-phong-giao-dich-thuan-an.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "LPB: Ủy quyền cho ông Nguyễn Văn Ngọc công bố thông tin (kèm Bản cung cấp thông tin)",
-     "url": "https://cafef.vn/du-lieu/LPB-3028215/lpb-uy-quyen-cho-ong-nguyen-van-ngoc-cong-bo-thong-tin-kem-ban-cung-cap-thong-tin.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2172,7 +2166,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:48.858387+00:00",
+   "retrieved_at": "2026-12-24T10:35:40.513213+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2301,51 +2295,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2358,7 +2352,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:54.284490+00:00",
+   "retrieved_at": "2026-12-24T10:35:47.993475+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2425,8 +2419,26 @@
    ],
    "disclosures": [
     {
-     "title": "MSB: Thông báo thực hiện quyền mua cổ phiếu của người nội bộ Nguyễn Thị Mỹ Hạnh",
-     "url": "https://cafef.vn/du-lieu/MSB-3048316/msb-thong-bao-thuc-hien-quyen-mua-co-phieu-cua-nguoi-noi-bo-nguyen-thi-my-hanh.chn?utm_source=du-lieu",
+     "title": "MSB: Thông báo thực hiện quyền mua cổ phiếu của Người nội bộ Nguyễn Hoàng Linh",
+     "url": "https://cafef.vn/du-lieu/MSB-3049119/msb-thong-bao-thuc-hien-quyen-mua-co-phieu-cua-nguoi-noi-bo-nguyen-hoang-linh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Báo cáo kết quả giao dịch cổ phiếu của Người nội bộ Hoàng Việt Phương, Nguyễn Hà Thanh",
+     "url": "https://cafef.vn/du-lieu/MSB-3049115/msb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-noi-bo-hoang-viet-phuong-nguyen-ha-thanh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến Người nội bộ Lê Cẩm Thúy",
+     "url": "https://cafef.vn/du-lieu/MSB-3049114/msb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-le-cam-thuy.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Bà Nguyễn Thị Mỹ Hạnh - Phó Tổng giám đốc đăng ký chuyển nhượng 475.300 quyền mua cp",
+     "url": "https://cafef.vn/du-lieu/MSB-3048316/msb-ba-nguyen-thi-my-hanh-pho-tong-giam-doc-dang-ky-chuyen-nhuong-475300-quyen-mua-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2465,73 +2477,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3046600/msb-thong-bao-thuc-hien-giao-dich-quyen-mua-co-phieu-cua-nguoi-noi-bo-pham-thi-thanh-nguyen-huong-loan-nguyen-hoang-an.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Bà Lê Thị Liên - Thành viên HĐQT đăng ký chuyển nhượng 1.192.389 quyền mua cp",
-     "url": "https://cafef.vn/du-lieu/MSB-3046377/msb-ba-le-thi-lien-thanh-vien-hdqt-dang-ky-chuyen-nhuong-1192389-quyen-mua-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Quyết định về việc chuyển địa điểm đặt trụ sở PGD Lục Nam (bao gồm ATM)",
-     "url": "https://cafef.vn/du-lieu/MSB-3043985/msb-quyet-dinh-ve-viec-chuyen-dia-diem-dat-tru-so-pgd-luc-nam-bao-gom-atm.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Ông Tạ Ngọc Đa - Thành viên HĐQT đăng ký chuyển nhượng 225.960 quyền mua cp",
-     "url": "https://cafef.vn/du-lieu/MSB-3043992/msb-ong-ta-ngoc-da-thanh-vien-hdqt-dang-ky-chuyen-nhuong-225960-quyen-mua-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2544,7 +2538,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:59.162518+00:00",
+   "retrieved_at": "2026-12-24T10:35:54.271372+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2673,51 +2667,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2730,7 +2724,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:00.148568+00:00",
+   "retrieved_at": "2026-12-24T10:35:58.015970+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2895,51 +2889,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2952,7 +2946,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:54.005318+00:00",
+   "retrieved_at": "2026-12-24T10:35:48.237444+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3081,51 +3075,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3138,7 +3132,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:01.330733+00:00",
+   "retrieved_at": "2026-12-24T10:35:54.192720+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3279,51 +3273,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3336,7 +3330,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:00.437531+00:00",
+   "retrieved_at": "2026-12-24T10:35:57.674687+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3513,51 +3507,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3570,7 +3564,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:54.254819+00:00",
+   "retrieved_at": "2026-12-24T10:35:48.049170+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3699,51 +3693,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3756,7 +3750,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:53.848410+00:00",
+   "retrieved_at": "2026-12-24T10:35:47.991971+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3885,51 +3879,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3942,7 +3936,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:48.832983+00:00",
+   "retrieved_at": "2026-12-24T10:35:42.129078+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4071,51 +4065,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4128,7 +4122,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:42.942865+00:00",
+   "retrieved_at": "2026-12-24T10:35:35.640330+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4200,51 +4194,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4259,7 +4253,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:48.672634+00:00",
+   "retrieved_at": "2026-12-24T10:35:43.300250+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4388,51 +4382,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4445,7 +4439,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:32:05.195012+00:00",
+   "retrieved_at": "2026-12-24T10:36:01.149915+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4517,51 +4511,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4576,7 +4570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:43.183274+00:00",
+   "retrieved_at": "2026-12-24T10:35:34.636238+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4705,51 +4699,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4762,7 +4756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:48.581638+00:00",
+   "retrieved_at": "2026-12-24T10:35:41.549050+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4891,51 +4885,51 @@
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4948,7 +4942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-24T01:31:42.871704+00:00",
+   "retrieved_at": "2026-12-24T10:35:34.288291+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5015,6 +5009,12 @@
    ],
    "disclosures": [
     {
+     "title": "VPB: Nghị quyết HĐQT số 357 thông qua hợp đồng, giao dịch với CTCP bảo hiểm OPES",
+     "url": "https://cafef.vn/du-lieu/VPB-3049095/vpb-nghi-quyet-hdqt-so-357-thong-qua-hop-dong-giao-dich-voi-ctcp-bao-hiem-opes.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VPB: Nghị quyết HĐQT thông qua hợp đồng, giao dịch cho vay hợp vốn với VPB SMBC FC",
      "url": "https://cafef.vn/du-lieu/VPB-3047502/vpb-nghi-quyet-hdqt-thong-qua-hop-dong-giao-dich-cho-vay-hop-von-voi-vpb-smbc-fc.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -5067,61 +5067,55 @@
      "url": "https://cafef.vn/du-lieu/VPB-3008510/vpb-cbtt-sua-doi-noi-dung-von-dieu-le-tai-dieu-le-ngan-hang.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VPB: 3.11.2026, giao dịch 2.066.076.399 cp niêm yết bổ sung",
-     "url": "https://cafef.vn/du-lieu/VPB-3008511/vpb-3112026-giao-dich-2066076399-cp-niem-yet-bo-sung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
-     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn",
-     "date": "2026-12-23T17:06:00+00:00",
+     "title": "Lừa đảo chiếm đoạt tài sản, đưa hối lộ, Shark Thủy bị tuyên án chung thân",
+     "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+     "date": "2026-12-24T08:54:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
-     "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-     "date": "2026-12-23T17:04:00+00:00",
+     "title": "Chuyên gia: Nhà đầu tư có thể phải chờ đến năm 2028 mới “về bờ”, có cổ phiếu nắm giữ 10–20 năm vẫn khó",
+     "url": "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nhà đầu tư chứng khoán đừng buồn: Loạt lãnh đạo doanh nghiệp \"bắt đáy\" cổ phiếu đang tạm lỗ hàng chục, hàng trăm tỷ đồng",
-     "url": "https://cafef.vn/nha-dau-tu-chung-khoan-dung-buon-loat-lanh-dao-doanh-nghiep-bat-day-co-phieu-dang-tam-lo-hang-chuc-hang-tram-ty-dong-188261223222711694.chn",
-     "date": "2026-12-23T17:02:00+00:00",
+     "title": "Vì sao chứng khoán Việt Nam bất ngờ \"bốc hơi\" 34 điểm?",
+     "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+     "date": "2026-12-24T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Không phải VIC, đây mới là cổ phiếu đứng đầu danh mục của 25 “cá mập”",
-     "url": "https://cafef.vn/khong-phai-vic-day-moi-la-co-phieu-dung-dau-danh-muc-cua-25-ca-map-188261223225230255.chn",
-     "date": "2026-12-23T17:01:00+00:00",
+     "title": "Đại gia Vũ Văn Tiền xuống tiền mua hàng triệu cổ phiếu ngân hàng với giá chỉ 10.000 đồng",
+     "url": "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn",
+     "date": "2026-12-24T08:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dat Xanh Services muốn 'rót' thêm 276 tỷ đồng cho một công ty con",
-     "url": "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn",
-     "date": "2026-12-23T15:51:00+00:00",
+     "title": "Khối ngoại trở lại mua ròng phiên VN-Index \"rơi\" 34 điểm, gom mạnh một \"cổ phiếu quốc dân\"",
+     "url": "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn",
+     "date": "2026-12-24T08:46:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ông Nguyễn Văn Đạt tạm lỗ gần 50 tỷ sau 4 tháng “bắt đáy” 20 triệu cổ phiếu Phát Đạt",
-     "url": "https://cafef.vn/ong-nguyen-van-dat-tam-lo-gan-50-ty-sau-4-thang-bat-day-20-trieu-co-phieu-phat-dat-188261223143737778.chn",
-     "date": "2026-12-23T13:06:00+00:00",
+     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
+     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
+     "date": "2026-12-24T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-     "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-     "date": "2026-12-23T11:11:00+00:00",
+     "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
+     "url": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
+     "date": "2026-12-24T08:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "PNJ lại gặp biến phút chót",
-     "url": "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn",
-     "date": "2026-12-23T09:23:00+00:00",
+     "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+     "url": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
+     "date": "2026-12-24T08:05:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
