@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-25T01:25:41.931497+00:00",
+ "generated_at": "2026-12-25T10:44:50.308237+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:36.583038+00:00",
+   "retrieved_at": "2026-12-25T10:44:47.679103+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -76,8 +76,20 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Thông báo thực hiện quyền mua",
+     "url": "https://cafef.vn/du-lieu/ABB-3050190/abb-thong-bao-thuc-hien-quyen-mua.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Nghị quyết Hội đồng quản trị",
-     "url": "https://cafef.vn/du-lieu/ABB-3049333/abb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "url": "https://cafef.vn/du-lieu/ABB-3050189/abb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Nghị quyết HĐQT Cập nhật thông tin vốn điều lệ tại Điều lệ Ngân hàng Thương mại Cổ phần An Bình",
+     "url": "https://cafef.vn/du-lieu/ABB-3049333/abb-nghi-quyet-hdqt-cap-nhat-thong-tin-von-dieu-le-tai-dieu-le-ngan-hang-thuong-mai-co-phan-an-binh.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -122,67 +134,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3048078/abb-ba-do-lam-dien-pho-tong-giam-doc-dang-ky-thuc-hien-quyen-mua-722257-co-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Chấp thuận thay đổi đăng ký giao dịch 192.807.290 cổ phiếu",
-     "url": "https://cafef.vn/du-lieu/ABB-3047616/abb-chap-thuan-thay-doi-dang-ky-giao-dich-192807290-co-phieu.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Ông Bùi Quốc Việt Kế toán trưởng đăng ký chuyển nhượng quyền mua 576.507 cổ phiếu",
-     "url": "https://cafef.vn/du-lieu/ABB-3046736/abb-ong-bui-quoc-viet-ke-toan-truong-dang-ky-chuyen-nhuong-quyen-mua-576507-co-phieu.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -195,7 +195,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:07.703404+00:00",
+   "retrieved_at": "2026-12-25T10:44:19.169124+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -324,51 +324,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -381,7 +381,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:39.711592+00:00",
+   "retrieved_at": "2026-12-25T10:44:48.621449+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -482,51 +482,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -539,7 +539,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:27.540485+00:00",
+   "retrieved_at": "2026-12-25T10:44:33.729829+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -704,51 +704,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -761,7 +761,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:07.684933+00:00",
+   "retrieved_at": "2026-12-25T10:44:19.969809+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -828,6 +828,12 @@
    ],
    "disclosures": [
     {
+     "title": "BID: Thông báo về ngày đăng ký cuối cùng để thực hiện quyền thanh toán lãi và gốc do mua lại toàn bộ trái phiếu trước hạn BID122005",
+     "url": "https://cafef.vn/du-lieu/BID-3049898/bid-thong-bao-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-thanh-toan-lai-va-goc-do-mua-lai-toan-bo-trai-phieu-truoc-han-bid122005.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BID: CBTT ngày ĐKCC thực hiện quyền thanh toán lãi trái phiếu",
      "url": "https://cafef.vn/du-lieu/BID-3048102/bid-cbtt-ngay-dkcc-thuc-hien-quyen-thanh-toan-lai-trai-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -880,61 +886,55 @@
      "url": "https://cafef.vn/du-lieu/BID-3034576/bid-cbtt-thay-doi-dia-diem-dat-tru-so-chi-nhanh-dong-da.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: 8.12.2026, ngày GDKHQ phát hành cổ phiếu để chi trả cổ tức (tỷ lệ 100:17,9636)",
-     "url": "https://cafef.vn/du-lieu/BID-3034250/bid-8122026-ngay-gdkhq-phat-hanh-co-phieu-de-chi-tra-co-tuc-ty-le-100179636.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -947,7 +947,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:41.928451+00:00",
+   "retrieved_at": "2026-12-25T10:44:48.634773+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1048,51 +1048,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1105,7 +1105,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:30.491697+00:00",
+   "retrieved_at": "2026-12-25T10:44:41.017022+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1234,51 +1234,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1291,7 +1291,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:10.136408+00:00",
+   "retrieved_at": "2026-12-25T10:44:19.136046+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1420,51 +1420,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1477,7 +1477,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:27.829776+00:00",
+   "retrieved_at": "2026-12-25T10:44:35.426562+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1606,51 +1606,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1663,7 +1663,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:18.313338+00:00",
+   "retrieved_at": "2026-12-25T10:44:28.132573+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1735,51 +1735,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1794,7 +1794,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:32.815178+00:00",
+   "retrieved_at": "2026-12-25T10:44:41.003841+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1923,51 +1923,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1980,7 +1980,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:18.315898+00:00",
+   "retrieved_at": "2026-12-25T10:44:28.130395+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2047,8 +2047,14 @@
    ],
    "disclosures": [
     {
-     "title": "LPB: Thông báo thay đổi nhân sự (kèm Nghị quyết HĐQT)",
-     "url": "https://cafef.vn/du-lieu/LPB-3049348/lpb-thong-bao-thay-doi-nhan-su-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
+     "title": "LPB: Nghị quyết HĐQT về việc thay đổi địa điểm trụ sở của Chi nhánh Tân Bình",
+     "url": "https://cafef.vn/du-lieu/LPB-3049879/lpb-nghi-quyet-hdqt-ve-viec-thay-doi-dia-diem-tru-so-cua-chi-nhanh-tan-binh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "LPB: Bổ nhiệm bà Dương Hoài Liên giữ chức Chủ tịch HĐQT từ 24.12.2026 (kèm Nghị quyết HĐQT)",
+     "url": "https://cafef.vn/du-lieu/LPB-3049348/lpb-bo-nhiem-ba-duong-hoai-lien-giu-chuc-chu-tich-hdqt-tu-24122026-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2099,61 +2105,55 @@
      "url": "https://cafef.vn/du-lieu/LPB-3032632/lpb-nghi-quyet-hdqt-ve-viec-thay-doi-dia-diem-phong-gd-quang-uyen.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "LPB: Nghị quyết HĐQT về việc thay đổi địa điểm Phòng Giao dịch Thuận An",
-     "url": "https://cafef.vn/du-lieu/LPB-3029872/lpb-nghi-quyet-hdqt-ve-viec-thay-doi-dia-diem-phong-giao-dich-thuan-an.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2166,7 +2166,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:16.302741+00:00",
+   "retrieved_at": "2026-12-25T10:44:26.464062+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2295,51 +2295,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2352,7 +2352,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:25.060038+00:00",
+   "retrieved_at": "2026-12-25T10:44:33.730921+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2419,8 +2419,26 @@
    ],
    "disclosures": [
     {
-     "title": "MSB: Thông báo thực hiện quyền mua cổ phiếu của Người nội bộ Nguyễn Hoàng Linh",
-     "url": "https://cafef.vn/du-lieu/MSB-3049119/msb-thong-bao-thuc-hien-quyen-mua-co-phieu-cua-nguoi-noi-bo-nguyen-hoang-linh.chn?utm_source=du-lieu",
+     "title": "MSB: Thông báo giao dịch chuyển nhượng quyền mua cổ phiếu của người có liên quan đến nội bộ Lê Cẩm Thúy",
+     "url": "https://cafef.vn/du-lieu/MSB-3050002/msb-thong-bao-giao-dich-chuyen-nhuong-quyen-mua-co-phieu-cua-nguoi-co-lien-quan-den-noi-bo-le-cam-thuy.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Thông báo giao dịch chuyển nhượng quyền mua cổ phiếu của người nội bộ Nguyễn Hà Thanh",
+     "url": "https://cafef.vn/du-lieu/MSB-3050001/msb-thong-bao-giao-dich-chuyen-nhuong-quyen-mua-co-phieu-cua-nguoi-noi-bo-nguyen-ha-thanh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Thông báo giao dịch chuyển nhượng quyền mua cổ phiếu của người nội bộ Hoàng Việt Phương",
+     "url": "https://cafef.vn/du-lieu/MSB-3050000/msb-thong-bao-giao-dich-chuyen-nhuong-quyen-mua-co-phieu-cua-nguoi-noi-bo-hoang-viet-phuong.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Ông Nguyễn Hoàng Linh - Tổng giám đốc đăng ký thực hiện 708.663 quyền mua cp",
+     "url": "https://cafef.vn/du-lieu/MSB-3049119/msb-ong-nguyen-hoang-linh-tong-giam-doc-dang-ky-thuc-hien-708663-quyen-mua-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2431,8 +2449,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "MSB: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến Người nội bộ Lê Cẩm Thúy",
-     "url": "https://cafef.vn/du-lieu/MSB-3049114/msb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-le-cam-thuy.chn?utm_source=du-lieu",
+     "title": "MSB: Cháu bà Lê Thị Liên - Thành viên HĐQT đã bán 1.255.680 cp",
+     "url": "https://cafef.vn/du-lieu/MSB-3049114/msb-chau-ba-le-thi-lien-thanh-vien-hdqt-da-ban-1255680-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2459,73 +2477,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3047104/msb-thong-bao-thuc-hien-quyen-mua-co-phieu-cua-nguoi-noi-bo-chu-thi-dam-le-thanh-ha.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Cháu bà Lê Thị Liên - Thành viên HĐQT đăng ký bán 1.255.680 cp",
-     "url": "https://cafef.vn/du-lieu/MSB-3047043/msb-chau-ba-le-thi-lien-thanh-vien-hdqt-dang-ky-ban-1255680-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Thông báo giao dịch cổ phiếu của người nội bộ Nguyễn Hà Thanh, Hoàng Việt Phương",
-     "url": "https://cafef.vn/du-lieu/MSB-3047040/msb-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-nguyen-ha-thanh-hoang-viet-phuong.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Thông báo thực hiện giao dịch quyền mua cổ phiếu của người nội bộ Phạm Thị Thành, Nguyễn Hương Loan, Nguyễn Hoàng An",
-     "url": "https://cafef.vn/du-lieu/MSB-3046600/msb-thong-bao-thuc-hien-giao-dich-quyen-mua-co-phieu-cua-nguoi-noi-bo-pham-thi-thanh-nguyen-huong-loan-nguyen-hoang-an.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2538,7 +2538,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:32.058682+00:00",
+   "retrieved_at": "2026-12-25T10:44:41.013032+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2667,51 +2667,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2724,7 +2724,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:35.530460+00:00",
+   "retrieved_at": "2026-12-25T10:44:40.995479+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2889,51 +2889,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2946,7 +2946,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:27.556336+00:00",
+   "retrieved_at": "2026-12-25T10:44:33.704983+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3075,51 +3075,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3132,7 +3132,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:35.511905+00:00",
+   "retrieved_at": "2026-12-25T10:44:42.969085+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3273,51 +3273,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3330,7 +3330,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:35.567364+00:00",
+   "retrieved_at": "2026-12-25T10:44:40.996546+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3507,51 +3507,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3564,7 +3564,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:25.077433+00:00",
+   "retrieved_at": "2026-12-25T10:44:33.708489+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3693,51 +3693,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3750,7 +3750,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:23.664065+00:00",
+   "retrieved_at": "2026-12-25T10:44:33.717062+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3817,8 +3817,8 @@
    ],
    "disclosures": [
     {
-     "title": "SSB: Báo cáo kết quả giao dịch cổ phiếu của người nội bộ Nguyễn Tuấn Cường",
-     "url": "https://cafef.vn/du-lieu/SSB-3049418/ssb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-noi-bo-nguyen-tuan-cuong.chn?utm_source=du-lieu",
+     "title": "SSB: Ông Nguyễn Tuấn Cường - Phó Tổng giám đốc đã bán 108.468 cp",
+     "url": "https://cafef.vn/du-lieu/SSB-3049418/ssb-ong-nguyen-tuan-cuong-pho-tong-giam-doc-da-ban-108468-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -3879,51 +3879,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3936,7 +3936,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:16.819585+00:00",
+   "retrieved_at": "2026-12-25T10:44:26.473992+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4065,51 +4065,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4122,7 +4122,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:10.138993+00:00",
+   "retrieved_at": "2026-12-25T10:44:21.659056+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4194,51 +4194,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4253,7 +4253,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:18.329192+00:00",
+   "retrieved_at": "2026-12-25T10:44:27.124266+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4320,6 +4320,12 @@
    ],
    "disclosures": [
     {
+     "title": "TPB: Nghị quyết HĐQT số 54 ngày 25/12/2026",
+     "url": "https://cafef.vn/du-lieu/TPB-3050239/tpb-nghi-quyet-hdqt-so-54-ngay-25122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "TPB: Nghị quyết HĐQT phê duyệt phương án phát hành trái phiếu riêng lẻ tăng vốn cấp 2 lần 2 năm 2026",
      "url": "https://cafef.vn/du-lieu/TPB-3041818/tpb-nghi-quyet-hdqt-phe-duyet-phuong-an-phat-hanh-trai-phieu-rieng-le-tang-von-cap-2-lan-2-nam-2026.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4372,61 +4378,55 @@
      "url": "https://cafef.vn/du-lieu/TPB-3018761/tpb-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TPB: Thông báo quyết định của NHNN về việc bổ sung nội dung hoạt động vào giấy phép thành lập và hoạt động của TPB",
-     "url": "https://cafef.vn/du-lieu/TPB-3018045/tpb-thong-bao-quyet-dinh-cua-nhnn-ve-viec-bo-sung-noi-dung-hoat-dong-vao-giay-phep-thanh-lap-va-hoat-dong-cua-tpb.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4439,7 +4439,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:39.281951+00:00",
+   "retrieved_at": "2026-12-25T10:44:50.307437+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4449,8 +4449,8 @@
    "reports": [],
    "disclosures": [
     {
-     "title": "VBB: Nghị quyết HĐQT số 251 ngày 24/12/2026",
-     "url": "https://cafef.vn/du-lieu/VBB-3049419/vbb-nghi-quyet-hdqt-so-251-ngay-24122026.chn?utm_source=du-lieu",
+     "title": "VBB: Nghị quyết HĐQT về việc đề cử nhân sự dự kiến bầu Thành viên HĐQT, BKS nhiệm kỳ 2027-2031",
+     "url": "https://cafef.vn/du-lieu/VBB-3049419/vbb-nghi-quyet-hdqt-ve-viec-de-cu-nhan-su-du-kien-bau-thanh-vien-hdqt-bks-nhiem-ky-20272031.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4511,51 +4511,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4570,7 +4570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:08.297760+00:00",
+   "retrieved_at": "2026-12-25T10:44:19.144492+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4699,51 +4699,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4756,7 +4756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:16.327217+00:00",
+   "retrieved_at": "2026-12-25T10:44:26.467162+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4885,51 +4885,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4942,7 +4942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T01:25:07.698960+00:00",
+   "retrieved_at": "2026-12-25T10:44:19.124652+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5071,51 +5071,51 @@
    ],
    "market_news": [
     {
-     "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
-     "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
+     "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
+     "date": "2026-12-25T10:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
-     "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
-     "date": "2026-12-24T17:03:00+00:00",
+     "title": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
+     "url": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
+     "date": "2026-12-25T09:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-     "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-     "date": "2026-12-24T17:02:00+00:00",
+     "title": "Khách đi tàu có thể đặt xe điện Green SM ngay trên app Hà Nội Metro",
+     "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
+     "date": "2026-12-25T08:50:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
-     "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
-     "date": "2026-12-24T14:32:00+00:00",
+     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
+     "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
+     "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
-     "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
-     "date": "2026-12-24T14:24:00+00:00",
+     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
+     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
+     "date": "2026-12-25T08:44:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-     "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-     "date": "2026-12-24T14:23:00+00:00",
+     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
+     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
+     "date": "2026-12-25T08:16:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
-     "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
-     "date": "2026-12-24T14:22:00+00:00",
+     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
+     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
+     "date": "2026-12-25T07:36:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "date": "2026-12-24T14:20:00+00:00",
+     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
+     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
+     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
