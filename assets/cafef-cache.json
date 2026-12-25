@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-25T10:44:50.308237+00:00",
+ "generated_at": "2026-12-25T18:47:45.264287+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:47.679103+00:00",
+   "retrieved_at": "2026-12-25T18:47:44.096260+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -76,6 +76,12 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Ngày 08/01/2027, Thông báo ngày giao dịch đối với cổ phiếu thay đổi đăng ký giao dịch",
+     "url": "https://cafef.vn/du-lieu/ABB-3050327/abb-ngay-08012027-thong-bao-ngay-giao-dich-doi-voi-co-phieu-thay-doi-dang-ky-giao-dich.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Thông báo thực hiện quyền mua",
      "url": "https://cafef.vn/du-lieu/ABB-3050190/abb-thong-bao-thuc-hien-quyen-mua.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -128,15 +134,33 @@
      "url": "https://cafef.vn/du-lieu/ABB-3048084/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-cap-tin-dung-doi-voi-khach-hang.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Bà Đỗ Lam Điền Phó Tổng giám đốc đăng ký thực hiện quyền mua 722.257 cổ phiếu",
-     "url": "https://cafef.vn/du-lieu/ABB-3048078/abb-ba-do-lam-dien-pho-tong-giam-doc-dang-ky-thuc-hien-quyen-mua-722257-co-phieu.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
@@ -160,30 +184,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -195,7 +195,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:19.169124+00:00",
+   "retrieved_at": "2026-12-25T18:47:23.826690+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -324,6 +324,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -346,30 +370,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -381,7 +381,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:48.621449+00:00",
+   "retrieved_at": "2026-12-25T18:47:45.043360+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -419,6 +419,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "AGR: Quyết định về Phê duyệt và ký kết văn bản sửa đổi hợp đồng tín dụng với BIDV - Chi nhánh Hà Thành",
+     "url": "https://cafef.vn/du-lieu/AGR-3050297/agr-quyet-dinh-ve-phe-duyet-va-ky-ket-van-ban-sua-doi-hop-dong-tin-dung-voi-bidv-chi-nhanh-ha-thanh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "AGR: Thông báo nhận được Đơn xin thôi việc của Giám đốc Chi nhánh Miền Trung",
      "url": "https://cafef.vn/du-lieu/AGR-3045018/agr-thong-bao-nhan-duoc-don-xin-thoi-viec-cua-giam-doc-chi-nhanh-mien-trung.chn?utm_source=du-lieu",
@@ -472,15 +478,33 @@
      "url": "https://cafef.vn/du-lieu/AGR-3012834/agr-nghi-quyet-hdqt-phe-duyet-thiet-lap-han-muc-tin-dung-tai-cong-ty-tai-chinh-tin-dung-tieu-dung-tnhh-mb-shinsei-mcredit.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "AGR: Thông báo nhận được Công văn của UBCKNN về báo cáo kết quả phát hành cổ phiếu để trả cổ tức",
-     "url": "https://cafef.vn/du-lieu/AGR-3007207/agr-thong-bao-nhan-duoc-cong-van-cua-ubcknn-ve-bao-cao-ket-qua-phat-hanh-co-phieu-de-tra-co-tuc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
@@ -504,30 +528,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -539,7 +539,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:33.729829+00:00",
+   "retrieved_at": "2026-12-25T18:47:35.055609+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -704,6 +704,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -726,30 +750,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -761,7 +761,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:19.969809+00:00",
+   "retrieved_at": "2026-12-25T18:47:23.856756+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -890,6 +890,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -912,30 +936,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -947,7 +947,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:48.634773+00:00",
+   "retrieved_at": "2026-12-25T18:47:45.045644+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1048,6 +1048,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -1070,30 +1094,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1105,7 +1105,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:41.017022+00:00",
+   "retrieved_at": "2026-12-25T18:47:39.215211+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1234,6 +1234,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -1256,30 +1280,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1291,7 +1291,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:19.136046+00:00",
+   "retrieved_at": "2026-12-25T18:47:23.837257+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1420,6 +1420,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -1442,30 +1466,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1477,7 +1477,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:35.426562+00:00",
+   "retrieved_at": "2026-12-25T18:47:36.133793+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1606,6 +1606,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -1628,30 +1652,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1663,7 +1663,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:28.132573+00:00",
+   "retrieved_at": "2026-12-25T18:47:29.612398+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1735,6 +1735,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -1757,30 +1781,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [
@@ -1794,7 +1794,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:41.003841+00:00",
+   "retrieved_at": "2026-12-25T18:47:39.818804+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1861,6 +1861,12 @@
    ],
    "disclosures": [
     {
+     "title": "KLB: Thông báo thay đổi nhân sự (kèm các Quyết định, Giấy ủy quyền)",
+     "url": "https://cafef.vn/du-lieu/KLB-3050359/klb-thong-bao-thay-doi-nhan-su-kem-cac-quyet-dinh-giay-uy-quyen.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "KLB: Thông báo của HNX về ngày giao dịch đầu tiên trái phiếu niêm yết (KLB7Y202503)",
      "url": "https://cafef.vn/du-lieu/KLB-3047078/klb-thong-bao-cua-hnx-ve-ngay-giao-dich-dau-tien-trai-phieu-niem-yet-klb7y202503.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1913,15 +1919,33 @@
      "url": "https://cafef.vn/du-lieu/KLB-3025881/klb-thong-bao-nhan-duoc-van-ban-cua-hnx-ve-viec-huy-niem-yet-trai-phieu-klb124009.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: Thông báo nhận được Thông báo của HNX về việc trái phiếu KLB124009 có khả năng bị hủy bỏ niêm yết do tổ chức phát hành mua lại toàn bộ trước thời gian đáo hạn",
-     "url": "https://cafef.vn/du-lieu/KLB-3022896/klb-thong-bao-nhan-duoc-thong-bao-cua-hnx-ve-viec-trai-phieu-klb124009-co-kha-nang-bi-huy-bo-niem-yet-do-to-chuc-phat-hanh-mua-lai-toan-bo-truoc-thoi-gian-dao-han.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
@@ -1945,30 +1969,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -1980,7 +1980,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:28.130395+00:00",
+   "retrieved_at": "2026-12-25T18:47:29.964088+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2109,6 +2109,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -2131,30 +2155,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2166,7 +2166,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:26.464062+00:00",
+   "retrieved_at": "2026-12-25T18:47:29.674768+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2295,6 +2295,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -2317,30 +2341,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2352,7 +2352,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:33.730921+00:00",
+   "retrieved_at": "2026-12-25T18:47:35.083283+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2481,6 +2481,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -2503,30 +2527,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2538,7 +2538,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:41.013032+00:00",
+   "retrieved_at": "2026-12-25T18:47:39.999998+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2667,6 +2667,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -2689,30 +2713,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2724,7 +2724,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:40.995479+00:00",
+   "retrieved_at": "2026-12-25T18:47:40.302326+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2889,6 +2889,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -2911,30 +2935,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -2946,7 +2946,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:33.704983+00:00",
+   "retrieved_at": "2026-12-25T18:47:35.073204+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3075,6 +3075,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -3097,30 +3121,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3132,7 +3132,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:42.969085+00:00",
+   "retrieved_at": "2026-12-25T18:47:39.868720+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3273,6 +3273,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -3295,30 +3319,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3330,7 +3330,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:40.996546+00:00",
+   "retrieved_at": "2026-12-25T18:47:40.893635+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3507,6 +3507,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -3529,30 +3553,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3564,7 +3564,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:33.708489+00:00",
+   "retrieved_at": "2026-12-25T18:47:34.414426+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3631,6 +3631,12 @@
    ],
    "disclosures": [
     {
+     "title": "SHB: Thông báo ngày ĐKCC thực hiện quyền nhận cổ tức năm 2025 bằng tiền",
+     "url": "https://cafef.vn/du-lieu/SHB-3050362/shb-thong-bao-ngay-dkcc-thuc-hien-quyen-nhan-co-tuc-nam-2025-bang-tien.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "SHB: Thông báo về việc giao dịch chứng khoán thay đổi đăng ký niêm yết",
      "url": "https://cafef.vn/du-lieu/SHB-3048560/shb-thong-bao-ve-viec-giao-dich-chung-khoan-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -3683,15 +3689,33 @@
      "url": "https://cafef.vn/du-lieu/SHB-3040261/shb-nghi-quyet-hdqt-thong-qua-viec-thay-doi-dieu-kien-cap-tin-dung-cho-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "SHB: Thông báo quyết định của NHNN về việc sửa đổi nội dung vốn điều lệ tại Giấy phép thành lập và hoạt động của SHB",
-     "url": "https://cafef.vn/du-lieu/SHB-3040260/shb-thong-bao-quyet-dinh-cua-nhnn-ve-viec-sua-doi-noi-dung-von-dieu-le-tai-giay-phep-thanh-lap-va-hoat-dong-cua-shb.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
@@ -3715,30 +3739,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3750,7 +3750,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:33.717062+00:00",
+   "retrieved_at": "2026-12-25T18:47:35.080101+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3879,6 +3879,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -3901,30 +3925,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -3936,7 +3936,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:26.473992+00:00",
+   "retrieved_at": "2026-12-25T18:47:29.552230+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4065,6 +4065,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -4087,30 +4111,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4122,7 +4122,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:21.659056+00:00",
+   "retrieved_at": "2026-12-25T18:47:24.521232+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4131,6 +4131,36 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "TCB: Nghị quyết HĐQT số 0756 ngày 25/12/2026",
+     "url": "https://cafef.vn/du-lieu/TCB-3050369/tcb-nghi-quyet-hdqt-so-0756-ngay-25122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: Nghị quyết HĐQT số 0753 ngày 25/12/2026",
+     "url": "https://cafef.vn/du-lieu/TCB-3050368/tcb-nghi-quyet-hdqt-so-0753-ngay-25122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: Nghị quyết HĐQT số 0755 ngày 25/12/2026",
+     "url": "https://cafef.vn/du-lieu/TCB-3050365/tcb-nghi-quyet-hdqt-so-0755-ngay-25122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: Báo cáo kết quả PHCP theo chương trình lựa chọn cho người lao động",
+     "url": "https://cafef.vn/du-lieu/TCB-3050364/tcb-bao-cao-ket-qua-phcp-theo-chuong-trinh-lua-chon-cho-nguoi-lao-dong.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "TCB: Thông báo thay đổi số lượng CP có quyền biểu quyết",
+     "url": "https://cafef.vn/du-lieu/TCB-3050363/tcb-thong-bao-thay-doi-so-luong-cp-co-quyen-bieu-quyet.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "TCB: Quyết định của HĐQT về việc thay đổi địa điểm PGD Hiệp Phú, An Đông, Hiệp Bình Phước",
      "url": "https://cafef.vn/du-lieu/TCB-3047220/tcb-quyet-dinh-cua-hdqt-ve-viec-thay-doi-dia-diem-pgd-hiep-phu-an-dong-hiep-binh-phuoc.chn?utm_source=du-lieu",
@@ -4160,39 +4190,33 @@
      "url": "https://cafef.vn/du-lieu/TCB-3041832/tcb-quyet-dinh-ve-viec-sua-doi-lan-2-nam-2026-va-ban-hanh-dieu-le.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Nghị quyết HĐQT phê duyệt ký kết Hợp đồng với CTCP AI Platform One Nexus",
-     "url": "https://cafef.vn/du-lieu/TCB-3041819/tcb-nghi-quyet-hdqt-phe-duyet-ky-ket-hop-dong-voi-ctcp-ai-platform-one-nexus.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: 15.12.2026, niêm yết bổ sung 3.543.115.125 cp",
-     "url": "https://cafef.vn/du-lieu/TCB-3040298/tcb-15122026-niem-yet-bo-sung-3543115125-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Báo cáo kết quả giao dịch cổ phiếu ESOP của Người nội bộ Trần Thị Thu Lan, Macaire Alexandre, Charles, Emmanuel",
-     "url": "https://cafef.vn/du-lieu/TCB-3039485/tcb-bao-cao-ket-qua-giao-dich-co-phieu-esop-cua-nguoi-noi-bo-tran-thi-thu-lan-macaire-alexandre-charles-emmanuel.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Báo cáo kết quả giao dịch cổ phiếu ESOP của Người nội bộ Nguyễn Thu Lan, Nguyễn Tuấn Minh, Phan Thị Hải Yến",
-     "url": "https://cafef.vn/du-lieu/TCB-3039483/tcb-bao-cao-ket-qua-giao-dich-co-phieu-esop-cua-nguoi-noi-bo-nguyen-thu-lan-nguyen-tuan-minh-phan-thi-hai-yen.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Báo cáo kết quả giao dịch cổ phiếu ESOP của Người nội bộ Nguyễn Anh Tuấn, Nguyễn Thị Trà My, Nguyễn Thị Vân Hoài",
-     "url": "https://cafef.vn/du-lieu/TCB-3039482/tcb-bao-cao-ket-qua-giao-dich-co-phieu-esop-cua-nguoi-noi-bo-nguyen-anh-tuan-nguyen-thi-tra-my-nguyen-thi-van-hoai.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
@@ -4216,30 +4240,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [
@@ -4253,7 +4253,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:27.124266+00:00",
+   "retrieved_at": "2026-12-25T18:47:29.548880+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4382,6 +4382,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -4404,30 +4428,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4439,7 +4439,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:50.307437+00:00",
+   "retrieved_at": "2026-12-25T18:47:45.263614+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4448,6 +4448,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "VBB: Quyết định 269, 270 về tái bổ nhiệm nhân sự",
+     "url": "https://cafef.vn/du-lieu/VBB-3050322/vbb-quyet-dinh-269-270-ve-tai-bo-nhiem-nhan-su.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "VBB: Nghị quyết HĐQT về việc đề cử nhân sự dự kiến bầu Thành viên HĐQT, BKS nhiệm kỳ 2027-2031",
      "url": "https://cafef.vn/du-lieu/VBB-3049419/vbb-nghi-quyet-hdqt-ve-viec-de-cu-nhan-su-du-kien-bau-thanh-vien-hdqt-bks-nhiem-ky-20272031.chn?utm_source=du-lieu",
@@ -4501,15 +4507,33 @@
      "url": "https://cafef.vn/du-lieu/VBB-3031607/vbb-thong-bao-quyet-dinh-cua-ubcknn-ve-viec-gia-han-thoi-gian-phan-phoi-co-phieu-chao-ban-ra-cong-chung-cho-vbb.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VBB: Nghị quyết HĐQT về việc xin gia hạn thời gian phân phối cổ phiếu trong đợt chào bán thêm cổ phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/VBB-3028631/vbb-nghi-quyet-hdqt-ve-viec-xin-gia-han-thoi-gian-phan-phoi-co-phieu-trong-dot-chao-ban-them-co-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
+    {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
     {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
@@ -4533,30 +4557,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [
@@ -4570,7 +4570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:19.144492+00:00",
+   "retrieved_at": "2026-12-25T18:47:23.848119+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4699,6 +4699,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -4721,30 +4745,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4756,7 +4756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:26.467162+00:00",
+   "retrieved_at": "2026-12-25T18:47:29.168225+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4885,6 +4885,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -4907,30 +4931,6 @@
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
      "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
-     "source": "CafeF - RSS thị trường"
     }
    ],
    "messages": [],
@@ -4942,7 +4942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-25T10:44:19.124652+00:00",
+   "retrieved_at": "2026-12-25T18:47:23.849331+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5071,6 +5071,30 @@
    ],
    "market_news": [
     {
+     "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
+     "url": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
+     "date": "2026-12-25T17:04:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "VN-Index mất 70 điểm trong tuần, khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng vẫn mạnh tay \"xả\" một cổ phiếu hàng không",
+     "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Với 5 tỷ đồng, CEO công ty quản lý quỹ ưu tiên tới 90% cho một kênh đầu tư",
+     "url": "https://cafef.vn/voi-5-ty-dong-ceo-cong-ty-quan-ly-quy-uu-tien-toi-90-cho-mot-kenh-dau-tu-188261225224212535.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
+     "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+     "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+     "date": "2026-12-25T17:02:00+00:00",
+     "source": "CafeF - RSS thị trường"
+    },
+    {
      "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
      "url": "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn",
      "date": "2026-12-25T10:09:00+00:00",
@@ -5092,30 +5116,6 @@
      "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
      "url": "https://cafef.vn/mot-co-phieu-vn30-bat-ngo-bi-khoi-ngoai-ban-rong-gan-500-ty-dong-phien-cuoi-tuan-188261225153022654.chn",
      "date": "2026-12-25T08:45:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "date": "2026-12-25T08:44:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Vừa đổi tên, hãng hàng không của bầu Hiển công bố logo mới lấy cảm hứng từ bảo vật thời Lý",
-     "url": "https://cafef.vn/vua-doi-ten-hang-hang-khong-cua-bau-hien-cong-bo-logo-moi-lay-cam-hung-tu-bao-vat-thoi-ly-188261225143825527.chn",
-     "date": "2026-12-25T08:16:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Sonadezi đặt mục tiêu lãi ròng hơn 1.500 tỷ đồng trong năm 2027",
-     "url": "https://cafef.vn/sonadezi-dat-muc-tieu-lai-rong-hon-1500-ty-dong-trong-nam-2027-188261225143618496.chn",
-     "date": "2026-12-25T07:36:00+00:00",
-     "source": "CafeF - RSS thị trường"
-    },
-    {
-     "title": "Ông Lê Hoàng Khánh Nhựt bị khởi tố, doanh nghiệp công bố thông tin quan trọng",
-     "url": "https://cafef.vn/ong-le-hoang-khanh-nhut-bi-khoi-to-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261225143337895.chn",
-     "date": "2026-12-25T07:33:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
