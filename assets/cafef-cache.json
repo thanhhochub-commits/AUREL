@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-28T01:17:39.807558+00:00",
+ "generated_at": "2026-12-28T11:46:20.154565+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:37.055589+00:00",
+   "retrieved_at": "2026-12-28T11:46:18.657013+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -76,20 +76,44 @@
    ],
    "disclosures": [
     {
-     "title": "ABB: Ngày 08/01/2027, Thông báo ngày giao dịch đối với cổ phiếu thay đổi đăng ký giao dịch",
-     "url": "https://cafef.vn/du-lieu/ABB-3050327/abb-ngay-08012027-thong-bao-ngay-giao-dich-doi-voi-co-phieu-thay-doi-dang-ky-giao-dich.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Thông báo thực hiện quyền mua",
-     "url": "https://cafef.vn/du-lieu/ABB-3050190/abb-thong-bao-thuc-hien-quyen-mua.chn?utm_source=du-lieu",
+     "title": "ABB: Thông báo chuyển nhượng quyền mua",
+     "url": "https://cafef.vn/du-lieu/ABB-3052018/abb-thong-bao-chuyen-nhuong-quyen-mua.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
      "title": "ABB: Nghị quyết Hội đồng quản trị",
-     "url": "https://cafef.vn/du-lieu/ABB-3050189/abb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "url": "https://cafef.vn/du-lieu/ABB-3052017/abb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Nghị quyết Hội đồng quản trị lấy ý kiến cổ đông bằng văn bản để thực hiện quyền ứng cử",
+     "url": "https://cafef.vn/du-lieu/ABB-3052036/abb-nghi-quyet-hoi-dong-quan-tri-lay-y-kien-co-dong-bang-van-ban-de-thuc-hien-quyen-ung-cu.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Bà Nguyễn Thị Thanh Thái Thành viên BKS đăng ký chuyển nhượng 290.294 cổ phiếu",
+     "url": "https://cafef.vn/du-lieu/ABB-3052034/abb-ba-nguyen-thi-thanh-thai-thanh-vien-bks-dang-ky-chuyen-nhuong-290294-co-phieu.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Ngày 08/01/2027, giao dịch đối với 192.807.290 cổ phiếu thay đổi đăng ký giao dịch",
+     "url": "https://cafef.vn/du-lieu/ABB-3050327/abb-ngay-08012027-giao-dich-doi-voi-192807290-co-phieu-thay-doi-dang-ky-giao-dich.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Ông Vũ Văn Tiền Chủ tịch HĐQT đăng ký thực hiện quyền mua 2.178.231 cổ phiếu",
+     "url": "https://cafef.vn/du-lieu/ABB-3050190/abb-ong-vu-van-tien-chu-tich-hdqt-dang-ky-thuc-hien-quyen-mua-2178231-co-phieu.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Nghị quyết Hội đồng quản trị thông qua việc triển khai niêm yết cổ phiếu tại HOSE",
+     "url": "https://cafef.vn/du-lieu/ABB-3050189/abb-nghi-quyet-hoi-dong-quan-tri-thong-qua-viec-trien-khai-niem-yet-co-phieu-tai-hose.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -110,79 +134,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3048090/abb-ong-nguyen-danh-luong-thanh-vien-hdqt-chuyen-nhuong-quyen-mua-925796-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Ông Trịnh Thanh Hải Thành viên HĐQT đã chuyển nhượng 420.004 quyền mua",
-     "url": "https://cafef.vn/du-lieu/ABB-3048089/abb-ong-trinh-thanh-hai-thanh-vien-hdqt-da-chuyen-nhuong-420004-quyen-mua.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Quyết định về việc sửa đổi nội dung về vốn điều lệ tại Giấy phép thành lập và hoạt động",
-     "url": "https://cafef.vn/du-lieu/ABB-3048088/abb-quyet-dinh-ve-viec-sua-doi-noi-dung-ve-von-dieu-le-tai-giay-phep-thanh-lap-va-hoat-dong.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Nghị quyết Hội đồng quản trị phê duyệt chủ trương đặt cọc thuê văn phòng dài hạn để làm trụ sở Ngân hàng",
-     "url": "https://cafef.vn/du-lieu/ABB-3048087/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-chu-truong-dat-coc-thue-van-phong-dai-han-de-lam-tru-so-ngan-hang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Nghị quyết Hội đồng quản trị phê duyệt cấp tín dụng đối với khách hàng",
-     "url": "https://cafef.vn/du-lieu/ABB-3048084/abb-nghi-quyet-hoi-dong-quan-tri-phe-duyet-cap-tin-dung-doi-voi-khach-hang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -195,7 +195,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:13.063027+00:00",
+   "retrieved_at": "2026-12-28T11:45:51.864480+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -324,51 +324,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -381,7 +381,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:39.807093+00:00",
+   "retrieved_at": "2026-12-28T11:46:20.153173+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -482,51 +482,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -539,7 +539,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:28.574707+00:00",
+   "retrieved_at": "2026-12-28T11:46:06.569762+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -704,51 +704,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -761,7 +761,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:13.057781+00:00",
+   "retrieved_at": "2026-12-28T11:45:51.911620+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -828,6 +828,24 @@
    ],
    "disclosures": [
     {
+     "title": "BID: Quyết định về việc thay đổi đăng ký niêm yết",
+     "url": "https://cafef.vn/du-lieu/BID-3052059/bid-quyet-dinh-ve-viec-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BID: CBTT nhận được Quyết định của Chi cục Thuế Doanh nghiệp lớn",
+     "url": "https://cafef.vn/du-lieu/BID-3052001/bid-cbtt-nhan-duoc-quyet-dinh-cua-chi-cuc-thue-doanh-nghiep-lon.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BID: Nhận được công văn của VSDC về việc điều chỉnh thông tin số lượng CK đăng ký",
+     "url": "https://cafef.vn/du-lieu/BID-3051992/bid-nhan-duoc-cong-van-cua-vsdc-ve-viec-dieu-chinh-thong-tin-so-luong-ck-dang-ky.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BID: Thông báo về ngày đăng ký cuối cùng để thực hiện quyền thanh toán lãi và gốc do mua lại toàn bộ trái phiếu trước hạn BID122005",
      "url": "https://cafef.vn/du-lieu/BID-3049898/bid-thong-bao-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-thanh-toan-lai-va-goc-do-mua-lai-toan-bo-trai-phieu-truoc-han-bid122005.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -868,73 +886,55 @@
      "url": "https://cafef.vn/du-lieu/BID-3040108/bid-thong-bao-chao-ban-trai-phieu-ra-cong-chung-dot-1.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/BID-3039032/bid-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Thông báo giao dịch với bên có liên quan BIC",
-     "url": "https://cafef.vn/du-lieu/BID-3038032/bid-thong-bao-giao-dich-voi-ben-co-lien-quan-bic.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: CBTT thay đổi địa điểm đặt trụ sở chi nhánh Đống Đa",
-     "url": "https://cafef.vn/du-lieu/BID-3034576/bid-cbtt-thay-doi-dia-diem-dat-tru-so-chi-nhanh-dong-da.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -947,7 +947,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:39.753428+00:00",
+   "retrieved_at": "2026-12-28T11:46:20.016603+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1048,51 +1048,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1105,7 +1105,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:31.594502+00:00",
+   "retrieved_at": "2026-12-28T11:46:12.010228+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1234,51 +1234,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1291,7 +1291,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:13.075550+00:00",
+   "retrieved_at": "2026-12-28T11:45:52.870968+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1420,51 +1420,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1477,7 +1477,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:26.562786+00:00",
+   "retrieved_at": "2026-12-28T11:46:08.206070+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1606,51 +1606,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1663,7 +1663,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:22.056987+00:00",
+   "retrieved_at": "2026-12-28T11:46:01.074767+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1735,51 +1735,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1794,7 +1794,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:33.746160+00:00",
+   "retrieved_at": "2026-12-28T11:46:13.567402+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1861,6 +1861,12 @@
    ],
    "disclosures": [
     {
+     "title": "KLB: Nghị quyết HĐQT về công tác nhân sự",
+     "url": "https://cafef.vn/du-lieu/KLB-3052301/klb-nghi-quyet-hdqt-ve-cong-tac-nhan-su.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "KLB: Thông báo thay đổi nhân sự (kèm các Quyết định, Giấy ủy quyền)",
      "url": "https://cafef.vn/du-lieu/KLB-3050359/klb-thong-bao-thay-doi-nhan-su-kem-cac-quyet-dinh-giay-uy-quyen.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1913,61 +1919,55 @@
      "url": "https://cafef.vn/du-lieu/KLB-3030316/klb-cbtt-nhan-duoc-quyet-dinh-so-1409-ngay-27112026-cua-cuc-thue-tinh-an-giang.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: Thông báo nhận được Văn bản của HNX về việc hủy niêm yết trái phiếu KLB124009",
-     "url": "https://cafef.vn/du-lieu/KLB-3025881/klb-thong-bao-nhan-duoc-van-ban-cua-hnx-ve-viec-huy-niem-yet-trai-phieu-klb124009.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1980,7 +1980,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:20.852848+00:00",
+   "retrieved_at": "2026-12-28T11:46:00.330460+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2109,51 +2109,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2166,7 +2166,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:20.037493+00:00",
+   "retrieved_at": "2026-12-28T11:45:59.800120+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2295,51 +2295,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2352,7 +2352,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:26.549729+00:00",
+   "retrieved_at": "2026-12-28T11:46:06.021160+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2419,6 +2419,18 @@
    ],
    "disclosures": [
     {
+     "title": "MSB: Thông báo giao dịch thực hiện quyền của người có liên quan đến người nội bộ Trần Anh Đức",
+     "url": "https://cafef.vn/du-lieu/MSB-3051875/msb-thong-bao-giao-dich-thuc-hien-quyen-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-tran-anh-duc.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Nghị quyết HĐQT số 27.02 ngày 24/12/2026",
+     "url": "https://cafef.vn/du-lieu/MSB-3051741/msb-nghi-quyet-hdqt-so-2702-ngay-24122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MSB: Thông báo giao dịch chuyển nhượng quyền mua cổ phiếu của người có liên quan đến nội bộ Lê Cẩm Thúy",
      "url": "https://cafef.vn/du-lieu/MSB-3050002/msb-thong-bao-giao-dich-chuyen-nhuong-quyen-mua-co-phieu-cua-nguoi-co-lien-quan-den-noi-bo-le-cam-thuy.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2465,67 +2477,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3047493/msb-thong-bao-giao-dich-quyen-mua-cp-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-le-thi-thanh-huyen-pham-thi-ha-thuy.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Thông báo giao dịch quyền mua CP của người có liên quan đến người nội bộ Phạm Lê Việt Anh, Đỗ Ngọc Cương, Phạm Kim Chung",
-     "url": "https://cafef.vn/du-lieu/MSB-3047481/msb-thong-bao-giao-dich-quyen-mua-cp-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-pham-le-viet-anh-do-ngoc-cuong-pham-kim-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Thông báo thực hiện quyền mua cổ phiếu của người nội bộ Chu Thị Đàm, Lê Thanh Hà",
-     "url": "https://cafef.vn/du-lieu/MSB-3047104/msb-thong-bao-thuc-hien-quyen-mua-co-phieu-cua-nguoi-noi-bo-chu-thi-dam-le-thanh-ha.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2538,7 +2538,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:31.598992+00:00",
+   "retrieved_at": "2026-12-28T11:46:13.589486+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2667,51 +2667,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2724,7 +2724,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:33.726476+00:00",
+   "retrieved_at": "2026-12-28T11:46:13.587164+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2827,6 +2827,12 @@
    ],
    "disclosures": [
     {
+     "title": "NVB: Nghị quyết Hội đồng quản trị",
+     "url": "https://cafef.vn/du-lieu/NVB-3051924/nvb-nghi-quyet-hoi-dong-quan-tri.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "NVB: Bà Bùi Thị Thanh Hương Chủ tịch HĐQT đăng ký mua 50.000.000 cp",
      "url": "https://cafef.vn/du-lieu/NVB-3046337/nvb-ba-bui-thi-thanh-huong-chu-tich-hdqt-dang-ky-mua-50000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2879,61 +2885,55 @@
      "url": "https://cafef.vn/du-lieu/NVB-2980791/nvb-nghi-quyet-hdqt-thong-qua-cac-hop-dong-uy-quyen-xu-ly-no.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: Nghị quyết HĐQT triển khai phát hành cổ phiếu riêng lẻ",
-     "url": "https://cafef.vn/du-lieu/NVB-2979202/nvb-nghi-quyet-hdqt-trien-khai-phat-hanh-co-phieu-rieng-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2946,7 +2946,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:26.085955+00:00",
+   "retrieved_at": "2026-12-28T11:46:06.044838+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3013,6 +3013,18 @@
    ],
    "disclosures": [
     {
+     "title": "OCB: Báo cáo kết quả giao dịch cổ phiếu của người có liên quan đến Người nội bộ Nguyễn Việt Triều",
+     "url": "https://cafef.vn/du-lieu/OCB-3052309/ocb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-nguyen-viet-trieu.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "OCB: Thông báo thay đổi nhân sự (kèm Quyết định HĐQT)",
+     "url": "https://cafef.vn/du-lieu/OCB-3052141/ocb-thong-bao-thay-doi-nhan-su-kem-quyet-dinh-hdqt.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "OCB: Nghị quyết HĐQT thông qua các hợp đồng giao dịch với người có liên quan và người nội bộ",
      "url": "https://cafef.vn/du-lieu/OCB-3047718/ocb-nghi-quyet-hdqt-thong-qua-cac-hop-dong-giao-dich-voi-nguoi-co-lien-quan-va-nguoi-noi-bo.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -3059,67 +3071,55 @@
      "url": "https://cafef.vn/du-lieu/OCB-3027429/ocb-nghi-quyet-hdqt-ve-thay-doi-dia-diem-va-chi-nhanh-quan-ly-pgd-trang-bang.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "OCB: Nhận được công văn của Ngân hàng NNVN - chi nhánh Khu vực 2 về chấp thuận thay đổi địa điểm PGD Nguyễn Văn Trỗi - CN.TPHCM",
-     "url": "https://cafef.vn/du-lieu/OCB-3027424/ocb-nhan-duoc-cong-van-cua-ngan-hang-nnvn-chi-nhanh-khu-vuc-2-ve-chap-thuan-thay-doi-dia-diem-pgd-nguyen-van-troi-cntphcm.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "OCB: Nhận được công văn của Ngân hàng NNVN - chi nhánh Khu vực 2 về chấp thuận thay đổi địa điểm chi nhánh Phú Nhuận",
-     "url": "https://cafef.vn/du-lieu/OCB-3027421/ocb-nhan-duoc-cong-van-cua-ngan-hang-nnvn-chi-nhanh-khu-vuc-2-ve-chap-thuan-thay-doi-dia-diem-chi-nhanh-phu-nhuan.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3132,7 +3132,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:33.711854+00:00",
+   "retrieved_at": "2026-12-28T11:46:13.599470+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3273,51 +3273,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3330,7 +3330,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:35.076991+00:00",
+   "retrieved_at": "2026-12-28T11:46:13.598043+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3507,51 +3507,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3564,7 +3564,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:26.554105+00:00",
+   "retrieved_at": "2026-12-28T11:46:06.030690+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3693,51 +3693,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3750,7 +3750,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:26.079314+00:00",
+   "retrieved_at": "2026-12-28T11:46:06.022829+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3879,51 +3879,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3936,7 +3936,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:20.023930+00:00",
+   "retrieved_at": "2026-12-28T11:45:59.798254+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4003,6 +4003,12 @@
    ],
    "disclosures": [
     {
+     "title": "STB: Thông báo thay đổi nhân sự",
+     "url": "https://cafef.vn/du-lieu/STB-3052296/stb-thong-bao-thay-doi-nhan-su.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "STB: Thông báo ngày ĐKCC thực hiện quyền ứng cử, đề cử nhân sự bầu Thành viên HĐQT, Thành viên BKS nhiệm kỳ 2027-2031",
      "url": "https://cafef.vn/du-lieu/STB-3042132/stb-thong-bao-ngay-dkcc-thuc-hien-quyen-ung-cu-de-cu-nhan-su-bau-thanh-vien-hdqt-thanh-vien-bks-nhiem-ky-20272031.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4055,61 +4061,55 @@
      "url": "https://cafef.vn/du-lieu/STB-3012325/stb-bo-nhiem-ba-nguyen-thi-kieu-anh-giu-chuc-quyen-tong-giam-doc-tu-2112026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "STB: Nghị quyết HĐQT về việc thuận chủ trương thay đổi tên gọi Phòng GD Đào Tấn",
-     "url": "https://cafef.vn/du-lieu/STB-3008818/stb-nghi-quyet-hdqt-ve-viec-thuan-chu-truong-thay-doi-ten-goi-phong-gd-dao-tan.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4122,7 +4122,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:15.116213+00:00",
+   "retrieved_at": "2026-12-28T11:45:54.077043+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4194,51 +4194,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4253,7 +4253,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:20.045919+00:00",
+   "retrieved_at": "2026-12-28T11:45:59.801777+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4320,6 +4320,12 @@
    ],
    "disclosures": [
     {
+     "title": "TPB: Thông báo ký hợp đồng kiểm toán BCTC 2027",
+     "url": "https://cafef.vn/du-lieu/TPB-3052254/tpb-thong-bao-ky-hop-dong-kiem-toan-bctc-2027.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "TPB: Nghị quyết HĐQT số 54 ngày 25/12/2026",
      "url": "https://cafef.vn/du-lieu/TPB-3050239/tpb-nghi-quyet-hdqt-so-54-ngay-25122026.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4372,61 +4378,55 @@
      "url": "https://cafef.vn/du-lieu/TPB-3021301/tpb-thong-bao-chao-ban-trai-phieu-ra-cong-chung-dot-1-va-ban-cao-bach-kem-giay-chung-nhan.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TPB: Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
-     "url": "https://cafef.vn/du-lieu/TPB-3018761/tpb-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4439,7 +4439,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:39.759363+00:00",
+   "retrieved_at": "2026-12-28T11:46:19.629225+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4511,51 +4511,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4570,7 +4570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:13.068535+00:00",
+   "retrieved_at": "2026-12-28T11:45:51.884111+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4637,6 +4637,12 @@
    ],
    "disclosures": [
     {
+     "title": "VCB: Báo cáo kết quả giao dịch cổ phiếu của người nội bộ Lê Quang Vinh",
+     "url": "https://cafef.vn/du-lieu/VCB-3052204/vcb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-noi-bo-le-quang-vinh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VCB: Nghị quyết HĐQT thông qua phương án phân phối lợi nhuận năm 2024, 2025",
      "url": "https://cafef.vn/du-lieu/VCB-3047788/vcb-nghi-quyet-hdqt-thong-qua-phuong-an-phan-phoi-loi-nhuan-nam-2024-2025.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4689,61 +4695,55 @@
      "url": "https://cafef.vn/du-lieu/VCB-3013643/vcb-thong-bao-nhan-duoc-cong-van-cua-nhnnvn-ve-viec-tang-von-dieu-le.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: HĐQT thông qua giao dịch với VCBF",
-     "url": "https://cafef.vn/du-lieu/VCB-2998158/vcb-hdqt-thong-qua-giao-dich-voi-vcbf.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4756,7 +4756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:20.032870+00:00",
+   "retrieved_at": "2026-12-28T11:45:59.380999+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4885,51 +4885,51 @@
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4942,7 +4942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-28T01:17:13.065794+00:00",
+   "retrieved_at": "2026-12-28T11:45:51.858535+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5009,6 +5009,12 @@
    ],
    "disclosures": [
     {
+     "title": "VPB: Nghị quyết HĐQT số 358 ngày 25/12/2026",
+     "url": "https://cafef.vn/du-lieu/VPB-3051755/vpb-nghi-quyet-hdqt-so-358-ngay-25122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VPB: Nghị quyết HĐQT số 357 thông qua hợp đồng, giao dịch với CTCP bảo hiểm OPES",
      "url": "https://cafef.vn/du-lieu/VPB-3049095/vpb-nghi-quyet-hdqt-so-357-thong-qua-hop-dong-giao-dich-voi-ctcp-bao-hiem-opes.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -5061,61 +5067,55 @@
      "url": "https://cafef.vn/du-lieu/VPB-3016273/vpb-nghi-quyet-hdqt-phe-duyet-chap-thuan-phuong-an-mua-lai-truoc-han-trai-phieu-vpb12516.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VPB: CBTT sửa đổi nội dung vốn điều lệ tại điều lệ ngân hàng",
-     "url": "https://cafef.vn/du-lieu/VPB-3008510/vpb-cbtt-sua-doi-noi-dung-von-dieu-le-tai-dieu-le-ngan-hang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
-     "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
-     "date": "2026-12-28T01:06:00+00:00",
+     "title": "SSIAM công bố đầu tư vào Miza: Cộng hưởng nguồn lực tài chính, mở rộng hệ sinh thái công nghiệp",
+     "url": "https://cafef.vn/ssiam-cong-bo-dau-tu-vao-miza-cong-huong-nguon-luc-tai-chinh-mo-rong-he-sinh-thai-cong-nghiep-18826122818072974.chn",
+     "date": "2026-12-28T11:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
-     "url": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
-     "date": "2026-12-28T01:00:00+00:00",
+     "title": "Sân bay Long Thành giai đoạn 2 có thể đổi chủ đầu tư, lãnh đạo ACV nói gì?",
+     "url": "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn",
+     "date": "2026-12-28T10:53:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
-     "url": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
-     "date": "2026-12-28T00:04:00+00:00",
+     "title": "VietJet đưa máy bay đến Australia, liệu có thể cạnh tranh với Qantas và Virgin?",
+     "url": "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn",
+     "date": "2026-12-28T10:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
-     "url": "https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn",
-     "date": "2026-12-27T17:10:00+00:00",
+     "title": "Lời khuyên cho nhà đầu tư sau cú lao dốc của thị trường chứng khoán",
+     "url": "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn",
+     "date": "2026-12-28T10:19:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một cổ phiếu HOSE \"rơi tự do\" 80% chỉ sau 1 tháng, chuyện gì đang xảy ra?",
-     "url": "https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn",
-     "date": "2026-12-27T17:07:00+00:00",
+     "title": "Bất động sản từng tăng 3-4 lần, vàng dẫn đầu một thập kỷ qua, nhưng đây là kênh được chuyên gia chọn cho 10 năm tới",
+     "url": "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn",
+     "date": "2026-12-28T10:04:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Dragon Capital: Những cơ hội đầu tư hiếm có xuất hiện, chúng tôi đang tập trung giải ngân",
-     "url": "https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn",
-     "date": "2026-12-27T17:04:00+00:00",
+     "title": "Nhà đầu tư tháo chạy cuối phiên, hàng loạt cổ phiếu nằm sàn phiên đầu tuần",
+     "url": "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn",
+     "date": "2026-12-28T10:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "CEO một công ty quản lý quỹ bất ngờ tiết lộ: Chỉ 10% tài sản nằm ở cổ phiếu, 90% ở một nhóm tài sản khác",
-     "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
-     "date": "2026-12-27T17:03:00+00:00",
+     "title": "Maybank Singapore bị hack: 1.160 khách hàng bị ảnh hưởng, 175.000 USD bị chuyển trái phép",
+     "url": "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn",
+     "date": "2026-12-28T10:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một năm đầy nghịch lý của chứng khoán Việt Nam: Kỳ vọng lắm, thất vọng nhiều",
-     "url": "https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn",
-     "date": "2026-12-27T17:01:00+00:00",
+     "title": "Nóng: Một sàn thương mại điện tử vừa chính thức tuyên bố dừng hoạt động sau gần 20 năm",
+     "url": "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn",
+     "date": "2026-12-28T09:14:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
