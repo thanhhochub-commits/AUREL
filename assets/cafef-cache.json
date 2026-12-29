@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-29T07:20:07.090632+00:00",
+ "generated_at": "2026-12-29T17:22:22.941323+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:06.023865+00:00",
+   "retrieved_at": "2026-12-29T17:22:19.585399+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -76,6 +76,12 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Ngày đăng ký cuối cùng lấy ý kiến cổ đông bằng văn bản",
+     "url": "https://cafef.vn/du-lieu/ABB-3052804/abb-ngay-dang-ky-cuoi-cung-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Thông báo chuyển nhượng quyền mua",
      "url": "https://cafef.vn/du-lieu/ABB-3052018/abb-thong-bao-chuyen-nhuong-quyen-mua.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -128,61 +134,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3048283/abb-ong-le-manh-hung-tong-giam-doc-dang-ky-thuc-hien-quyen-mua-1212272-co-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Ông Nguyễn Danh Lương Thành viên HĐQT chuyển nhượng quyền mua 925.796 cp",
-     "url": "https://cafef.vn/du-lieu/ABB-3048090/abb-ong-nguyen-danh-luong-thanh-vien-hdqt-chuyen-nhuong-quyen-mua-925796-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -195,7 +195,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:42.285855+00:00",
+   "retrieved_at": "2026-12-29T17:21:54.190622+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -324,51 +324,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -381,7 +381,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:06.533946+00:00",
+   "retrieved_at": "2026-12-29T17:22:21.142397+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -482,51 +482,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -539,7 +539,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:55.312276+00:00",
+   "retrieved_at": "2026-12-29T17:22:12.029325+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -704,51 +704,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -761,7 +761,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:42.652052+00:00",
+   "retrieved_at": "2026-12-29T17:21:54.210046+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -828,8 +828,14 @@
    ],
    "disclosures": [
     {
-     "title": "BID: Quyết định về việc thay đổi đăng ký niêm yết",
-     "url": "https://cafef.vn/du-lieu/BID-3052059/bid-quyet-dinh-ve-viec-thay-doi-dang-ky-niem-yet.chn?utm_source=du-lieu",
+     "title": "BID: CBTT thay đổi địa điểm chi nhánh Hóc Môn",
+     "url": "https://cafef.vn/du-lieu/BID-3053048/bid-cbtt-thay-doi-dia-diem-chi-nhanh-hoc-mon.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BID: CBTT ngày ĐKCC thực hiện quyền thanh toán lãi trái phiếu",
+     "url": "https://cafef.vn/du-lieu/BID-3053046/bid-cbtt-ngay-dkcc-thuc-hien-quyen-thanh-toan-lai-trai-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -842,6 +848,12 @@
     {
      "title": "BID: Nhận được công văn của VSDC về việc điều chỉnh thông tin số lượng CK đăng ký",
      "url": "https://cafef.vn/du-lieu/BID-3051992/bid-nhan-duoc-cong-van-cua-vsdc-ve-viec-dieu-chinh-thong-tin-so-luong-ck-dang-ky.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BID: 29.12.2026, niêm yết bổ sung 1.397.211.246 cp",
+     "url": "https://cafef.vn/du-lieu/BID-3052059/bid-29122026-niem-yet-bo-sung-1397211246-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -874,67 +886,55 @@
      "url": "https://cafef.vn/du-lieu/BID-3042480/bid-so-luong-co-phieu-co-quyen-bieu-quyet-dang-luu-hanh-la-9175440719-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Quyết định về việc sửa đổi Điều lệ",
-     "url": "https://cafef.vn/du-lieu/BID-3040112/bid-quyet-dinh-ve-viec-sua-doi-dieu-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Thông báo chào bán trái phiếu ra công chúng (đợt 1)",
-     "url": "https://cafef.vn/du-lieu/BID-3040108/bid-thong-bao-chao-ban-trai-phieu-ra-cong-chung-dot-1.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -947,7 +947,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:07.089969+00:00",
+   "retrieved_at": "2026-12-29T17:22:22.940104+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -1048,51 +1048,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1105,7 +1105,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:59.879789+00:00",
+   "retrieved_at": "2026-12-29T17:22:14.316581+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1234,51 +1234,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1291,7 +1291,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:43.663054+00:00",
+   "retrieved_at": "2026-12-29T17:21:54.177092+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1358,6 +1358,12 @@
    ],
    "disclosures": [
     {
+     "title": "CTG: Quyết định của HĐQT về việc thành lập VPĐD tại Singapore",
+     "url": "https://cafef.vn/du-lieu/CTG-3053094/ctg-quyet-dinh-cua-hdqt-ve-viec-thanh-lap-vpdd-tai-singapore.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "CTG: HĐQT thông qua nội dung Văn bản sửa đổi bổ sung thỏa thuận với MUFG",
      "url": "https://cafef.vn/du-lieu/CTG-3047092/ctg-hdqt-thong-qua-noi-dung-van-ban-sua-doi-bo-sung-thoa-thuan-voi-mufg.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1410,61 +1416,55 @@
      "url": "https://cafef.vn/du-lieu/CTG-3016348/ctg-hdqt-thong-qua-mau-hop-dong-cung-cap-va-su-dung-cac-dich-vu-thanh-toan-va-quan-ly-dong-tien-voi-vietinbank-gold.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "CTG: Báo cáo kết quả chào bán trái phiếu ra công chúng Đợt 1",
-     "url": "https://cafef.vn/du-lieu/CTG-3015553/ctg-bao-cao-ket-qua-chao-ban-trai-phieu-ra-cong-chung-dot-1.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1477,7 +1477,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:55.394171+00:00",
+   "retrieved_at": "2026-12-29T17:22:10.437811+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1606,51 +1606,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1663,7 +1663,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:48.410695+00:00",
+   "retrieved_at": "2026-12-29T17:22:04.638496+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1735,51 +1735,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1794,7 +1794,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:00.108067+00:00",
+   "retrieved_at": "2026-12-29T17:22:14.328212+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1861,6 +1861,12 @@
    ],
    "disclosures": [
     {
+     "title": "KLB: Báo cáo kết quả mua lại trước hạn trái phiếu phát hành ra công chúng - KLB7Y202401",
+     "url": "https://cafef.vn/du-lieu/KLB-3053081/klb-bao-cao-ket-qua-mua-lai-truoc-han-trai-phieu-phat-hanh-ra-cong-chung-klb7y202401.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "KLB: Nghị quyết HĐQT về công tác nhân sự",
      "url": "https://cafef.vn/du-lieu/KLB-3052301/klb-nghi-quyet-hdqt-ve-cong-tac-nhan-su.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1913,61 +1919,55 @@
      "url": "https://cafef.vn/du-lieu/KLB-3033824/klb-nghi-quyet-hdqt-ve-viec-ky-ket-hop-dong-uy-quyen-giua-klb-va-kba.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: CBTT nhận được Quyết định số 1409 ngày 27/11/2026 của Cục Thuế tỉnh An Giang",
-     "url": "https://cafef.vn/du-lieu/KLB-3030316/klb-cbtt-nhan-duoc-quyet-dinh-so-1409-ngay-27112026-cua-cuc-thue-tinh-an-giang.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1980,7 +1980,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:49.438680+00:00",
+   "retrieved_at": "2026-12-29T17:22:01.636730+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2109,51 +2109,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2166,7 +2166,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:48.854149+00:00",
+   "retrieved_at": "2026-12-29T17:22:02.674386+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2233,6 +2233,30 @@
    ],
    "disclosures": [
     {
+     "title": "MBB: Nghị quyết HĐQT số 102 ngày 28/12/2026",
+     "url": "https://cafef.vn/du-lieu/MBB-3053103/mbb-nghi-quyet-hdqt-so-102-ngay-28122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MBB: Nghị quyết HĐQT số 103 ngày 28/12/2026",
+     "url": "https://cafef.vn/du-lieu/MBB-3053102/mbb-nghi-quyet-hdqt-so-103-ngay-28122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MBB: Quyết định thay đổi địa điểm PGD Thủy Nguyên",
+     "url": "https://cafef.vn/du-lieu/MBB-3053098/mbb-quyet-dinh-thay-doi-dia-diem-pgd-thuy-nguyen.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MBB: Thông báo Giấy phép thành lập và hoạt động của MB GLOBAL",
+     "url": "https://cafef.vn/du-lieu/MBB-3053084/mbb-thong-bao-giay-phep-thanh-lap-va-hoat-dong-cua-mb-global.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "MBB: Quyết định của HĐQT về việc thay đổi địa điểm Chi nhánh Nghệ An",
      "url": "https://cafef.vn/du-lieu/MBB-3049414/mbb-quyet-dinh-cua-hdqt-ve-viec-thay-doi-dia-diem-chi-nhanh-nghe-an.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2267,79 +2291,55 @@
      "url": "https://cafef.vn/du-lieu/MBB-3041615/mbb-quyet-dinh-ban-hanh-dieu-le-mb-sua-doi-lan-02-nam-2026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Thông báo thay đổi Giấy phép thành lập và hoạt động (kèm Quyết định của NHNN)",
-     "url": "https://cafef.vn/du-lieu/MBB-3041448/mbb-thong-bao-thay-doi-giay-phep-thanh-lap-va-hoat-dong-kem-quyet-dinh-cua-nhnn.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Bổ nhiệm ông Đinh Quang Huy giữ chức Phó Tổng giám đốc từ 10.12.2026 (kèm Nghị quyết HĐQT)",
-     "url": "https://cafef.vn/du-lieu/MBB-3039473/mbb-bo-nhiem-ong-dinh-quang-huy-giu-chuc-pho-tong-giam-doc-tu-10122026-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: Quyết định về thay đổi địa điểm PGD Gia Viễn và PGD Bình Tân",
-     "url": "https://cafef.vn/du-lieu/MBB-3038663/mbb-quyet-dinh-ve-thay-doi-dia-diem-pgd-gia-vien-va-pgd-binh-tan.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MBB: HĐQT thông qua hợp đồng, giao dịch giữa MB và MBAMC",
-     "url": "https://cafef.vn/du-lieu/MBB-3038588/mbb-hdqt-thong-qua-hop-dong-giao-dich-giua-mb-va-mbamc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2352,7 +2352,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:54.627530+00:00",
+   "retrieved_at": "2026-12-29T17:22:10.436727+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2419,14 +2419,20 @@
    ],
    "disclosures": [
     {
-     "title": "MSB: Thông báo giao dịch thực hiện quyền của người có liên quan đến người nội bộ Trần Anh Đức",
-     "url": "https://cafef.vn/du-lieu/MSB-3051875/msb-thong-bao-giao-dich-thuc-hien-quyen-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-tran-anh-duc.chn?utm_source=du-lieu",
+     "title": "MSB: Nghị quyết HĐQT lấy ý kiến cổ đông bằng văn bản về một số vấn đề thuộc thẩm quyền của ĐHĐCĐ",
+     "url": "https://cafef.vn/du-lieu/MSB-3052962/msb-nghi-quyet-hdqt-lay-y-kien-co-dong-bang-van-ban-ve-mot-so-van-de-thuoc-tham-quyen-cua-dhdcd.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "MSB: Nghị quyết HĐQT số 27.02 ngày 24/12/2026",
-     "url": "https://cafef.vn/du-lieu/MSB-3051741/msb-nghi-quyet-hdqt-so-2702-ngay-24122026.chn?utm_source=du-lieu",
+     "title": "MSB: Con ông Trần Anh Tuấn - Chủ tịch HĐQT đăng ký chuyển nhượng 20.005.434 quyền mua cp",
+     "url": "https://cafef.vn/du-lieu/MSB-3051875/msb-con-ong-tran-anh-tuan-chu-tich-hdqt-dang-ky-chuyen-nhuong-20005434-quyen-mua-cp.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "MSB: Nghị quyết HĐQT phê duyệt chi phí kiểm toán báo cáo",
+     "url": "https://cafef.vn/du-lieu/MSB-3051741/msb-nghi-quyet-hdqt-phe-duyet-chi-phi-kiem-toan-bao-cao.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2471,61 +2477,55 @@
      "url": "https://cafef.vn/du-lieu/MSB-3048316/msb-ba-nguyen-thi-my-hanh-pho-tong-giam-doc-dang-ky-chuyen-nhuong-475300-quyen-mua-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "MSB: Thông báo giao dịch quyền mua CP của người có liên quan đến người nội bộ Lê Thị Thanh Huyền, Phạm Thị Hà Thủy",
-     "url": "https://cafef.vn/du-lieu/MSB-3047493/msb-thong-bao-giao-dich-quyen-mua-cp-cua-nguoi-co-lien-quan-den-nguoi-noi-bo-le-thi-thanh-huyen-pham-thi-ha-thuy.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2538,7 +2538,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:59.962750+00:00",
+   "retrieved_at": "2026-12-29T17:22:14.326959+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2667,51 +2667,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2724,7 +2724,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:02.655868+00:00",
+   "retrieved_at": "2026-12-29T17:22:16.146091+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2889,51 +2889,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2946,7 +2946,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:54.299890+00:00",
+   "retrieved_at": "2026-12-29T17:22:09.311819+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3019,8 +3019,8 @@
      "source": "CafeF - công bố doanh nghiệp"
     },
     {
-     "title": "OCB: Thông báo thay đổi nhân sự (kèm Quyết định HĐQT)",
-     "url": "https://cafef.vn/du-lieu/OCB-3052141/ocb-thong-bao-thay-doi-nhan-su-kem-quyet-dinh-hdqt.chn?utm_source=du-lieu",
+     "title": "OCB: Bổ nhiệm ông Trần Nhựt Hải giữ chức Phó Tổng giám đốc từ 4.1.2027 (kèm Quyết định HĐQT)",
+     "url": "https://cafef.vn/du-lieu/OCB-3052141/ocb-bo-nhiem-ong-tran-nhut-hai-giu-chuc-pho-tong-giam-doc-tu-412027-kem-quyet-dinh-hdqt.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -3075,51 +3075,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3132,7 +3132,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:00.988094+00:00",
+   "retrieved_at": "2026-12-29T17:22:16.125914+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3273,51 +3273,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3330,7 +3330,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:00.767098+00:00",
+   "retrieved_at": "2026-12-29T17:22:16.813961+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3507,51 +3507,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3564,7 +3564,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:55.112605+00:00",
+   "retrieved_at": "2026-12-29T17:22:07.141630+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3693,51 +3693,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3750,7 +3750,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:54.013542+00:00",
+   "retrieved_at": "2026-12-29T17:22:07.640834+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3879,51 +3879,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3936,7 +3936,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:49.058431+00:00",
+   "retrieved_at": "2026-12-29T17:22:02.697776+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4065,51 +4065,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4122,7 +4122,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:42.736836+00:00",
+   "retrieved_at": "2026-12-29T17:21:55.135006+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4131,6 +4131,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "TCB: Nghị quyết HĐQT về việc phê duyệt giao dịch cấp hạn mức tín dụng cho NCLQ của TCB",
+     "url": "https://cafef.vn/du-lieu/TCB-3053099/tcb-nghi-quyet-hdqt-ve-viec-phe-duyet-giao-dich-cap-han-muc-tin-dung-cho-nclq-cua-tcb.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "TCB: Nghị quyết HĐQT số 0756 ngày 25/12/2026",
      "url": "https://cafef.vn/du-lieu/TCB-3050369/tcb-nghi-quyet-hdqt-so-0756-ngay-25122026.chn?utm_source=du-lieu",
@@ -4184,61 +4190,55 @@
      "url": "https://cafef.vn/du-lieu/TCB-3042640/tcb-nghi-quyet-hdqt-thong-qua-ket-qua-phan-phoi-co-phieu-esop-2026-va-phuong-an-xu-ly-cp-khong-phan-phoi-het.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Quyết định về việc sửa đổi lần 2 năm 2026 và ban hành Điều lệ",
-     "url": "https://cafef.vn/du-lieu/TCB-3041832/tcb-quyet-dinh-ve-viec-sua-doi-lan-2-nam-2026-va-ban-hanh-dieu-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4253,7 +4253,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:48.708616+00:00",
+   "retrieved_at": "2026-12-29T17:22:02.696789+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4320,6 +4320,12 @@
    ],
    "disclosures": [
     {
+     "title": "TPB: Nghị quyết HĐQT số 55/2026 ngày 29/12/2026",
+     "url": "https://cafef.vn/du-lieu/TPB-3053029/tpb-nghi-quyet-hdqt-so-552026-ngay-29122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "TPB: Thông báo ký hợp đồng kiểm toán BCTC 2027",
      "url": "https://cafef.vn/du-lieu/TPB-3052254/tpb-thong-bao-ky-hop-dong-kiem-toan-bctc-2027.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4372,61 +4378,55 @@
      "url": "https://cafef.vn/du-lieu/TPB-3023652/tpb-quyet-dinh-tgd-ve-thay-doi-dia-diem-hoat-dong-cua-pgd-binh-tan.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TPB: Thông báo chào bán trái phiếu ra công chúng đợt 1 và Bản cáo bạch (kèm Giấy chứng nhận)",
-     "url": "https://cafef.vn/du-lieu/TPB-3021301/tpb-thong-bao-chao-ban-trai-phieu-ra-cong-chung-dot-1-va-ban-cao-bach-kem-giay-chung-nhan.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4439,7 +4439,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:20:06.180478+00:00",
+   "retrieved_at": "2026-12-29T17:22:21.883536+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4511,51 +4511,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4570,7 +4570,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:42.773643+00:00",
+   "retrieved_at": "2026-12-29T17:21:54.188756+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4637,8 +4637,8 @@
    ],
    "disclosures": [
     {
-     "title": "VCB: Báo cáo kết quả giao dịch cổ phiếu của người nội bộ Lê Quang Vinh",
-     "url": "https://cafef.vn/du-lieu/VCB-3052204/vcb-bao-cao-ket-qua-giao-dich-co-phieu-cua-nguoi-noi-bo-le-quang-vinh.chn?utm_source=du-lieu",
+     "title": "VCB: Ông Lê Quang Vinh - Tổng giám đốc đã mua 19.000 cp",
+     "url": "https://cafef.vn/du-lieu/VCB-3052204/vcb-ong-le-quang-vinh-tong-giam-doc-da-mua-19000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4699,51 +4699,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4756,7 +4756,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:48.611601+00:00",
+   "retrieved_at": "2026-12-29T17:22:00.921727+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4885,51 +4885,51 @@
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4942,7 +4942,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-29T07:19:42.475878+00:00",
+   "retrieved_at": "2026-12-29T17:21:54.195794+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5009,8 +5009,14 @@
    ],
    "disclosures": [
     {
-     "title": "VPB: Nghị quyết HĐQT số 358 ngày 25/12/2026",
-     "url": "https://cafef.vn/du-lieu/VPB-3051755/vpb-nghi-quyet-hdqt-so-358-ngay-25122026.chn?utm_source=du-lieu",
+     "title": "VPB: Nghị quyết HĐQT về việc lựa chọn đơn vị kiểm toán BCTC 2027",
+     "url": "https://cafef.vn/du-lieu/VPB-3053072/vpb-nghi-quyet-hdqt-ve-viec-lua-chon-don-vi-kiem-toan-bctc-2027.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VPB: Nghị quyết HĐQT thông qua hợp đồng, giao dịch cho vay hợp vốn giữa VPBank và VPB SMBC FC",
+     "url": "https://cafef.vn/du-lieu/VPB-3051755/vpb-nghi-quyet-hdqt-thong-qua-hop-dong-giao-dich-cho-vay-hop-von-giua-vpbank-va-vpb-smbc-fc.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -5061,61 +5067,55 @@
      "url": "https://cafef.vn/du-lieu/VPB-3028466/vpb-nghi-quyet-hdqt-phe-duyet-phuong-an-mua-lai-truoc-han-trai-phieu-vpb12517.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VPB: Nghị quyết HĐQT phê duyệt, chấp thuận phương án mua lại trước hạn Trái phiếu VPB12516",
-     "url": "https://cafef.vn/du-lieu/VPB-3016273/vpb-nghi-quyet-hdqt-phe-duyet-chap-thuan-phuong-an-mua-lai-truoc-han-trai-phieu-vpb12516.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
-     "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
-     "date": "2026-12-29T06:30:00+00:00",
+     "title": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "url": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "date": "2026-12-29T17:10:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Một đại gia Việt chi gần 3.700 tỷ đồng đóng 4 “cỗ máy” vận tải biển tại Trung Quốc: Mỗi chiếc dài gần bằng chiều cao tòa nhà 45 tầng, tổng trọng tải gần 100.000 tấn",
-     "url": "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn",
-     "date": "2026-12-29T06:19:00+00:00",
+     "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+     "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+     "date": "2026-12-29T17:08:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Nắm trong tay tài sản hơn 250 tỷ, tiểu thư 9X nhà “nữ hoàng cá tra” Việt Nam muốn xuống tiền ngay đầu năm 2027",
-     "url": "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn",
-     "date": "2026-12-29T06:01:00+00:00",
+     "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+     "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+     "date": "2026-12-29T17:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "url": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "date": "2026-12-29T05:21:00+00:00",
+     "title": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
+     "url": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+     "date": "2026-12-29T17:03:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Ai đã mua vàng trang sức tại PNJ trong tháng 12 cần chú ý thông tin này trước ngày 31/12",
-     "url": "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn",
-     "date": "2026-12-29T05:11:00+00:00",
+     "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+     "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+     "date": "2026-12-29T17:02:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
-     "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
-     "date": "2026-12-29T04:43:00+00:00",
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "date": "2026-12-29T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Lo thị trường quá phụ thuộc vào vốn ngân hàng, Chủ tịch HoREA kiến nghị sớm xây dựng kênh dẫn vốn trung, dài hạn khác",
-     "url": "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn",
-     "date": "2026-12-29T04:10:00+00:00",
+     "title": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
+     "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+     "date": "2026-12-29T16:07:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
-     "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
-     "date": "2026-12-29T03:27:00+00:00",
+     "title": "Bà Mai Kiều Liên từ nhiệm",
+     "url": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "date": "2026-12-29T15:52:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
