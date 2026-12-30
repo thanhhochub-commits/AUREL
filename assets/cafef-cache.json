@@ -1,7 +1,7 @@
 {
  "source": "CafeF",
  "mode": "public-source-cache",
- "generated_at": "2026-12-30T06:44:21.648070+00:00",
+ "generated_at": "2026-12-30T17:06:34.790535+00:00",
  "notice": "Links to CafeF disclosures and public RSS only; not an official licensed API; data never automatically overrides AUREL financial records.",
  "symbols": {
   "ABB": {
@@ -9,7 +9,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:18.436023+00:00",
+   "retrieved_at": "2026-12-30T17:06:32.004273+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/abb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/abb/bao-cao-tai-chinh.chn",
@@ -76,6 +76,18 @@
    ],
    "disclosures": [
     {
+     "title": "ABB: Thông báo mua phát hành thêm",
+     "url": "https://cafef.vn/du-lieu/ABB-3053896/abb-thong-bao-mua-phat-hanh-them.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "ABB: Thông báo thực hiện quyền mua",
+     "url": "https://cafef.vn/du-lieu/ABB-3053894/abb-thong-bao-thuc-hien-quyen-mua.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ABB: Ngày đăng ký cuối cùng lấy ý kiến cổ đông bằng văn bản",
      "url": "https://cafef.vn/du-lieu/ABB-3052804/abb-ngay-dang-ky-cuoi-cung-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -122,67 +134,55 @@
      "url": "https://cafef.vn/du-lieu/ABB-3050189/abb-nghi-quyet-hoi-dong-quan-tri-thong-qua-viec-trien-khai-niem-yet-co-phieu-tai-hose.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Nghị quyết HĐQT Cập nhật thông tin vốn điều lệ tại Điều lệ Ngân hàng Thương mại Cổ phần An Bình",
-     "url": "https://cafef.vn/du-lieu/ABB-3049333/abb-nghi-quyet-hdqt-cap-nhat-thong-tin-von-dieu-le-tai-dieu-le-ngan-hang-thuong-mai-co-phan-an-binh.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ABB: Ông Lê Mạnh Hùng Tổng giám đốc đăng ký thực hiện quyền mua 1.212.272 cổ phiếu",
-     "url": "https://cafef.vn/du-lieu/ABB-3048283/abb-ong-le-manh-hung-tong-giam-doc-dang-ky-thuc-hien-quyen-mua-1212272-co-phieu.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -195,7 +195,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:43:53.607213+00:00",
+   "retrieved_at": "2026-12-30T17:06:05.260005+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/acb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/acb/bao-cao-tai-chinh.chn",
@@ -262,6 +262,12 @@
    ],
    "disclosures": [
     {
+     "title": "ACB: Thông báo giao dịch cổ phiếu của người nội bộ Đàm Văn Tuấn",
+     "url": "https://cafef.vn/du-lieu/ACB-3054000/acb-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-dam-van-tuan.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "ACB: Tái bổ nhiệm ông Ngô Tấn Long, ông Bùi Tấn Tài, ông Nguyễn Đức Thái Hân giữ chức Phó Tổng Giám đốc (kèm Nghị quyết HĐQT)",
      "url": "https://cafef.vn/du-lieu/ACB-3044990/acb-tai-bo-nhiem-ong-ngo-tan-long-ong-bui-tan-tai-ong-nguyen-duc-thai-han-giu-chuc-pho-tong-giam-doc-kem-nghi-quyet-hdqt.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -314,61 +320,55 @@
      "url": "https://cafef.vn/du-lieu/ACB-2987789/acb-nghi-quyet-hdqt-thay-doi-thong-tin-ve-dia-chi-dat-tru-so-chi-nhanh-phong-giao-dich-khu-vuc-tp-bac-ninh.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "ACB: Nghị quyết HĐQT về các hợp đồng, giao dịch với Công ty TNHH Quản lý nợ và khai thác tài sản Ngân hàng Á Châu",
-     "url": "https://cafef.vn/du-lieu/ACB-2976795/acb-nghi-quyet-hdqt-ve-cac-hop-dong-giao-dich-voi-cong-ty-tnhh-quan-ly-no-va-khai-thac-tai-san-ngan-hang-a-chau.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -381,7 +381,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:19.985036+00:00",
+   "retrieved_at": "2026-12-30T17:06:34.790089+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/agr/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/agr/bao-cao-tai-chinh.chn",
@@ -419,6 +419,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "AGR: Nghị quyết HĐQT về việc thay đổi vốn điều lệ sau phát hành trả cổ tức năm 2025",
+     "url": "https://cafef.vn/du-lieu/AGR-3054003/agr-nghi-quyet-hdqt-ve-viec-thay-doi-von-dieu-le-sau-phat-hanh-tra-co-tuc-nam-2025.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "AGR: Quyết định về Phê duyệt và ký kết văn bản sửa đổi hợp đồng tín dụng với BIDV - Chi nhánh Hà Thành",
      "url": "https://cafef.vn/du-lieu/AGR-3050297/agr-quyet-dinh-ve-phe-duyet-va-ky-ket-van-ban-sua-doi-hop-dong-tin-dung-voi-bidv-chi-nhanh-ha-thanh.chn?utm_source=du-lieu",
@@ -472,61 +478,55 @@
      "url": "https://cafef.vn/du-lieu/AGR-3017854/agr-10112026-niem-yet-bo-sung-13694970-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "AGR: Nghị quyết HĐQT phê duyệt thiết lập hạn mức tín dụng tại Công ty Tài chính tín dụng tiêu dùng TNHH MB Shinsei (Mcredit)",
-     "url": "https://cafef.vn/du-lieu/AGR-3012834/agr-nghi-quyet-hdqt-phe-duyet-thiet-lap-han-muc-tin-dung-tai-cong-ty-tai-chinh-tin-dung-tieu-dung-tnhh-mb-shinsei-mcredit.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -539,7 +539,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:07.884076+00:00",
+   "retrieved_at": "2026-12-30T17:06:22.487471+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bab/bao-cao-tai-chinh.chn",
@@ -574,12 +574,6 @@
     {
      "title": "BAB: Báo cáo tài chính quý 2/2026",
      "url": "https://cafef.vn/du-lieu/BAB-2942985/bab-bao-cao-tai-chinh-quy-22026.chn?utm_source=du-lieu",
-     "type": "bctc",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BAB: Báo cáo tài chính quý 2/2026 (công ty mẹ)",
-     "url": "https://cafef.vn/du-lieu/BAB-2942963/bab-bao-cao-tai-chinh-quy-22026-cong-ty-me.chn?utm_source=du-lieu",
      "type": "bctc",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -642,6 +636,12 @@
    ],
    "disclosures": [
     {
+     "title": "BAB: Quyết định của HĐQT về việc thay đổi địa điểm Chi nhánh Thanh Trì",
+     "url": "https://cafef.vn/du-lieu/BAB-3053943/bab-quyet-dinh-cua-hdqt-ve-viec-thay-doi-dia-diem-chi-nhanh-thanh-tri.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BAB: BAC A BANK giải trình nguyên nhân cổ phiếu tăng trần 05 phiên liên tiếp",
      "url": "https://cafef.vn/du-lieu/BAB-3049279/bab-bac-a-bank-giai-trinh-nguyen-nhan-co-phieu-tang-tran-05-phien-lien-tiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -694,61 +694,55 @@
      "url": "https://cafef.vn/du-lieu/BAB-3033074/bab-nguyen-trong-trung-pho-tong-giam-doc-dang-ky-ban-8000000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BAB: Hoàng Thị Ngọc Huyền NLQ đến Phó Chủ tịch HĐQT; Tổng Giám đốc đăng ký bán 1.730.000 CP",
-     "url": "https://cafef.vn/du-lieu/BAB-3029451/bab-hoang-thi-ngoc-huyen-nlq-den-pho-chu-tich-hdqt-tong-giam-doc-dang-ky-ban-1730000-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -761,7 +755,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:43:53.068162+00:00",
+   "retrieved_at": "2026-12-30T17:06:07.166428+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bid/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bid/bao-cao-tai-chinh.chn",
@@ -828,6 +822,18 @@
    ],
    "disclosures": [
     {
+     "title": "BID: Quyết định của NHNN về sửa đổi nội dung vốn điều lệ ghi tại Giấy phép thành lập và hoạt động của BIDV",
+     "url": "https://cafef.vn/du-lieu/BID-3053914/bid-quyet-dinh-cua-nhnn-ve-sua-doi-noi-dung-von-dieu-le-ghi-tai-giay-phep-thanh-lap-va-hoat-dong-cua-bidv.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "BID: Thông báo giao dịch với bên có liên quan BIC",
+     "url": "https://cafef.vn/du-lieu/BID-3053868/bid-thong-bao-giao-dich-voi-ben-co-lien-quan-bic.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BID: CBTT thay đổi địa điểm chi nhánh Hóc Môn",
      "url": "https://cafef.vn/du-lieu/BID-3053048/bid-cbtt-thay-doi-dia-diem-chi-nhanh-hoc-mon.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -874,67 +880,55 @@
      "url": "https://cafef.vn/du-lieu/BID-3043969/bid-thong-bao-nhan-duoc-van-ban-cua-ubcknn-ve-bao-cao-ket-qua-dot-phat-hanh-co-phieu-de-tra-co-tuc.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: CBTT giao dịch với bên có liên quan BIDC",
-     "url": "https://cafef.vn/du-lieu/BID-3042619/bid-cbtt-giao-dich-voi-ben-co-lien-quan-bidc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BID: Số lượng cổ phiếu có quyền biểu quyết đang lưu hành là 9.175.440.719 cp",
-     "url": "https://cafef.vn/du-lieu/BID-3042480/bid-so-luong-co-phieu-co-quyen-bieu-quyet-dang-luu-hanh-la-9175440719-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -947,7 +941,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:21.647582+00:00",
+   "retrieved_at": "2026-12-30T17:06:34.709107+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bsi/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bsi/bao-cao-tai-chinh.chn",
@@ -985,6 +979,12 @@
     }
    ],
    "disclosures": [
+    {
+     "title": "BSI: Nghị quyết HĐQT số 704 ngày 30/12/2026",
+     "url": "https://cafef.vn/du-lieu/BSI-3053986/bsi-nghi-quyet-hdqt-so-704-ngay-30122026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "BSI: Quyết định HĐQT phê duyệt bộ tài liệu lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
      "url": "https://cafef.vn/du-lieu/BSI-3044311/bsi-quyet-dinh-hdqt-phe-duyet-bo-tai-lieu-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu",
@@ -1038,61 +1038,55 @@
      "url": "https://cafef.vn/du-lieu/BSI-2996359/bsi-quyet-dinh-hdqt-phe-duyet-bo-tai-lieu-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BSI: 8.10.2026, ngày GDKHQ lấy ý kiến cổ đông bằng văn bản",
-     "url": "https://cafef.vn/du-lieu/BSI-2991057/bsi-8102026-ngay-gdkhq-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1105,7 +1099,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:12.061885+00:00",
+   "retrieved_at": "2026-12-30T17:06:27.084797+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/bvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/bvb/bao-cao-tai-chinh.chn",
@@ -1172,6 +1166,12 @@
    ],
    "disclosures": [
     {
+     "title": "BVB: Thông báo công văn của VSDC về việc điều chỉnh thông tin số lượng chứng khoán đăng ký của BVB",
+     "url": "https://cafef.vn/du-lieu/BVB-3053635/bvb-thong-bao-cong-van-cua-vsdc-ve-viec-dieu-chinh-thong-tin-so-luong-chung-khoan-dang-ky-cua-bvb.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "BVB: Thông báo nhận được công văn của UBCKNN về tài liệu báo cáo điều chỉnh kết quả phát hành cổ phiếu ESOP",
      "url": "https://cafef.vn/du-lieu/BVB-3049385/bvb-thong-bao-nhan-duoc-cong-van-cua-ubcknn-ve-tai-lieu-bao-cao-dieu-chinh-ket-qua-phat-hanh-co-phieu-esop.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1224,61 +1224,55 @@
      "url": "https://cafef.vn/du-lieu/BVB-3039388/bvb-thong-bao-nhan-duoc-cong-van-cua-ubcknn-ve-viec-dieu-chinh-noi-dung-ban-cao-bach-chao-ban-trai-phieu-ra-cong-chung.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "BVB: Thông báo số 5207 ngày 08/12/2026 của HNX về việc trái phiếu BVB125003 có khả năng bị hủy bỏ niêm yết",
-     "url": "https://cafef.vn/du-lieu/BVB-3039360/bvb-thong-bao-so-5207-ngay-08122026-cua-hnx-ve-viec-trai-phieu-bvb125003-co-kha-nang-bi-huy-bo-niem-yet.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1291,7 +1285,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:43:54.015061+00:00",
+   "retrieved_at": "2026-12-30T17:06:07.103904+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ctg/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ctg/bao-cao-tai-chinh.chn",
@@ -1358,6 +1352,24 @@
    ],
    "disclosures": [
     {
+     "title": "CTG: Nghị quyết HĐQT về việc phê duyệt sửa đổi, bổ sung và ban hành điều lệ công ty",
+     "url": "https://cafef.vn/du-lieu/CTG-3053757/ctg-nghi-quyet-hdqt-ve-viec-phe-duyet-sua-doi-bo-sung-va-ban-hanh-dieu-le-cong-ty.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "CTG: Quy chế tổ chức và hoạt động của HĐQT",
+     "url": "https://cafef.vn/du-lieu/CTG-3053755/ctg-quy-che-to-chuc-va-hoat-dong-cua-hdqt.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "CTG: Quy chế quản trị nội bộ",
+     "url": "https://cafef.vn/du-lieu/CTG-3053748/ctg-quy-che-quan-tri-noi-bo.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "CTG: Quyết định của HĐQT về việc thành lập VPĐD tại Singapore",
      "url": "https://cafef.vn/du-lieu/CTG-3053094/ctg-quyet-dinh-cua-hdqt-ve-viec-thanh-lap-vpdd-tai-singapore.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1398,73 +1410,55 @@
      "url": "https://cafef.vn/du-lieu/CTG-3030212/ctg-cbtt-ban-hanh-nghi-quyet-hdqt-so-487-ngay-27112026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "CTG: CBTT chào bán trái phiếu ra công chúng đợt 2",
-     "url": "https://cafef.vn/du-lieu/CTG-3028919/ctg-cbtt-chao-ban-trai-phieu-ra-cong-chung-dot-2.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "CTG: Miễn nhiệm bà Lê Như Hoa - Phó Tổng giám đốc từ 1.12.2026 (kèm Quyết định HĐQT)",
-     "url": "https://cafef.vn/du-lieu/CTG-3023659/ctg-mien-nhiem-ba-le-nhu-hoa-pho-tong-giam-doc-tu-1122026-kem-quyet-dinh-hdqt.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "CTG: HĐQT thông qua mẫu Hợp đồng cung cấp và sử dụng các dịch vụ thanh toán và quản lý dòng tiền với VietinBank Gold",
-     "url": "https://cafef.vn/du-lieu/CTG-3016348/ctg-hdqt-thong-qua-mau-hop-dong-cung-cap-va-su-dung-cac-dich-vu-thanh-toan-va-quan-ly-dong-tien-voi-vietinbank-gold.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1477,7 +1471,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:06.876536+00:00",
+   "retrieved_at": "2026-12-30T17:06:22.488442+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/eib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/eib/bao-cao-tai-chinh.chn",
@@ -1606,51 +1600,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1663,7 +1657,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:00.843449+00:00",
+   "retrieved_at": "2026-12-30T17:06:13.815219+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/hdb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/hdb/bao-cao-tai-chinh.chn",
@@ -1735,51 +1729,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1794,7 +1788,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:16.072965+00:00",
+   "retrieved_at": "2026-12-30T17:06:27.550869+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/klb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/klb/bao-cao-tai-chinh.chn",
@@ -1861,6 +1855,12 @@
    ],
    "disclosures": [
     {
+     "title": "KLB: Nghị quyết HĐQT về việc phê duyệt, chấp thuận phương án phát hành trái phiếu riêng lẻ lần 1 năm 2026",
+     "url": "https://cafef.vn/du-lieu/KLB-3054006/klb-nghi-quyet-hdqt-ve-viec-phe-duyet-chap-thuan-phuong-an-phat-hanh-trai-phieu-rieng-le-lan-1-nam-2026.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "KLB: Báo cáo kết quả mua lại trước hạn trái phiếu phát hành ra công chúng - KLB7Y202401",
      "url": "https://cafef.vn/du-lieu/KLB-3053081/klb-bao-cao-ket-qua-mua-lai-truoc-han-trai-phieu-phat-hanh-ra-cong-chung-klb7y202401.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -1913,61 +1913,55 @@
      "url": "https://cafef.vn/du-lieu/KLB-3034542/klb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-klb-cham-dut-hoat-dong-mot-so-phong-gd.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "KLB: Nghị quyết HĐQT về việc ký kết hợp đồng ủy quyền giữa KLB và KBA",
-     "url": "https://cafef.vn/du-lieu/KLB-3033824/klb-nghi-quyet-hdqt-ve-viec-ky-ket-hop-dong-uy-quyen-giua-klb-va-kba.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -1980,7 +1974,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:00.458664+00:00",
+   "retrieved_at": "2026-12-30T17:06:13.925420+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/lpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/lpb/bao-cao-tai-chinh.chn",
@@ -2047,8 +2041,14 @@
    ],
    "disclosures": [
     {
-     "title": "LPB: Thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản",
-     "url": "https://cafef.vn/du-lieu/LPB-3052613/lpb-thong-bao-ngay-dkcc-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
+     "title": "LPB: Nghị quyết HĐQT thay đổi địa điểm trụ sở PGD Ninh Hòa",
+     "url": "https://cafef.vn/du-lieu/LPB-3054002/lpb-nghi-quyet-hdqt-thay-doi-dia-diem-tru-so-pgd-ninh-hoa.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "LPB: 6.1.2027, ngày GDKHQ lấy ý kiến cổ đông bằng văn bản",
+     "url": "https://cafef.vn/du-lieu/LPB-3052613/lpb-612027-ngay-gdkhq-lay-y-kien-co-dong-bang-van-ban.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2099,61 +2099,55 @@
      "url": "https://cafef.vn/du-lieu/LPB-3035420/lpb-bo-nhiem-ong-ngo-duc-thang-giu-chuc-pho-tong-giam-doc-tu-4122026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "LPB: Nghị quyết HĐQT về việc thay đổi địa điểm Phòng GD Bình Lục",
-     "url": "https://cafef.vn/du-lieu/LPB-3035403/lpb-nghi-quyet-hdqt-ve-viec-thay-doi-dia-diem-phong-gd-binh-luc.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2166,7 +2160,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:02.234868+00:00",
+   "retrieved_at": "2026-12-30T17:06:13.817086+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/mbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/mbb/bao-cao-tai-chinh.chn",
@@ -2295,51 +2289,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2352,7 +2346,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:06.577183+00:00",
+   "retrieved_at": "2026-12-30T17:06:20.938287+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/msb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/msb/bao-cao-tai-chinh.chn",
@@ -2481,51 +2475,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2538,7 +2532,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:13.209047+00:00",
+   "retrieved_at": "2026-12-30T17:06:26.386635+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nab/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nab/bao-cao-tai-chinh.chn",
@@ -2667,51 +2661,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2724,7 +2718,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:15.368182+00:00",
+   "retrieved_at": "2026-12-30T17:06:29.733096+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/nvb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/nvb/bao-cao-tai-chinh.chn",
@@ -2759,12 +2753,6 @@
     {
      "title": "NVB: Báo cáo tài chính quý 2/2026",
      "url": "https://cafef.vn/du-lieu/NVB-2942818/nvb-bao-cao-tai-chinh-quy-22026.chn?utm_source=du-lieu",
-     "type": "bctc",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: Báo cáo tài chính quý 2/2026 (công ty mẹ)",
-     "url": "https://cafef.vn/du-lieu/NVB-2941982/nvb-bao-cao-tai-chinh-quy-22026-cong-ty-me.chn?utm_source=du-lieu",
      "type": "bctc",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -2827,6 +2815,18 @@
    ],
    "disclosures": [
     {
+     "title": "NVB: CBTT thay đổi số lượng CP có quyền biểu quyết đang lưu hành",
+     "url": "https://cafef.vn/du-lieu/NVB-3053993/nvb-cbtt-thay-doi-so-luong-cp-co-quyen-bieu-quyet-dang-luu-hanh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "NVB: Nghị quyết HĐQT và Báo cáo kết quả đợt chào bán CP riêng lẻ",
+     "url": "https://cafef.vn/du-lieu/NVB-3053990/nvb-nghi-quyet-hdqt-va-bao-cao-ket-qua-dot-chao-ban-cp-rieng-le.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "NVB: Nhận được công văn của UBCKNN về hồ sơ đăng ký chào bán cổ phiếu riêng lẻ của NVB",
      "url": "https://cafef.vn/du-lieu/NVB-3053594/nvb-nhan-duoc-cong-van-cua-ubcknn-ve-ho-so-dang-ky-chao-ban-co-phieu-rieng-le-cua-nvb.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -2873,67 +2873,55 @@
      "url": "https://cafef.vn/du-lieu/NVB-2992264/nvb-vo-ong-le-van-quythanh-vien-bks-dang-ky-ban-toan-bo-65000-co-phieu.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: 28.6.2027, giao dịch 1 tỷ cổ phiếu phát hành riêng lẻ",
-     "url": "https://cafef.vn/du-lieu/NVB-2986232/nvb-2862027-giao-dich-1-ty-co-phieu-phat-hanh-rieng-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "NVB: NHNN thông qua phương án tăng VĐL thêm tối đa 33.000 tỷ đồng",
-     "url": "https://cafef.vn/du-lieu/NVB-2986166/nvb-nhnn-thong-qua-phuong-an-tang-vdl-them-toi-da-33000-ty-dong.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -2946,7 +2934,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:07.523048+00:00",
+   "retrieved_at": "2026-12-30T17:06:20.932110+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ocb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ocb/bao-cao-tai-chinh.chn",
@@ -3075,51 +3063,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3132,7 +3120,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:12.917643+00:00",
+   "retrieved_at": "2026-12-30T17:06:28.486268+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/pgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/pgb/bao-cao-tai-chinh.chn",
@@ -3273,51 +3261,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3330,7 +3318,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:15.567199+00:00",
+   "retrieved_at": "2026-12-30T17:06:28.070984+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/sgb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/sgb/bao-cao-tai-chinh.chn",
@@ -3507,51 +3495,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3564,7 +3552,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:08.223250+00:00",
+   "retrieved_at": "2026-12-30T17:06:20.924434+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/shb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/shb/bao-cao-tai-chinh.chn",
@@ -3631,6 +3619,12 @@
    ],
    "disclosures": [
     {
+     "title": "SHB: Thông báo công văn của UBCKNN về tài liệu báo cáo triển khai thực hiện chào bán trái phiếu ra công chúng đợt 2 của SHB",
+     "url": "https://cafef.vn/du-lieu/SHB-3053992/shb-thong-bao-cong-van-cua-ubcknn-ve-tai-lieu-bao-cao-trien-khai-thuc-hien-chao-ban-trai-phieu-ra-cong-chung-dot-2-cua-shb.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "SHB: 29.12.2026, ngày GDKHQ nhận cổ tức năm 2025 bằng tiền (600 đ/cp)",
      "url": "https://cafef.vn/du-lieu/SHB-3050362/shb-29122026-ngay-gdkhq-nhan-co-tuc-nam-2025-bang-tien-600-dcp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -3683,61 +3677,55 @@
      "url": "https://cafef.vn/du-lieu/SHB-3041441/shb-nghi-quyet-hdqt-ve-ket-qua-phat-hanh-cp-esop-thong-qua-viec-tai-cap-han-muc-phat-hanh-lc-doi-voi-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "SHB: Nghị quyết HĐQT thông qua việc thay đổi điều kiện cấp tín dụng cho Khách hàng doanh nghiệp",
-     "url": "https://cafef.vn/du-lieu/SHB-3040261/shb-nghi-quyet-hdqt-thong-qua-viec-thay-doi-dieu-kien-cap-tin-dung-cho-khach-hang-doanh-nghiep.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3750,7 +3738,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:06.309210+00:00",
+   "retrieved_at": "2026-12-30T17:06:18.971972+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/ssb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/ssb/bao-cao-tai-chinh.chn",
@@ -3879,51 +3867,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -3936,7 +3924,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:00.874115+00:00",
+   "retrieved_at": "2026-12-30T17:06:15.057945+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/stb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/stb/bao-cao-tai-chinh.chn",
@@ -4003,8 +3991,8 @@
    ],
    "disclosures": [
     {
-     "title": "STB: Thông báo công văn của NHNN về chấp thuận cho STBthay đổi địa điểm Chi nhánh Thủ Đô",
-     "url": "https://cafef.vn/du-lieu/STB-3052599/stb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-stbthay-doi-dia-diem-chi-nhanh-thu-do.chn?utm_source=du-lieu",
+     "title": "STB: Thông báo công văn của NHNN về chấp thuận cho STB thay đổi địa điểm Chi nhánh Thủ Đô",
+     "url": "https://cafef.vn/du-lieu/STB-3052599/stb-thong-bao-cong-van-cua-nhnn-ve-chap-thuan-cho-stb-thay-doi-dia-diem-chi-nhanh-thu-do.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4065,51 +4053,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4122,7 +4110,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:43:54.059520+00:00",
+   "retrieved_at": "2026-12-30T17:06:07.153947+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tcb/bao-cao-tai-chinh.chn",
@@ -4131,6 +4119,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "TCB: Thông báo Giấy phép thành lập và hoạt động của Ngân hàng TM TNHH MTV Kỹ thương Quốc tế",
+     "url": "https://cafef.vn/du-lieu/TCB-3053998/tcb-thong-bao-giay-phep-thanh-lap-va-hoat-dong-cua-ngan-hang-tm-tnhh-mtv-ky-thuong-quoc-te.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "TCB: Nghị quyết HĐQT về việc phê duyệt giao dịch cấp hạn mức tín dụng cho NCLQ của TCB",
      "url": "https://cafef.vn/du-lieu/TCB-3053099/tcb-nghi-quyet-hdqt-ve-viec-phe-duyet-giao-dich-cap-han-muc-tin-dung-cho-nclq-cua-tcb.chn?utm_source=du-lieu",
@@ -4184,61 +4178,55 @@
      "url": "https://cafef.vn/du-lieu/TCB-3042642/tcb-nghi-quyet-hdqt-phe-duyet-tcbs-cung-cap-dich-vu-phat-hanh-trai-phieu-tcb-lan-26272829.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "TCB: Nghị quyết HĐQT thông qua kết quả phân phối cổ phiếu ESOP 2026 và phương án xử lý cp không phân phối hết",
-     "url": "https://cafef.vn/du-lieu/TCB-3042640/tcb-nghi-quyet-hdqt-thong-qua-ket-qua-phan-phoi-co-phieu-esop-2026-va-phuong-an-xu-ly-cp-khong-phan-phoi-het.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4253,7 +4241,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:00.475168+00:00",
+   "retrieved_at": "2026-12-30T17:06:13.867846+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/tpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/tpb/bao-cao-tai-chinh.chn",
@@ -4320,8 +4308,8 @@
    ],
    "disclosures": [
     {
-     "title": "TPB: Nghị quyết HĐQT số 55/2026 ngày 29/12/2026",
-     "url": "https://cafef.vn/du-lieu/TPB-3053029/tpb-nghi-quyet-hdqt-so-552026-ngay-29122026.chn?utm_source=du-lieu",
+     "title": "TPB: Nghị quyết HĐQT thông qua các nội dung triển khai việc thành lập ngân hàng con 100% vốn của TPBank hiện diện tại Trung tâm Tài chính Quốc tế Việt Nam",
+     "url": "https://cafef.vn/du-lieu/TPB-3053029/tpb-nghi-quyet-hdqt-thong-qua-cac-noi-dung-trien-khai-viec-thanh-lap-ngan-hang-con-100-von-cua-tpbank-hien-dien-tai-trung-tam-tai-chinh-quoc-te-viet-nam.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
     },
@@ -4382,51 +4370,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4439,7 +4427,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:20.175901+00:00",
+   "retrieved_at": "2026-12-30T17:06:33.186172+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vbb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vbb/bao-cao-tai-chinh.chn",
@@ -4448,6 +4436,12 @@
    },
    "reports": [],
    "disclosures": [
+    {
+     "title": "VBB: Thông báo thực hiện giao dịch quyền mua cổ phiếu của người nội bộ Dương Nhất Nguyên",
+     "url": "https://cafef.vn/du-lieu/VBB-3053601/vbb-thong-bao-thuc-hien-giao-dich-quyen-mua-co-phieu-cua-nguoi-noi-bo-duong-nhat-nguyen.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
     {
      "title": "VBB: Quyết định v/v tái bổ nhiệm chức danh Giám đốc Chi nhánh Đắk Lắk, chi nhánh Sài Gòn",
      "url": "https://cafef.vn/du-lieu/VBB-3050322/vbb-quyet-dinh-vv-tai-bo-nhiem-chuc-danh-giam-doc-chi-nhanh-dak-lak-chi-nhanh-sai-gon.chn?utm_source=du-lieu",
@@ -4501,61 +4495,55 @@
      "url": "https://cafef.vn/du-lieu/VBB-3032711/vbb-thong-bao-dieu-chinh-thoi-gian-chuyen-nhuong-quyen-mua-thoi-gian-dang-ky-va-nop-tien-mua-cp-trong-dot-chao-ban-them-ra-cong-chung-nam-2026.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VBB: Thông báo Quyết định của UBCKNN về việc gia hạn thời gian phân phối cổ phiếu chào bán ra công chúng cho VBB",
-     "url": "https://cafef.vn/du-lieu/VBB-3031607/vbb-thong-bao-quyet-dinh-cua-ubcknn-ve-viec-gia-han-thoi-gian-phan-phoi-co-phieu-chao-ban-ra-cong-chung-cho-vbb.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4570,7 +4558,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:43:54.612588+00:00",
+   "retrieved_at": "2026-12-30T17:06:07.128559+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vcb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vcb/bao-cao-tai-chinh.chn",
@@ -4637,6 +4625,36 @@
    ],
    "disclosures": [
     {
+     "title": "VCB: Thông báo thay đổi số lượng cổ phiếu có quyền biểu quyết đang lưu hành",
+     "url": "https://cafef.vn/du-lieu/VCB-3053746/vcb-thong-bao-thay-doi-so-luong-co-phieu-co-quyen-bieu-quyet-dang-luu-hanh.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VCB: Thông báo giao dịch cổ phiếu của người nội bộ Phùng Nguyễn Hải Yến",
+     "url": "https://cafef.vn/du-lieu/VCB-3053745/vcb-thong-bao-giao-dich-co-phieu-cua-nguoi-noi-bo-phung-nguyen-hai-yen.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VCB: Nghị quyết HĐQT về việc thông qua kết quả đợt chào bán cổ phiếu riêng lẻ để tăng vốn điều lệ",
+     "url": "https://cafef.vn/du-lieu/VCB-3053744/vcb-nghi-quyet-hdqt-ve-viec-thong-qua-ket-qua-dot-chao-ban-co-phieu-rieng-le-de-tang-von-dieu-le.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VCB: Nghị quyết HĐQT về việc thông qua điều chỉnh hợp đồng đặt mua cổ phần ký kết với SCIC",
+     "url": "https://cafef.vn/du-lieu/VCB-3053731/vcb-nghi-quyet-hdqt-ve-viec-thong-qua-dieu-chinh-hop-dong-dat-mua-co-phan-ky-ket-voi-scic.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VCB: Báo cáo kết quả đợt chào bán cổ phiếu riêng lẻ",
+     "url": "https://cafef.vn/du-lieu/VCB-3053730/vcb-bao-cao-ket-qua-dot-chao-ban-co-phieu-rieng-le.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VCB: Ông Lê Quang Vinh - Tổng giám đốc đã mua 19.000 cp",
      "url": "https://cafef.vn/du-lieu/VCB-3052204/vcb-ong-le-quang-vinh-tong-giam-doc-da-mua-19000-cp.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -4665,85 +4683,55 @@
      "url": "https://cafef.vn/du-lieu/VCB-3042509/vcb-nghi-quyet-hdqt-phe-duyet-chu-truong-thay-doi-dia-diem-tru-so-chi-nhanh-phu-nhuan.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: Các Nghị quyết HĐQT liên quan đến việc chào bán cổ phiếu riêng lẻ",
-     "url": "https://cafef.vn/du-lieu/VCB-3037612/vcb-cac-nghi-quyet-hdqt-lien-quan-den-viec-chao-ban-co-phieu-rieng-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: Nghị quyết HĐQT thông qua giao dịch mua bán ngoại tệ giao ngay giữa VCB và VCB Lào",
-     "url": "https://cafef.vn/du-lieu/VCB-3033106/vcb-nghi-quyet-hdqt-thong-qua-giao-dich-mua-ban-ngoai-te-giao-ngay-giua-vcb-va-vcb-lao.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: Bà Nguyễn Thị Hồng Vân - Phó Tổng giám đốc đăng ký mua 103.000 cp",
-     "url": "https://cafef.vn/du-lieu/VCB-3029871/vcb-ba-nguyen-thi-hong-van-pho-tong-giam-doc-dang-ky-mua-103000-cp.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: HĐQT thông qua điều chỉnh giới hạn tín dụng đối với VCBNeo",
-     "url": "https://cafef.vn/du-lieu/VCB-3024435/vcb-hdqt-thong-qua-dieu-chinh-gioi-han-tin-dung-doi-voi-vcbneo.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VCB: Thông báo nhận được công văn của NHNNVN về việc tăng vốn điều lệ",
-     "url": "https://cafef.vn/du-lieu/VCB-3013643/vcb-thong-bao-nhan-duoc-cong-van-cua-nhnnvn-ve-viec-tang-von-dieu-le.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4756,7 +4744,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:44:00.959435+00:00",
+   "retrieved_at": "2026-12-30T17:06:15.039822+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vib/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vib/bao-cao-tai-chinh.chn",
@@ -4885,51 +4873,51 @@
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
@@ -4942,7 +4930,7 @@
    "provider": "CafeF",
    "official_api": false,
    "data_mode": "nguon_cong_khai",
-   "retrieved_at": "2026-12-30T06:43:54.058800+00:00",
+   "retrieved_at": "2026-12-30T17:06:05.255261+00:00",
    "links": {
     "company": "https://cafef.vn/du-lieu/vpb/thong-tin-chung.chn",
     "financial": "https://cafef.vn/du-lieu/vpb/bao-cao-tai-chinh.chn",
@@ -5009,6 +4997,18 @@
    ],
    "disclosures": [
     {
+     "title": "VPB: Nghị quyết HĐQT về thay đổi địa điểm Chi nhánh Đà Lạt - Hải Dương",
+     "url": "https://cafef.vn/du-lieu/VPB-3053859/vpb-nghi-quyet-hdqt-ve-thay-doi-dia-diem-chi-nhanh-da-lat-hai-duong.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
+     "title": "VPB: Nghị quyết HĐQT về hợp đồng, giao dịch cho vay hợp vốn giữa VPBank và GPBank",
+     "url": "https://cafef.vn/du-lieu/VPB-3053858/vpb-nghi-quyet-hdqt-ve-hop-dong-giao-dich-cho-vay-hop-von-giua-vpbank-va-gpbank.chn?utm_source=du-lieu",
+     "type": "cong_bo",
+     "source": "CafeF - công bố doanh nghiệp"
+    },
+    {
      "title": "VPB: Nghị quyết HĐQT về việc lựa chọn đơn vị kiểm toán BCTC 2027",
      "url": "https://cafef.vn/du-lieu/VPB-3053072/vpb-nghi-quyet-hdqt-ve-viec-lua-chon-don-vi-kiem-toan-bctc-2027.chn?utm_source=du-lieu",
      "type": "cong_bo",
@@ -5055,67 +5055,55 @@
      "url": "https://cafef.vn/du-lieu/VPB-3032598/vpb-nghi-quyet-hdqt-thong-qua-ky-thoa-thuan-bao-mat-thong-tin-giua-smbc-smbccf-va-vpbank.chn?utm_source=du-lieu",
      "type": "cong_bo",
      "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VPB: Nghị quyết HĐQT về ngày đăng ký cuối cùng để thực hiện quyền lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026",
-     "url": "https://cafef.vn/du-lieu/VPB-3029881/vpb-nghi-quyet-hdqt-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-lay-y-kien-co-dong-bang-van-ban-lan-2-nam-2026.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
-    },
-    {
-     "title": "VPB: Nghị quyết HĐQT phê duyệt phương án mua lại trước hạn trái phiếu VPB12517",
-     "url": "https://cafef.vn/du-lieu/VPB-3028466/vpb-nghi-quyet-hdqt-phe-duyet-phuong-an-mua-lai-truoc-han-trai-phieu-vpb12517.chn?utm_source=du-lieu",
-     "type": "cong_bo",
-     "source": "CafeF - công bố doanh nghiệp"
     }
    ],
    "market_news": [
     {
-     "title": "Quy trình mở tài khoản tại sàn giao dịch tài sản mã hóa Việt Nam, có cả lựa chọn số đẹp",
-     "url": "https://cafef.vn/quy-trinh-mo-tai-khoan-tai-san-giao-dich-tai-san-ma-hoa-viet-nam-co-ca-lua-chon-so-dep-18826123013392353.chn",
-     "date": "2026-12-30T06:39:00+00:00",
+     "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+     "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+     "date": "2026-12-30T17:01:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "SCEX và MBV hợp tác chiến lược, cùng mang giải pháp tài sản mã hóa an toàn đến nhà đầu tư",
-     "url": "https://cafef.vn/scex-va-mbv-hop-tac-chien-luoc-cung-mang-giai-phap-tai-san-ma-hoa-an-toan-den-nha-dau-tu-188261230091207894.chn",
-     "date": "2026-12-30T06:30:00+00:00",
+     "title": "HD Securities chốt danh sách cổ đông cho phương án cổ tức tiền mặt và cổ phiếu thưởng tổng tỷ lệ 50% ngay trước thềm niêm yết",
+     "url": "https://cafef.vn/hd-securities-chot-danh-sach-co-dong-cho-phuong-an-co-tuc-tien-mat-va-co-phieu-thuong-tong-ty-le-50-ngay-truoc-them-niem-yet-188261230224148818.chn",
+     "date": "2026-12-30T15:41:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Chủ tịch DatVietVAC: Cần cơ chế phát triển kỳ lân tỷ USD, lập trung tâm ở Los Angeles và Seoul để xuất khẩu văn hóa Việt",
-     "url": "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn",
-     "date": "2026-12-30T04:28:00+00:00",
+     "title": "Hưng Yên sắp thanh tra 6 doanh nghiệp kinh doanh vàng, thời kỳ xem xét kéo dài 3 năm",
+     "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+     "date": "2026-12-30T15:13:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "71 quỹ cùng \"xuống tiền\" gom một cổ phiếu ngân hàng, chuyện gì đây?",
-     "url": "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Hàng không Việt Nam vượt ngưỡng 1 triệu chuyến bay: Bứt phá về quy mô, nhưng áp lực về chất lượng ngày càng tăng",
+     "url": "https://cafef.vn/hang-khong-viet-nam-vuot-nguong-1-trieu-chuyen-bay-but-pha-ve-quy-mo-nhung-ap-luc-ve-chat-luong-ngay-cang-tang-188261230212304819.chn",
+     "date": "2026-12-30T15:09:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng lập đáy mới trong năm 2026",
-     "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
-     "date": "2026-12-30T04:18:00+00:00",
+     "title": "Cổ đông PNJ sắp nhận giấy mời họp qua email, tin nhắn điện thoại",
+     "url": "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn",
+     "date": "2026-12-30T14:21:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp riêng lẻ từ 21/12-25/12/2026 ghi nhận hơn 7.700 tỷ đồng giao dịch mỗi ngày",
-     "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
-     "date": "2026-12-30T03:04:00+00:00",
+     "title": "PNJ triệu tập Đại hội đồng cổ đông bất thường lần 1",
+     "url": "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn",
+     "date": "2026-12-30T14:11:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "date": "2026-12-30T03:03:00+00:00",
+     "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
+     "url": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
+     "date": "2026-12-30T10:49:00+00:00",
      "source": "CafeF - RSS thị trường"
     },
     {
-     "title": "Giá vàng bạc 30/12: Vàng miếng \"bốc hơi\" 2 triệu đồng, Phú Quý, BTMC, SJC, BTMH đang bán thế nào?",
-     "url": "https://cafef.vn/gia-vang-bac-30-12-vang-mieng-boc-hoi-2-trieu-dong-phu-quy-btmc-sjc-btmh-dang-ban-the-nao-188261230095313425.chn",
-     "date": "2026-12-30T03:02:00+00:00",
+     "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
+     "url": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
+     "date": "2026-12-30T10:48:00+00:00",
      "source": "CafeF - RSS thị trường"
     }
    ],
